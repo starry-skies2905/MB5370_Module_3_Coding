@@ -1,0 +1,8 @@
+ID or #		Start	End	Type	Contig
+==================================================
+MDINHECN_02072		1673281	1673595	complete	contig_2:3815-3501
+MDINHECN_02073		1673707	1673925	complete	contig_2:3389-3171
+MDINHECN_02074		1673903	1674559	complete	contig_2:3193-2537
+MDINHECN_02075		1674547	1675338	complete	contig_2:2549-1758
+MDINHECN_02076		1675570	1675794	complete	contig_2:1526-1302
+MDINHECN_02077		1675854	1677326	partial	contig_2:1242-1

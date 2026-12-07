@@ -1,0 +1,78 @@
+debuggroup summary 0.37s welcome to circos v0.69-8 15 Jun 2019 on Perl 5.034000
+debuggroup summary 0.38s current working directory /home/jd168902/mb5370-workshops/quast
+debuggroup summary 0.38s command /usr/local/circos/bin/circos -conf /home/jd168902/mb5370-workshops/quast/quast_vibrio/circos/circos.conf
+debuggroup summary 0.38s loading configuration from file /home/jd168902/mb5370-workshops/quast/quast_vibrio/circos/circos.conf
+debuggroup summary 0.38s found conf file /home/jd168902/mb5370-workshops/quast/quast_vibrio/circos/circos.conf
+debuggroup summary 0.60s debug will appear for these features: output,summary
+debuggroup summary 0.60s bitmap output image /home/jd168902/mb5370-workshops/quast/quast_vibrio/circos/circos.png
+debuggroup summary 0.60s parsing karyotype and organizing ideograms
+debuggroup summary 0.60s karyotype has 2 chromosomes of total size 5,164,560
+debuggroup summary 0.60s applying global and local scaling
+debuggroup summary 0.61s allocating image, colors and brushes
+debuggroup summary 7.27s drawing 2 ideograms of total size 5,164,560
+debuggroup summary 7.27s drawing highlights and ideograms
+debuggroup summary 7.37s found conf file /usr/local/circos/bin/../etc/tracks/text.conf
+debuggroup summary 7.37s found conf file /usr/local/circos/bin/../etc/tracks/text.conf
+debuggroup summary 7.37s found conf file /usr/local/circos/bin/../etc/tracks/text.conf
+debuggroup summary 7.37s found conf file /usr/local/circos/bin/../etc/tracks/text.conf
+debuggroup summary 7.37s found conf file /usr/local/circos/bin/../etc/tracks/tile.conf
+debuggroup summary 7.38s found conf file /usr/local/circos/bin/../etc/tracks/histogram.conf
+debuggroup summary 7.38s found conf file /usr/local/circos/bin/../etc/tracks/tile.conf
+debuggroup summary 7.38s found conf file /usr/local/circos/bin/../etc/tracks/histogram.conf
+debuggroup summary 7.38s found conf file /usr/local/circos/bin/../etc/tracks/heatmap.conf
+debuggroup summary 7.38s found conf file /usr/local/circos/bin/../etc/tracks/histogram.conf
+debuggroup summary 7.38s found conf file /usr/local/circos/bin/../etc/tracks/heatmap.conf
+debuggroup summary 7.39s processing track_0 text /home/jd168902/mb5370-workshops/quast/quast_vibrio/circos/data/labels.txt
+debuggroup summary 7.39s processing track_1 text /home/jd168902/mb5370-workshops/quast/quast_vibrio/circos/data/labels.txt
+debuggroup summary 7.39s processing track_2 text /home/jd168902/mb5370-workshops/quast/quast_vibrio/circos/data/labels.txt
+debuggroup summary 7.39s processing track_3 text /home/jd168902/mb5370-workshops/quast/quast_vibrio/circos/data/labels.txt
+debuggroup summary 7.39s processing track_4 tile /home/jd168902/mb5370-workshops/quast/quast_vibrio/circos/data/redbean_asm.conf
+debuggroup summary 7.39s processing track_5 histogram /home/jd168902/mb5370-workshops/quast/quast_vibrio/circos/data/redbean_asm.mismatches.txt
+debuggroup summary 7.41s processing track_6 tile /home/jd168902/mb5370-workshops/quast/quast_vibrio/circos/data/flye_asm.conf
+debuggroup summary 7.41s processing track_7 histogram /home/jd168902/mb5370-workshops/quast/quast_vibrio/circos/data/flye_asm.mismatches.txt
+debuggroup summary 7.42s processing track_8 heatmap /home/jd168902/mb5370-workshops/quast/quast_vibrio/circos/data/ANY.txt
+debuggroup summary 8.27s processing track_9 histogram /home/jd168902/mb5370-workshops/quast/quast_vibrio/circos/data/coverage.txt
+debuggroup summary 9.04s processing track_10 heatmap /home/jd168902/mb5370-workshops/quast/quast_vibrio/circos/data/gc.txt
+debuggroup summary 9.83s drawing track_4 tile z 0 redbean_asm.conf orient out
+debuggroup summary 9.83s found conf file /usr/local/circos/bin/../etc/tracks/axis.conf
+debuggroup summary 9.84s drawing track_5 histogram z 0 redbean_asm.mismatches.txt orient out
+debuggroup summary 9.85s found conf file /usr/local/circos/bin/../etc/tracks/axis.conf
+WARNING *** Data point of type [histogram] [1448000-5165000] extended past end of ideogram [tig00000017 0-1777926]. This data point will be [trimmed].
+WARNING *** Data point of type [histogram] [3016000-5165000] extended past end of ideogram [tig00000584 0-3386632]. This data point will be [trimmed].
+debuggroup summary 9.98s drawing track_6 tile z 0 flye_asm.conf orient out
+debuggroup summary 9.99s found conf file /usr/local/circos/bin/../etc/tracks/axis.conf
+debuggroup summary 9.99s drawing track_7 histogram z 0 flye_asm.mismatches.txt orient out
+debuggroup summary 9.99s found conf file /usr/local/circos/bin/../etc/tracks/axis.conf
+WARNING *** Data point of type [histogram] [1674000-5165000] extended past end of ideogram [tig00000017 0-1777926]. This data point will be [trimmed].
+debuggroup summary 9.99s drawing track_8 heatmap z 0 ANY.txt 
+debuggroup summary 10.16s found conf file /usr/local/circos/bin/../etc/tracks/axis.conf
+WARNING *** Data point of type [heatmap] [1777000-1778000] extended past end of ideogram [tig00000017 0-1777926]. This data point will be [trimmed].
+WARNING *** Data point of type [heatmap] [3386000-3387000] extended past end of ideogram [tig00000584 0-3386632]. This data point will be [trimmed].
+debuggroup summary 12.11s drawing track_9 histogram z 0 coverage.txt orient out
+debuggroup summary 12.29s found conf file /usr/local/circos/bin/../etc/tracks/axis.conf
+WARNING *** Data point of type [histogram] [1777000-1778000] extended past end of ideogram [tig00000017 0-1777926]. This data point will be [trimmed].
+WARNING *** Data point of type [histogram] [3386000-3387000] extended past end of ideogram [tig00000584 0-3386632]. This data point will be [trimmed].
+debuggroup summary 17.82s drawing track_10 heatmap z 0 gc.txt 
+debuggroup summary 18.00s found conf file /usr/local/circos/bin/../etc/tracks/axis.conf
+debuggroup summary 19.74s drawing track_0 text z 10 labels.txt 
+debuggroup summary 19.74s placing text track labels.txt
+debuggroup summary 19.74s ... see progress with -debug_group text
+debuggroup summary 19.74s ... see placement summary with -debug_group textplace
+debuggroup summary 19.78s found conf file /usr/local/circos/bin/../etc/tracks/axis.conf
+debuggroup summary 19.78s drawing track_1 text z 10 labels.txt 
+debuggroup summary 19.78s placing text track labels.txt
+debuggroup summary 19.78s ... see progress with -debug_group text
+debuggroup summary 19.78s ... see placement summary with -debug_group textplace
+debuggroup summary 19.82s found conf file /usr/local/circos/bin/../etc/tracks/axis.conf
+debuggroup summary 19.82s drawing track_2 text z 10 labels.txt 
+debuggroup summary 19.82s placing text track labels.txt
+debuggroup summary 19.82s ... see progress with -debug_group text
+debuggroup summary 19.82s ... see placement summary with -debug_group textplace
+debuggroup summary 19.85s found conf file /usr/local/circos/bin/../etc/tracks/axis.conf
+debuggroup summary 19.86s drawing track_3 text z 10 labels.txt 
+debuggroup summary 19.86s placing text track labels.txt
+debuggroup summary 19.86s ... see progress with -debug_group text
+debuggroup summary 19.86s ... see placement summary with -debug_group textplace
+debuggroup summary 19.89s found conf file /usr/local/circos/bin/../etc/tracks/axis.conf
+debuggroup output 19.89s generating output
+debuggroup output 20.30s created PNG image /home/jd168902/mb5370-workshops/quast/quast_vibrio/circos/circos.png (885 kb)

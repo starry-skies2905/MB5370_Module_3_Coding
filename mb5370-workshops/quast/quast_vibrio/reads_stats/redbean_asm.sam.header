@@ -1,0 +1,4 @@
+@HD	VN:1.3
+@SQ	SN:ctg1	LN:3344006
+@SQ	SN:ctg2	LN:1764934
+@PG	ID:minimap2	PN:minimap2	CL:minimap2 -t 1 -ax map-ont /home/jd168902/mb5370-workshops/quast/quast_vibrio/quast_corrected_input/redbean_asm.fasta /home/jd168902/mb5370-workshops/quast/amtp4_20x.fastq	VN:2.24-r1122

@@ -1,0 +1,1961 @@
+[11:50:03] This is prokka 1.13.3
+[11:50:03] Written by Torsten Seemann <torsten.seemann@gmail.com>
+[11:50:03] Homepage is https://github.com/tseemann/prokka
+[11:50:03] Local time is Mon May 20 11:50:03 2019
+[11:50:03] You are sci-irc
+[11:50:03] Operating system is linux
+[11:50:03] You have BioPerl 1.007002
+[11:50:03] System has 72 cores.
+[11:50:03] Will use maximum of 8 cores.
+[11:50:03] Annotating as >>> Bacteria <<<
+[11:50:03] Generating locus_tag from 'vibrio.fasta' contents.
+[11:50:03] Setting --locustag MDINHECN from MD5 6d271ec7258516e32e66892fa5d35a2e
+[11:50:03] Creating new output folder: vibrio
+[11:50:03] Running: mkdir -p vibrio
+[11:50:03] Using filename prefix: vibrio.XXX
+[11:50:03] Setting HMMER_NCPU=1
+[11:50:03] Writing log to: vibrio/vibrio.log
+[11:50:03] Command: /fast/sw/miniconda3/envs/prokka/bin/prokka --outdir vibrio --prefix vibrio vibrio.fasta
+[11:50:03] Appending to PATH: /fast/sw/miniconda3/envs/prokka/bin
+[11:50:03] Looking for 'aragorn' - found /fast/sw/miniconda3/envs/prokka/bin/aragorn
+[11:50:03] Determined aragorn version is 1.2
+[11:50:03] Looking for 'barrnap' - found /fast/sw/miniconda3/envs/prokka/bin/barrnap
+[11:50:03] Determined barrnap version is 0.9
+[11:50:03] Looking for 'blastp' - found /fast/sw/miniconda3/envs/prokka/bin/blastp
+[11:50:03] Determined blastp version is 2.7
+[11:50:03] Looking for 'cmpress' - found /fast/sw/miniconda3/envs/prokka/bin/cmpress
+[11:50:03] Determined cmpress version is 1.1
+[11:50:03] Looking for 'cmscan' - found /fast/sw/miniconda3/envs/prokka/bin/cmscan
+[11:50:03] Determined cmscan version is 1.1
+[11:50:03] Looking for 'egrep' - found /usr/bin/egrep
+[11:50:03] Looking for 'find' - found /usr/bin/find
+[11:50:03] Looking for 'grep' - found /usr/bin/grep
+[11:50:03] Looking for 'hmmpress' - found /fast/sw/miniconda3/envs/prokka/bin/hmmpress
+[11:50:03] Determined hmmpress version is 3.2
+[11:50:03] Looking for 'hmmscan' - found /fast/sw/miniconda3/envs/prokka/bin/hmmscan
+[11:50:03] Determined hmmscan version is 3.2
+[11:50:03] Looking for 'java' - found /fast/sw/miniconda3/envs/prokka/bin/java
+[11:50:03] Looking for 'less' - found /usr/bin/less
+[11:50:03] Looking for 'makeblastdb' - found /fast/sw/miniconda3/envs/prokka/bin/makeblastdb
+[11:50:03] Determined makeblastdb version is 2.7
+[11:50:03] Looking for 'minced' - found /fast/sw/miniconda3/envs/prokka/bin/minced
+[11:50:03] Determined minced version is 3.2
+[11:50:03] Looking for 'parallel' - found /fast/sw/miniconda3/envs/prokka/bin/parallel
+[11:50:03] Determined parallel version is 20181022
+[11:50:03] Looking for 'prodigal' - found /fast/sw/miniconda3/envs/prokka/bin/prodigal
+[11:50:03] Determined prodigal version is 2.6
+[11:50:03] Looking for 'prokka-genbank_to_fasta_db' - found /fast/sw/miniconda3/envs/prokka/bin/prokka-genbank_to_fasta_db
+[11:50:03] Looking for 'sed' - found /usr/bin/sed
+[11:50:03] Looking for 'tbl2asn' - found /fast/sw/miniconda3/envs/prokka/bin/tbl2asn
+[11:50:03] Determined tbl2asn version is 25.6
+[11:50:03] Using genetic code table 11.
+[11:50:03] Loading and checking input file: vibrio.fasta
+[11:50:04] Wrote 2 contigs totalling 5164558 bp.
+[11:50:04] Predicting tRNAs and tmRNAs
+[11:50:04] Running: aragorn -l -gc11  -w vibrio\/vibrio\.fna
+[11:50:06] 1 tRNA-Ser c[377745,377839] 37 (tga)
+[11:50:06] 2 tRNA-Gly [1458437,1458511] 34 (tcc)
+[11:50:06] 3 tRNA-Gly [1458537,1458611] 34 (tcc)
+[11:50:06] 4 tRNA-Cys [1479019,1479092] 33 (gca)
+[11:50:06] 5 tRNA-Leu [1482599,1482687] 35 (taa)
+[11:50:06] 6 tRNA-Cys [1482733,1482806] 33 (gca)
+[11:50:06] 7 tRNA-Leu [1500379,1500467] 35 (taa)
+[11:50:06] 8 tRNA-Cys [1500514,1500587] 33 (gca)
+[11:50:06] 1 tRNA-Pro c[326983,327059] 35 (tgg)
+[11:50:06] 2 tmRNA [359677,360043] 91,126 ANDENYALAA**
+[11:50:06] 3 tRNA-Pro [410984,411084] 38 (cgg)
+[11:50:06] 4 tRNA-Trp c[559959,560035] 35 (cca)
+[11:50:06] 5 tRNA-Asp c[560072,560150] 36 (gtc)
+[11:50:06] 6 tRNA-Glu c[563587,563662] 35 (ttc)
+[11:50:06] 7 tRNA-Ala c[563684,563759] 34 (ggc)
+[11:50:06] 8 tRNA-Met [746479,746554] 34 (cat)
+[11:50:06] 9 tRNA-Phe [813438,813513] 34 (gaa)
+[11:50:06] 10 tRNA-Thr [813570,813645] 34 (tgt)
+[11:50:06] 11 tRNA-Phe [813653,813728] 34 (gaa)
+[11:50:06] 12 tRNA-Asn [813785,813860] 34 (gtt)
+[11:50:06] 13 tRNA-Phe [816033,816108] 34 (gaa)
+[11:50:06] 14 tRNA-Thr [816163,816238] 34 (tgt)
+[11:50:06] 15 tRNA-Asn [816260,816335] 34 (gtt)
+[11:50:06] 16 tRNA-Thr [816346,816421] 34 (tgt)
+[11:50:06] 17 tRNA-Asn [816458,816533] 34 (gtt)
+[11:50:06] 18 tRNA-Asp c[839425,839501] 35 (gtc)
+[11:50:06] 19 tRNA-Ala c[842921,842996] 34 (tgc)
+[11:50:06] 20 tRNA-Ile c[843040,843116] 35 (gat)
+[11:50:06] 21 tRNA-Glu c[848432,848507] 35 (ttc)
+[11:50:06] 22 tRNA-Ser c[1083620,1083715] 38 (tga)
+[11:50:06] 23 tRNA-Val c[1087237,1087312] 34 (tac)
+[11:50:06] 24 tRNA-Lys c[1087343,1087418] 34 (ttt)
+[11:50:06] 25 tRNA-Glu c[1087421,1087496] 35 (ttc)
+[11:50:06] 26 tRNA-Glu [1169520,1169595] 35 (ttc)
+[11:50:06] 27 tRNA-Lys [1169598,1169673] 34 (ttt)
+[11:50:06] 28 tRNA-Ala [1169688,1169763] 34 (tgc)
+[11:50:06] 29 tRNA-Val [1169777,1169852] 34 (tac)
+[11:50:06] 30 tRNA-Asp [1173259,1173339] 37 (gtc)
+[11:50:06] 31 tRNA-Trp [1173440,1173516] 35 (cca)
+[11:50:06] 32 tRNA-Arg [1229390,1229466] 35 (ccg)
+[11:50:06] 33 tRNA-His [1229502,1229577] 34 (gtg)
+[11:50:06] 34 tRNA-Pro [1229632,1229709] 35 (tgg)
+[11:50:06] 35 tRNA-His [1229756,1229831] 34 (gtg)
+[11:50:06] 36 tRNA-Pro [1229886,1229963] 35 (tgg)
+[11:50:06] 37 tRNA-Ile [1269780,1269856] 35 (gat)
+[11:50:06] 38 tRNA-Ala [1269900,1269975] 34 (tgc)
+[11:50:06] 39 tRNA-Glu [1275333,1275408] 35 (ttc)
+[11:50:06] 40 tRNA-Lys [1275411,1275486] 34 (ttt)
+[11:50:06] 41 tRNA-Val [1275517,1275592] 34 (tac)
+[11:50:06] 42 tRNA-Asp [1279075,1279151] 34 (gtc)
+[11:50:06] 43 tRNA-Glu [1362314,1362389] 35 (ttc)
+[11:50:06] 44 tRNA-Ile [1367711,1367787] 35 (gat)
+[11:50:06] 45 tRNA-Ala [1367831,1367906] 34 (tgc)
+[11:50:06] 46 tRNA-Asp [1371324,1371402] 36 (gtc)
+[11:50:06] 47 tRNA-Thr [1451198,1451273] 34 (tgt)
+[11:50:06] 48 tRNA-Tyr [1451324,1451408] 35 (gta)
+[11:50:06] 49 tRNA-Gly [1451444,1451518] 34 (tcc)
+[11:50:06] 50 tRNA-Thr [1451532,1451607] 34 (ggt)
+[11:50:06] 51 tRNA-Gly [1482164,1482239] 34 (gcc)
+[11:50:06] 52 tRNA-Met [1482282,1482358] 35 (cat)
+[11:50:06] 53 tRNA-Gly [1482377,1482452] 34 (gcc)
+[11:50:06] 54 tRNA-Met [1482494,1482570] 35 (cat)
+[11:50:06] 55 tRNA-Gly [1482589,1482664] 34 (gcc)
+[11:50:06] 56 tRNA-Met [1482703,1482779] 35 (cat)
+[11:50:06] 57 tRNA-Gly [1482783,1482858] 34 (gcc)
+[11:50:06] 58 tRNA-Met [1482900,1482976] 35 (cat)
+[11:50:06] 59 tRNA-Gly [1482980,1483055] 34 (gcc)
+[11:50:06] 60 tRNA-Gly [1483221,1483296] 34 (gcc)
+[11:50:06] tRNA [1624871,1624962] is a pseudo/wacky gene - skipping.
+[11:50:06] 62 tRNA-Arg [1625037,1625112] 34 (acg)
+[11:50:06] 63 tRNA-Ser [1625137,1625229] 35 (gct)
+[11:50:06] 64 tRNA-Arg [1625325,1625400] 34 (acg)
+[11:50:06] 65 tRNA-Arg [1625465,1625540] 34 (acg)
+[11:50:06] 66 tRNA-Arg [1625604,1625680] 35 (acg)
+[11:50:06] 67 tRNA-Arg [1625743,1625817] 35 (acg)
+[11:50:06] 68 tRNA-Arg [1625882,1625958] 35 (acg)
+[11:50:06] 69 tRNA-Ile [1645079,1645155] 35 (gat)
+[11:50:06] 70 tRNA-Ala [1645199,1645274] 34 (tgc)
+[11:50:06] 71 tRNA-Thr [1648710,1648785] 34 (ggt)
+[11:50:06] 72 tRNA-Leu [1737614,1737697] 35 (gag)
+[11:50:06] 73 tRNA-Met [1737754,1737830] 35 (cat)
+[11:50:06] 74 tRNA-Tyr c[1934541,1934622] 35 (gta)
+[11:50:06] 75 tRNA-Tyr c[1934725,1934809] 35 (gta)
+[11:50:06] 76 tRNA-Tyr c[1934913,1934997] 35 (gta)
+[11:50:06] 77 tRNA-Tyr c[1935100,1935184] 35 (gta)
+[11:50:06] 78 tRNA-Arg c[2005233,2005309] 35 (cct)
+[11:50:06] 79 tRNA-Leu c[2025960,2026044] 35 (tag)
+[11:50:06] 80 tRNA-Met c[2026097,2026173] 35 (cat)
+[11:50:06] 81 tRNA-Leu c[2026177,2026261] 35 (tag)
+[11:50:06] 82 tRNA-Leu c[2026287,2026371] 35 (tag)
+[11:50:06] 83 tRNA-Met c[2026421,2026497] 35 (cat)
+[11:50:06] 84 tRNA-Leu c[2026500,2026584] 35 (tag)
+[11:50:06] 85 tRNA-Gln c[2026635,2026709] 33 (ttg)
+[11:50:06] 86 tRNA-Leu c[2026755,2026839] 35 (tag)
+[11:50:06] 87 tRNA-Gln c[2026890,2026964] 33 (ttg)
+[11:50:06] 88 tRNA-Leu c[2027010,2027094] 35 (tag)
+[11:50:06] 89 tRNA-Gln c[2027223,2027297] 33 (ttg)
+[11:50:06] 90 tRNA-Leu c[2027329,2027413] 35 (tag)
+[11:50:06] 91 tRNA-Gln c[2027464,2027538] 33 (ttg)
+[11:50:06] 92 tRNA-Leu c[2027584,2027668] 35 (tag)
+[11:50:06] 93 tRNA-Gln c[2027720,2027794] 33 (ttg)
+[11:50:06] 94 tRNA-Leu c[2027826,2027910] 35 (tag)
+[11:50:06] 95 tRNA-Met c[2027963,2028039] 35 (cat)
+[11:50:06] 96 tRNA-Gln c[2028118,2028192] 33 (ttg)
+[11:50:06] 97 tRNA-Leu c[2028222,2028306] 35 (tag)
+[11:50:06] 98 tRNA-Met c[2028346,2028422] 35 (cat)
+[11:50:06] 99 tRNA-Asn c[2074042,2074117] 34 (gtt)
+[11:50:06] 100 tRNA-Ser c[2119552,2119645] 36 (tga)
+[11:50:06] 101 tRNA-Pro c[2121781,2121857] 35 (ggg)
+[11:50:06] 102 tRNA-Arg [2145653,2145729] 35 (tct)
+[11:50:06] 103 tRNA-Val c[2810782,2810858] 35 (gac)
+[11:50:06] 104 tRNA-Val c[2810895,2810971] 35 (gac)
+[11:50:06] 105 tRNA-Gly c[3238121,3238196] 34 (gcc)
+[11:50:06] 106 tRNA-Leu c[3238215,3238303] 35 (taa)
+[11:50:06] 107 tRNA-Gly c[3238378,3238453] 34 (gcc)
+[11:50:06] 108 tRNA-Cys c[3238457,3238530] 33 (gca)
+[11:50:06] 109 tRNA-Ser c[3361692,3361779] 35 (gga)
+[11:50:06] Found 116 tRNAs
+[11:50:06] Predicting Ribosomal RNAs
+[11:50:06] Running Barrnap with 8 threads
+[11:50:18] 1 tig00000584 560186 5S ribosomal RNA
+[11:50:18] 2 tig00000584 560404 23S ribosomal RNA
+[11:50:18] 3 tig00000584 563821 16S ribosomal RNA
+[11:50:18] 4 tig00000584 839537 5S ribosomal RNA
+[11:50:18] 5 tig00000584 839740 23S ribosomal RNA
+[11:50:18] 6 tig00000584 843184 16S ribosomal RNA
+[11:50:18] 7 tig00000584 845061 5S ribosomal RNA
+[11:50:18] 8 tig00000584 845264 23S ribosomal RNA
+[11:50:18] 9 tig00000584 848574 16S ribosomal RNA
+[11:50:18] 10 tig00000584 1083790 5S ribosomal RNA
+[11:50:18] 11 tig00000584 1083993 23S ribosomal RNA
+[11:50:18] 12 tig00000584 1087586 16S ribosomal RNA
+[11:50:18] 13 tig00000584 1167879 16S ribosomal RNA
+[11:50:18] 14 tig00000584 1170131 23S ribosomal RNA
+[11:50:18] 15 tig00000584 1173114 5S ribosomal RNA
+[11:50:18] 16 tig00000584 1268159 16S ribosomal RNA
+[11:50:18] 17 tig00000584 1270271 23S ribosomal RNA
+[11:50:18] 18 tig00000584 1273254 5S ribosomal RNA
+[11:50:18] 19 tig00000584 1273689 16S ribosomal RNA
+[11:50:18] 20 tig00000584 1275948 23S ribosomal RNA
+[11:50:18] 21 tig00000584 1278930 5S ribosomal RNA
+[11:50:18] 22 tig00000584 1360695 16S ribosomal RNA
+[11:50:18] 23 tig00000584 1362668 23S ribosomal RNA
+[11:50:18] 24 tig00000584 1365654 5S ribosomal RNA
+[11:50:18] 25 tig00000584 1366089 16S ribosomal RNA
+[11:50:18] 26 tig00000584 1368198 23S ribosomal RNA
+[11:50:18] 27 tig00000584 1371179 5S ribosomal RNA
+[11:50:18] 28 tig00000584 1643479 16S ribosomal RNA
+[11:50:18] 29 tig00000584 1645569 23S ribosomal RNA
+[11:50:18] 30 tig00000584 1648533 5S ribosomal RNA
+[11:50:18] 31 tig00000584 1648845 5S ribosomal RNA
+[11:50:18] Found 31 rRNAs
+[11:50:18] Skipping ncRNA search, enable with --rfam if desired.
+[11:50:18] Total of 146 tRNA + rRNA features
+[11:50:18] Searching for CRISPR repeats
+[11:50:19] Found 0 CRISPRs
+[11:50:19] Predicting coding sequences
+[11:50:19] Contigs total 5164558 bp, so using single mode
+[11:50:19] Running: prodigal -i vibrio\/vibrio\.fna -c -m -g 11 -p single -f sco -q
+[11:50:28] Excluding CDS which overlaps existing RNA (tRNA) at tig00000584:410248..411126 on - strand
+[11:50:28] Excluding CDS which overlaps existing RNA (tRNA) at tig00000584:559794..560261 on - strand
+[11:50:28] Excluding CDS which overlaps existing RNA (rRNA) at tig00000584:560553..560987 on + strand
+[11:50:29] Excluding CDS which overlaps existing RNA (rRNA) at tig00000584:839889..840323 on + strand
+[11:50:29] Excluding CDS which overlaps existing RNA (rRNA) at tig00000584:843864..844007 on - strand
+[11:50:29] Excluding CDS which overlaps existing RNA (rRNA) at tig00000584:1084142..1084576 on + strand
+[11:50:30] Excluding CDS which overlaps existing RNA (rRNA) at tig00000584:1172437..1172871 on - strand
+[11:50:30] Excluding CDS which overlaps existing RNA (rRNA) at tig00000584:1272578..1273012 on - strand
+[11:50:30] Excluding CDS which overlaps existing RNA (rRNA) at tig00000584:1273183..1273395 on + strand
+[11:50:30] Excluding CDS which overlaps existing RNA (tRNA) at tig00000584:1278964..1279341 on + strand
+[11:50:30] Excluding CDS which overlaps existing RNA (rRNA) at tig00000584:1364977..1365411 on - strand
+[11:50:30] Excluding CDS which overlaps existing RNA (rRNA) at tig00000584:1370503..1370937 on - strand
+[11:50:30] Excluding CDS which overlaps existing RNA (tRNA) at tig00000584:1371108..1371482 on + strand
+[11:50:34] Found 6322 CDS
+[11:50:34] Connecting features back to sequences
+[11:50:34] Not using genus-specific database. Try --usegenus to enable it.
+[11:50:34] Annotating CDS, please be patient.
+[11:50:34] Will use 8 CPUs for similarity searching.
+[11:50:36] There are still 6322 unannotated CDS left (started with 6322)
+[11:50:36] Will use blast to search against /fast/sw/miniconda3/envs/prokka/db/kingdom/Bacteria/IS with 8 CPUs
+[11:50:36] Running: cat vibrio\/IS\.faa | parallel --gnu --plain -j 8 --block 94771 --recstart '>' --pipe blastp -query - -db /fast/sw/miniconda3/envs/prokka/db/kingdom/Bacteria/IS -evalue 1e-30 -qcov_hsp_perc 90 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > vibrio\/IS\.blast 2> /dev/null
+[11:50:52] Deleting unwanted file: vibrio/IS.faa
+[11:50:52] Deleting unwanted file: vibrio/IS.blast
+[11:50:54] There are still 6319 unannotated CDS left (started with 6322)
+[11:50:54] Will use blast to search against /fast/sw/miniconda3/envs/prokka/db/kingdom/Bacteria/AMR with 8 CPUs
+[11:50:54] Running: cat vibrio\/AMR\.faa | parallel --gnu --plain -j 8 --block 94697 --recstart '>' --pipe blastp -query - -db /fast/sw/miniconda3/envs/prokka/db/kingdom/Bacteria/AMR -evalue 9.99999999999999e-301 -qcov_hsp_perc 90 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > vibrio\/AMR\.blast 2> /dev/null
+[11:51:07] Deleting unwanted file: vibrio/AMR.faa
+[11:51:07] Deleting unwanted file: vibrio/AMR.blast
+[11:51:08] There are still 6319 unannotated CDS left (started with 6322)
+[11:51:08] Will use blast to search against /fast/sw/miniconda3/envs/prokka/db/kingdom/Bacteria/sprot with 8 CPUs
+[11:51:08] Running: cat vibrio\/sprot\.faa | parallel --gnu --plain -j 8 --block 94697 --recstart '>' --pipe blastp -query - -db /fast/sw/miniconda3/envs/prokka/db/kingdom/Bacteria/sprot -evalue 1e-09 -qcov_hsp_perc 80 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > vibrio\/sprot\.blast 2> /dev/null
+[11:52:07] Modify product: UPF0394 membrane protein XF_0766 => hypothetical protein
+[11:52:07] Modify product: UPF0394 membrane protein XF_0765 => hypothetical protein
+[11:52:07] Modify product: UPF0265 protein YeeX => hypothetical protein
+[11:52:07] Modify product: UPF0502 protein YceH => hypothetical protein
+[11:52:07] Modify product: Uncharacterized protein YbgK => putative protein YbgK
+[11:52:07] Modify product: UPF0271 protein PA4511 => hypothetical protein
+[11:52:07] Modify product: Uncharacterized signaling protein PA1727 => putative signaling protein
+[11:52:07] Modify product: Cytochrome b561 homolog 2 => Cytochrome b561 
+[11:52:07] Modify product: Probable phosphatase YcdX => putative phosphatase YcdX
+[11:52:07] Modify product: Uncharacterized signaling protein PA1727 => putative signaling protein
+[11:52:07] Modify product: Uncharacterized protein YciH => putative protein YciH
+[11:52:07] Modify product: Uncharacterized protein HI_1709 => putative protein
+[11:52:07] Modify product: Uncharacterized HTH-type transcriptional regulator YahB => putative HTH-type transcriptional regulator YahB
+[11:52:07] Modify product: Probable iron export permease protein FetB => putative iron export permease protein FetB
+[11:52:07] Modify product: Probable formate transporter 1 => putative formate transporter 1
+[11:52:07] Modify product: Probable formate transporter 1 => putative formate transporter 1
+[11:52:07] Modify product: UPF0225 protein YchJ => hypothetical protein
+[11:52:07] Modify product: Uncharacterized HTH-type transcriptional regulator YbdO => putative HTH-type transcriptional regulator YbdO
+[11:52:07] Modify product: Uncharacterized protease YdcP => putative protease YdcP
+[11:52:08] Modify product: Co-chaperone protein HscB homolog => Co-chaperone protein HscB 
+[11:52:08] Modify product: Probable lipid II flippase MurJ => putative lipid II flippase MurJ
+[11:52:08] Modify product: UPF0231 protein YacL => hypothetical protein
+[11:52:08] Modify product: Uncharacterized ABC transporter ATP-binding protein YadG => putative ABC transporter ATP-binding protein YadG
+[11:52:08] Modify product: UPF0053 inner membrane protein YfjD => hypothetical protein
+[11:52:08] Modify product: UPF0053 inner membrane protein YfjD => hypothetical protein
+[11:52:08] Modify product: Probable glycerol-3-phosphate acyltransferase => putative glycerol-3-phosphate acyltransferase
+[11:52:08] Modify product: Uncharacterized protein YqeY => putative protein YqeY
+[11:52:08] Modify product: UPF0442 protein YjjB => hypothetical protein
+[11:52:08] Modify product: Monocarboxylate 2-oxoacid-binding periplasmic protein all3028 => Monocarboxylate 2-oxoacid-binding periplasmic protein
+[11:52:08] Modify product: Probable N-acetylneuraminic acid outer membrane channel protein NanC => putative N-acetylneuraminic acid outer membrane channel protein NanC
+[11:52:08] Modify product: Probable 6-phospho-beta-glucosidase => putative 6-phospho-beta-glucosidase
+[11:52:08] Modify product: Uncharacterized ABC transporter ATP-binding protein YheS => putative ABC transporter ATP-binding protein YheS
+[11:52:08] Modify product: Uncharacterized N-acetyltransferase YjaB => putative N-acetyltransferase YjaB
+[11:52:08] Modify product: Uncharacterized protein YedJ => putative protein YedJ
+[11:52:08] Modify product: Probable phosphite transport system-binding protein PtxB => putative phosphite transport system-binding protein PtxB
+[11:52:08] Modify product: Uncharacterized protease YdcP => putative protease YdcP
+[11:52:08] Modify product: Uncharacterized protein MT2054 => putative protein
+[11:52:08] Modify product: S-adenosyl-L-methionine-binding protein RPA0152 => S-adenosyl-L-methionine-binding protein
+[11:52:08] Modify product: Uncharacterized protein YcjY => putative protein YcjY
+[11:52:08] Modify product: STAS-domain containing protein PA14_20770 => STAS-domain containing protein
+[11:52:08] Modify product: Probable transcriptional regulatory protein YeeN => putative transcriptional regulatory protein YeeN
+[11:52:08] Modify product: Uncharacterized oxidoreductase YgfF => putative oxidoreductase YgfF
+[11:52:08] Modify product: Uncharacterized oxidoreductase YgfF => putative oxidoreductase YgfF
+[11:52:08] Modify product: Putative thiamine biosynthesis protein HI_0357 => Putative thiamine biosynthesis protein
+[11:52:08] Modify product: Putative thiamine biosynthesis protein HI_0357 => Putative thiamine biosynthesis protein
+[11:52:08] Modify product: Putative thiamine biosynthesis protein HI_0357 => Putative thiamine biosynthesis protein
+[11:52:08] Modify product: Probable phospholipid-binding lipoprotein MlaA => putative phospholipid-binding lipoprotein MlaA
+[11:52:08] Modify product: UPF0126 inner membrane protein YicG => hypothetical protein
+[11:52:08] Modify product: Probable deferrochelatase/peroxidase YfeX => putative deferrochelatase/peroxidase YfeX
+[11:52:08] Modify product: Uncharacterized ferredoxin-like protein YdhX => putative ferredoxin-like protein YdhX
+[11:52:08] Modify product: UPF0382 inner membrane protein YgdD => hypothetical protein
+[11:52:08] Modify product: Uncharacterized protein YqcC => putative protein YqcC
+[11:52:08] Modify product: GTP cyclohydrolase 1 type 2 homolog => GTP cyclohydrolase 1 type 2 
+[11:52:08] Modify product: Probable DNA endonuclease SmrA => putative DNA endonuclease SmrA
+[11:52:08] Modify product: UPF0253 protein YaeP => hypothetical protein
+[11:52:08] Modify product: Glycine betaine/proline/choline/ectoine transporter VP1456 => Glycine betaine/proline/choline/ectoine transporter
+[11:52:08] Modify product: Uncharacterized hydrolase YxeP => putative hydrolase YxeP
+[11:52:08] Modify product: Ribonuclease TTHA0252 => Ribonuclease
+[11:52:08] Modify product: UPF0053 inner membrane protein YtfL => hypothetical protein
+[11:52:08] Modify product: Uncharacterized protein YfgJ => putative protein YfgJ
+[11:52:08] Modify product: UPF0070 protein HI_0370 => hypothetical protein
+[11:52:09] Modify product: Uncharacterized ABC transporter ATP-binding protein YejF => putative ABC transporter ATP-binding protein YejF
+[11:52:09] Modify product: Uncharacterized isomerase YddE => putative isomerase YddE
+[11:52:09] Modify product: Probable low molecular weight protein-tyrosine-phosphatase AmsI => putative low molecular weight protein-tyrosine-phosphatase AmsI
+[11:52:09] Modify product: Probable membrane transporter protein YfcA => putative membrane transporter protein YfcA
+[11:52:09] Modify product: Pentapeptide repeat protein VPA0095 => Pentapeptide repeat protein
+[11:52:09] Modify product: Uncharacterized ABC transporter ATP-binding protein YknY => putative ABC transporter ATP-binding protein YknY
+[11:52:09] Modify product: Uncharacterized HTH-type transcriptional regulator YahB => putative HTH-type transcriptional regulator YahB
+[11:52:09] Modify product: Uncharacterized isomerase YddE => putative isomerase YddE
+[11:52:09] Modify product: Uncharacterized N-acetyltransferase YvbK => putative N-acetyltransferase YvbK
+[11:52:09] Modify product: Uncharacterized protein YqjZ => putative protein YqjZ
+[11:52:09] Modify product: Probable cyclic di-GMP phosphodiesterase VC_1348 => putative cyclic di-GMP phosphodiesterase
+[11:52:09] Modify product: Uncharacterized protein HI_0854 => putative protein
+[11:52:09] Modify product: Uncharacterized protein YibL => putative protein YibL
+[11:52:09] Modify product: Putative dipeptidase SACOL1801 => Putative dipeptidase
+[11:52:09] Modify product: Putative dipeptidase SACOL1801 => Putative dipeptidase
+[11:52:09] Modify product: Uncharacterized protein YyaP => putative protein YyaP
+[11:52:09] Modify product: Cyclic di-GMP binding protein VCA0042 => Cyclic di-GMP binding protein
+[11:52:09] Modify product: Probable amino-acid metabolite efflux pump => putative amino-acid metabolite efflux pump
+[11:52:09] Modify product: Uncharacterized MFS-type transporter YhjX => putative MFS-type transporter YhjX
+[11:52:09] Modify product: Uncharacterized HTH-type transcriptional regulator YbbH => putative HTH-type transcriptional regulator YbbH
+[11:52:09] Modify product: Glycogen operon protein GlgX homolog => Glycogen operon protein GlgX 
+[11:52:09] Modify product: UPF0438 protein YifE => hypothetical protein
+[11:52:09] Modify product: Probable bifunctional transcriptional activator/DNA repair enzyme AlkA => putative bifunctional transcriptional activator/DNA repair enzyme AlkA
+[11:52:09] Modify product: Uncharacterized protein YcgM => putative protein YcgM
+[11:52:09] Modify product: Acetyltransferase Atu2258 => Acetyltransferase
+[11:52:09] Modify product: Probable glutamine ABC transporter permease protein GlnM => putative glutamine ABC transporter permease protein GlnM
+[11:52:09] Modify product: Uncharacterized oxidoreductase SA2266 => putative oxidoreductase
+[11:52:09] Modify product: Cyclic di-GMP binding protein VCA0042 => Cyclic di-GMP binding protein
+[11:52:09] Modify product: UPF0319 protein HI_1681 => hypothetical protein
+[11:52:09] Modify product: Uncharacterized N-acetyltransferase YsnE => putative N-acetyltransferase YsnE
+[11:52:09] Modify product: UPF0397 protein SP_0482 => hypothetical protein
+[11:52:09] Modify product: Probable L,D-transpeptidase YcfS => putative L,D-transpeptidase YcfS
+[11:52:09] Modify product: Lactate-binding periplasmic protein TTHA0766 => Lactate-binding periplasmic protein
+[11:52:09] Modify product: Putative formate dehydrogenase SA2102 => Putative formate dehydrogenase
+[11:52:09] Modify product: Uncharacterized protein YqjZ => putative protein YqjZ
+[11:52:09] Modify product: Monocarboxylate 2-oxoacid-binding periplasmic protein all3028 => Monocarboxylate 2-oxoacid-binding periplasmic protein
+[11:52:09] Modify product: Uncharacterized signaling protein CC_0091 => putative signaling protein
+[11:52:09] Modify product: Probable cyclic di-GMP phosphodiesterase VC_1348 => putative cyclic di-GMP phosphodiesterase
+[11:52:09] Modify product: Uncharacterized DapA-like lyase => putative DapA-like lyase
+[11:52:09] Modify product: Uncharacterized protein VP1330 => putative protein
+[11:52:09] Modify product: Uncharacterized protein VP1330 => putative protein
+[11:52:09] Modify product: Probable sugar-binding periplasmic protein => putative sugar-binding periplasmic protein
+[11:52:09] Modify product: DNA-binding protein VF_0530 => DNA-binding protein
+[11:52:09] Modify product: Uncharacterized HTH-type transcriptional regulator YahB => putative HTH-type transcriptional regulator YahB
+[11:52:09] Modify product: Solute-binding protein Bamb_6123 => Solute-binding protein
+[11:52:09] Modify product: UPF0053 inner membrane protein YoaE => hypothetical protein
+[11:52:09] Modify product: UPF0178 protein YaiI => hypothetical protein
+[11:52:09] Modify product: UPF0145 protein YbjQ => hypothetical protein
+[11:52:09] Modify product: Uncharacterized HTH-type transcriptional regulator Rv1395 => putative HTH-type transcriptional regulator
+[11:52:10] Modify product: Uncharacterized HTH-type transcriptional regulator YybR => putative HTH-type transcriptional regulator YybR
+[11:52:10] Modify product: Uncharacterized protein YcbX => putative protein YcbX
+[11:52:10] Modify product: Uncharacterized ABC transporter ATP-binding protein YejF => putative ABC transporter ATP-binding protein YejF
+[11:52:10] Modify product: Uncharacterized protein YaeQ => putative protein YaeQ
+[11:52:10] Modify product: Uncharacterized protein HI_0131 => putative protein
+[11:52:10] Modify product: Uncharacterized ABC transporter solute-binding protein YclQ => putative ABC transporter solute-binding protein YclQ
+[11:52:10] Modify product: Uncharacterized ABC transporter solute-binding protein YclQ => putative ABC transporter solute-binding protein YclQ
+[11:52:10] Modify product: Fanconi-associated nuclease 1 homolog => Fanconi-associated nuclease 1 
+[11:52:10] Modify product: Uncharacterized MFS-type transporter YhjX => putative MFS-type transporter YhjX
+[11:52:10] Modify product: Uncharacterized MFS-type transporter YhjX => putative MFS-type transporter YhjX
+[11:52:10] Modify product: Glycine betaine/proline/choline/ectoine transporter VP1456 => Glycine betaine/proline/choline/ectoine transporter
+[11:52:10] Modify product: Glycine betaine/proline/choline/ectoine transporter VP1456 => Glycine betaine/proline/choline/ectoine transporter
+[11:52:10] Modify product: Uncharacterized protein YjbR => putative protein YjbR
+[11:52:10] Modify product: Uncharacterized protein YbiB => putative protein YbiB
+[11:52:10] Modify product: Uncharacterized MFS-type transporter YcaD => putative MFS-type transporter YcaD
+[11:52:10] Modify product: Uncharacterized HTH-type transcriptional regulator Rv1395 => putative HTH-type transcriptional regulator
+[11:52:10] Modify product: Uncharacterized ABC transporter ATP-binding protein YejF => putative ABC transporter ATP-binding protein YejF
+[11:52:10] Modify product: Uncharacterized ABC transporter solute-binding protein YclQ => putative ABC transporter solute-binding protein YclQ
+[11:52:10] Modify product: DNA-binding protein VF_0530 => DNA-binding protein
+[11:52:10] Modify product: Probable acetyl-CoA acyltransferase => putative acetyl-CoA acyltransferase
+[11:52:10] Modify product: Probable acyltransferase YihG => putative acyltransferase YihG
+[11:52:10] Modify product: Probable acrylyl-CoA reductase AcuI => putative acrylyl-CoA reductase AcuI
+[11:52:10] Modify product: Probable acrylyl-CoA reductase AcuI => putative acrylyl-CoA reductase AcuI
+[11:52:10] Modify product: Probable amino-acid-binding protein YxeM => putative amino-acid-binding protein YxeM
+[11:52:10] Modify product: Probable amino-acid permease protein YxeN => putative amino-acid permease protein YxeN
+[11:52:10] Modify product: Probable amino-acid import ATP-binding protein YxeO => putative amino-acid import ATP-binding protein YxeO
+[11:52:10] Modify product: Probable chromosome-partitioning protein ParB => putative chromosome-partitioning protein ParB
+[11:52:10] Modify product: Probable glutamine ABC transporter permease protein GlnM => putative glutamine ABC transporter permease protein GlnM
+[11:52:10] Modify product: Uncharacterized HTH-type transcriptional regulator YahB => putative HTH-type transcriptional regulator YahB
+[11:52:10] Modify product: Probable bacterial non-heme ferritin => putative bacterial non-heme ferritin
+[11:52:10] Modify product: Uncharacterized protein HI_0933 => putative protein
+[11:52:10] Modify product: Probable protein kinase UbiB => putative protein kinase UbiB
+[11:52:10] Modify product: Uncharacterized metal-dependent hydrolase YcfH => putative metal-dependent hydrolase YcfH
+[11:52:10] Modify product: Probable GTP-binding protein EngB => putative GTP-binding protein EngB
+[11:52:10] Modify product: Uncharacterized protein YqiC => putative protein YqiC
+[11:52:10] Modify product: Uncharacterized HTH-type transcriptional regulator HI_0893 => putative HTH-type transcriptional regulator
+[11:52:10] Modify product: UPF0276 protein CCNA_03000 => hypothetical protein
+[11:52:10] Modify product: UPF0056 inner membrane protein YhgN => hypothetical protein
+[11:52:10] Modify product: UPF0056 inner membrane protein YhgN => hypothetical protein
+[11:52:10] Modify product: UPF0758 protein => hypothetical protein
+[11:52:10] Modify product: Uncharacterized lipoprotein GfcB => putative lipoprotein GfcB
+[11:52:10] Modify product: Uncharacterized protein YibN => putative protein YibN
+[11:52:10] Modify product: Protein SlyX homolog => Protein SlyX 
+[11:52:10] Modify product: UPF0597 protein YhaM => hypothetical protein
+[11:52:10] Modify product: Uncharacterized ABC transporter ATP-binding protein Rv0986 => putative ABC transporter ATP-binding protein
+[11:52:10] Modify product: Uncharacterized protein YtfJ => putative protein YtfJ
+[11:52:10] Modify product: UPF0307 protein YjgA => hypothetical protein
+[11:52:10] Modify product: RutC family protein HI_0719 => RutC family protein
+[11:52:11] Modify product: Putative 2-hydroxyacid dehydrogenase HI_1556 => Putative 2-hydroxyacid dehydrogenase
+[11:52:11] Modify product: Cyclic di-GMP phosphodiesterase PA4108 => Cyclic di-GMP phosphodiesterase
+[11:52:11] Modify product: UPF0149 protein HI_0817 => hypothetical protein
+[11:52:11] Modify product: UPF0111 protein HI_1603 => hypothetical protein
+[11:52:11] Modify product: UPF0126 inner membrane protein YadS => hypothetical protein
+[11:52:11] Modify product: Uncharacterized protease YhbU => putative protease YhbU
+[11:52:11] Modify product: Uncharacterized signaling protein PA1727 => putative signaling protein
+[11:52:11] Modify product: Uncharacterized protein YjjI => putative protein YjjI
+[11:52:11] Modify product: Uncharacterized protein YjjI => putative protein YjjI
+[11:52:11] Modify product: Probable TonB-dependent receptor BfrD => putative TonB-dependent receptor BfrD
+[11:52:11] Modify product: Probable diguanylate cyclase DgcQ => putative diguanylate cyclase DgcQ
+[11:52:11] Modify product: Probable formate transporter 1 => putative formate transporter 1
+[11:52:11] Modify product: Uncharacterized protein YbdM => putative protein YbdM
+[11:52:11] Modify product: Probable transcriptional regulatory protein YedW => putative transcriptional regulatory protein YedW
+[11:52:11] Modify product: Probable transcriptional regulatory protein TcrX => putative transcriptional regulatory protein TcrX
+[11:52:11] Modify product: Probable phosphite transport system-binding protein PtxB => putative phosphite transport system-binding protein PtxB
+[11:52:11] Modify product: Uncharacterized ABC transporter ATP-binding protein YbiT => putative ABC transporter ATP-binding protein YbiT
+[11:52:11] Modify product: Probable copper-transporting ATPase PacS => putative copper-transporting ATPase PacS
+[11:52:11] Modify product: Putative multidrug export ATP-binding/permease protein SA1683 => Putative multidrug export ATP-binding/permease protein
+[11:52:11] Modify product: Uncharacterized protein HI_1672 => putative protein
+[11:52:11] Modify product: Uncharacterized protein HI_1672 => putative protein
+[11:52:11] Modify product: UPF0234 protein HI_1034 => hypothetical protein
+[11:52:11] Modify product: Probable D-xylose utilization operon transcriptional repressor => putative D-xylose utilization operon transcriptional repressor
+[11:52:11] Modify product: UPF0301 protein VC_0467 => hypothetical protein
+[11:52:11] Modify product: UPF0235 protein YggU => hypothetical protein
+[11:52:11] Modify product: Probable Fe(2+)-trafficking protein => putative Fe(2+)-trafficking protein
+[11:52:11] Modify product: Probable phospholipid-binding protein MlaC => putative phospholipid-binding protein MlaC
+[11:52:11] Modify product: Probable phospholipid ABC transporter-binding protein MlaD => putative phospholipid ABC transporter-binding protein MlaD
+[11:52:11] Modify product: Probable phospholipid ABC transporter permease protein MlaE => putative phospholipid ABC transporter permease protein MlaE
+[11:52:11] Modify product: Probable phospholipid import ATP-binding protein MlaF => putative phospholipid import ATP-binding protein MlaF
+[11:52:11] Modify product: Probable cyclic di-GMP phosphodiesterase VC_1348 => putative cyclic di-GMP phosphodiesterase
+[11:52:11] Modify product: UPF0039 protein Rv2851c => hypothetical protein
+[11:52:11] Modify product: Uncharacterized ABC transporter ATP-binding protein YheS => putative ABC transporter ATP-binding protein YheS
+[11:52:11] Modify product: Uncharacterized ABC transporter ATP-binding protein YheS => putative ABC transporter ATP-binding protein YheS
+[11:52:11] Modify product: UPF0270 protein PA3463 => hypothetical protein
+[11:52:11] Modify product: UPF0056 inner membrane protein YhgN => hypothetical protein
+[11:52:11] Modify product: Probable 3-phenylpropionic acid transporter => putative 3-phenylpropionic acid transporter
+[11:52:11] Modify product: Probable 3-phenylpropionic acid transporter => putative 3-phenylpropionic acid transporter
+[11:52:11] Modify product: Probable tRNA-dihydrouridine synthase => putative tRNA-dihydrouridine synthase
+[11:52:11] Modify product: Probable tRNA-dihydrouridine synthase => putative tRNA-dihydrouridine synthase
+[11:52:11] Modify product: UPF0053 protein Rv2366c => hypothetical protein
+[11:52:11] Modify product: Uncharacterized protein HI_0431 => putative protein
+[11:52:11] Modify product: UPF0758 protein CT0611 => hypothetical protein
+[11:52:11] Modify product: UPF0701 protein HI_0467 => hypothetical protein
+[11:52:11] Modify product: UPF0761 membrane protein YihY => hypothetical protein
+[11:52:11] Modify product: UPF0073 inner membrane protein YqfA => hypothetical protein
+[11:52:11] Modify product: Probable peptidoglycan glycosyltransferase FtsW => putative peptidoglycan glycosyltransferase FtsW
+[11:52:11] Modify product: Probable peptidoglycan glycosyltransferase FtsW => putative peptidoglycan glycosyltransferase FtsW
+[11:52:11] Modify product: Probable membrane transporter protein YfcA => putative membrane transporter protein YfcA
+[11:52:11] Modify product: Probable membrane transporter protein YfcA => putative membrane transporter protein YfcA
+[11:52:11] Modify product: UPF0246 protein YaaA => hypothetical protein
+[11:52:11] Modify product: UPF0246 protein YaaA => hypothetical protein
+[11:52:11] Modify product: Uncharacterized metal-dependent hydrolase YjjV => putative metal-dependent hydrolase YjjV
+[11:52:11] Modify product: Probable inner membrane protein Smp => putative inner membrane protein Smp
+[11:52:12] Modify product: UPF0255 protein VV1_0328 => hypothetical protein
+[11:52:12] Modify product: Probable amino-acid-binding protein YxeM => putative amino-acid-binding protein YxeM
+[11:52:12] Modify product: UPF0250 protein YbeD => hypothetical protein
+[11:52:12] Modify product: Uncharacterized protein YbbN => putative protein YbbN
+[11:52:12] Modify product: Epimerase family protein SA0724 => Epimerase family protein
+[11:52:12] Modify product: Probable lipoprotein YiaD => putative lipoprotein YiaD
+[11:52:12] Modify product: Uncharacterized protein YfgD => putative protein YfgD
+[11:52:12] Modify product: Probable phosphatase Rv3661 => putative phosphatase
+[11:52:12] Modify product: UPF0098 protein YbcL => hypothetical protein
+[11:52:12] Modify product: UPF0434 protein YcaR => hypothetical protein
+[11:52:12] Modify product: UPF0304 protein YfbU => hypothetical protein
+[11:52:12] Modify product: Chemotaxis protein CheY homolog => Chemotaxis protein CheY 
+[11:52:12] Modify product: Uncharacterized signaling protein CC_0091 => putative signaling protein
+[11:52:12] Modify product: Uncharacterized protein YciO => putative protein YciO
+[11:52:12] Modify product: Cyclic di-GMP phosphodiesterase VC_1295 => Cyclic di-GMP phosphodiesterase
+[11:52:12] Modify product: Cyclic di-GMP phosphodiesterase VC_1295 => Cyclic di-GMP phosphodiesterase
+[11:52:12] Modify product: Uncharacterized protein YcjX => putative protein YcjX
+[11:52:12] Modify product: Uncharacterized protein YcjX => putative protein YcjX
+[11:52:12] Modify product: Uncharacterized protein YcjX => putative protein YcjX
+[11:52:12] Modify product: UPF0283 membrane protein YcjF => hypothetical protein
+[11:52:12] Modify product: Monocarboxylate 2-oxoacid-binding periplasmic protein all3028 => Monocarboxylate 2-oxoacid-binding periplasmic protein
+[11:52:12] Modify product: Virulence protein STM3117 => Virulence protein
+[11:52:12] Modify product: Probable manganese/zinc-exporting P-type ATPase => putative manganese/zinc-exporting P-type ATPase
+[11:52:12] Modify product: Probable manganese/zinc-exporting P-type ATPase => putative manganese/zinc-exporting P-type ATPase
+[11:52:12] Modify product: Probable ATP-dependent transporter SufC => putative ATP-dependent transporter SufC
+[11:52:12] Modify product: Probable ATP-dependent transporter SufC => putative ATP-dependent transporter SufC
+[11:52:12] Modify product: Probable hydrogen peroxide-inducible genes activator => putative hydrogen peroxide-inducible genes activator
+[11:52:12] Modify product: Uncharacterized ABC transporter ATP-binding protein Rv0986 => putative ABC transporter ATP-binding protein
+[11:52:12] Modify product: Probable arabinose-binding protein => putative arabinose-binding protein
+[11:52:12] Modify product: UPF0352 protein VP2129 => hypothetical protein
+[11:52:12] Modify product: UPF0056 inner membrane protein MarC => hypothetical protein
+[11:52:12] Modify product: Bifunctional protein FolD => Bifunctional protein FolD protein
+[11:52:12] Modify product: Probable sugar-binding periplasmic protein => putative sugar-binding periplasmic protein
+[11:52:12] Modify product: Probable ATP-dependent helicase DinG homolog => putative ATP-dependent helicase DinG 
+[11:52:12] Modify product: Uncharacterized metal-dependent hydrolase YcfH => putative metal-dependent hydrolase YcfH
+[11:52:12] Modify product: Uncharacterized oxidoreductase YciK => putative oxidoreductase YciK
+[11:52:12] Modify product: Probable protease SohB => putative protease SohB
+[11:52:12] Modify product: Probable multidrug resistance protein EmrK => putative multidrug resistance protein EmrK
+[11:52:12] Modify product: UPF0324 inner membrane protein YeiH => hypothetical protein
+[11:52:12] Modify product: Uncharacterized lipoprotein YbaY => putative lipoprotein YbaY
+[11:52:12] Modify product: Uncharacterized ABC transporter ATP-binding protein YknY => putative ABC transporter ATP-binding protein YknY
+[11:52:13] Modify product: UPF0208 membrane protein YfbV => hypothetical protein
+[11:52:13] Modify product: UPF0227 protein YcfP => hypothetical protein
+[11:52:13] Modify product: UPF0056 inner membrane protein MarC => hypothetical protein
+[11:52:13] Modify product: Uncharacterized ABC transporter ATP-binding protein YlmA => putative ABC transporter ATP-binding protein YlmA
+[11:52:13] Modify product: UPF0299 membrane protein YohJ => hypothetical protein
+[11:52:13] Modify product: Cyclic di-GMP phosphodiesterase PA4108 => Cyclic di-GMP phosphodiesterase
+[11:52:13] Modify product: Uncharacterized protein HI_1163 => putative protein
+[11:52:13] Modify product: Probable lipoprotein YiaD => putative lipoprotein YiaD
+[11:52:13] Modify product: Uncharacterized HTH-type transcriptional regulator HI_0186 => putative HTH-type transcriptional regulator
+[11:52:13] Modify product: Probable hydrolase YcaC => putative hydrolase YcaC
+[11:52:13] Modify product: Probable hydrolase YcaC => putative hydrolase YcaC
+[11:52:13] Modify product: UPF0263 protein YciU => hypothetical protein
+[11:52:13] Modify product: Probable intracellular septation protein A => putative intracellular septation protein A
+[11:52:13] Modify product: Uncharacterized acyl-CoA thioester hydrolase HI_0827 => putative acyl-CoA thioester hydrolase
+[11:52:13] Modify product: Probable manganese-dependent inorganic pyrophosphatase => putative manganese-dependent inorganic pyrophosphatase
+[11:52:13] Modify product: UPF0319 protein HI_1681 => hypothetical protein
+[11:52:13] Modify product: Probable ATP-dependent helicase DinG => putative ATP-dependent helicase DinG
+[11:52:13] Modify product: Probable membrane transporter protein YfcA => putative membrane transporter protein YfcA
+[11:52:13] Modify product: Uncharacterized glycosyltransferase sll0501 => putative glycosyltransferase
+[11:52:13] Cleaned 272 /product names
+[11:52:13] Deleting unwanted file: vibrio/sprot.faa
+[11:52:13] Deleting unwanted file: vibrio/sprot.blast
+[11:52:13] There are still 3130 unannotated CDS left (started with 6322)
+[11:52:13] Will use hmmer3 to search against /fast/sw/miniconda3/envs/prokka/db/hmm/HAMAP.hmm with 8 CPUs
+[11:52:13] Running: cat vibrio\/HAMAP\.hmm\.faa | parallel --gnu --plain -j 8 --block 41630 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /fast/sw/miniconda3/envs/prokka/db/hmm/HAMAP.hmm /dev/stdin > vibrio\/HAMAP\.hmm\.hmmer3 2> /dev/null
+[11:53:12] Modify product: Uncharacterized MFS-type transporter YcaD => putative MFS-type transporter YcaD
+[11:53:12] Modify product: Uncharacterized Nudix hydrolase NudL => putative Nudix hydrolase NudL
+[11:53:12] Modify product: Uncharacterized Nudix hydrolase NudL => putative Nudix hydrolase NudL
+[11:53:13] Cleaned 3 /product names
+[11:53:13] Deleting unwanted file: vibrio/HAMAP.hmm.faa
+[11:53:13] Deleting unwanted file: vibrio/HAMAP.hmm.hmmer3
+[11:53:13] Labelling remaining 2837 proteins as 'hypothetical protein'
+[11:53:13] Possible /pseudo 'Tyrosine-specific transport protein' at tig00000017 position 32318
+[11:53:13] Possible /pseudo 'Transketolase 1' at tig00000017 position 46948
+[11:53:13] Possible /pseudo 'NAD/NADP-dependent betaine aldehyde dehydrogenase' at tig00000017 position 100951
+[11:53:13] Possible /pseudo 'Linear gramicidin synthase subunit B' at tig00000017 position 123702
+[11:53:13] Possible /pseudo 'Linear gramicidin synthase subunit B' at tig00000017 position 125653
+[11:53:13] Possible /pseudo 'Iron(3+)-hydroxamate import ATP-binding protein FhuC' at tig00000017 position 134084
+[11:53:13] Possible /pseudo 'NADPH-dependent curcumin reductase' at tig00000017 position 166055
+[11:53:13] Possible /pseudo 'Catalase-peroxidase' at tig00000017 position 169227
+[11:53:13] Possible /pseudo 'Fumarate hydratase class II' at tig00000017 position 175918
+[11:53:13] Possible /pseudo 'Na(+)-translocating NADH-quinone reductase subunit B' at tig00000017 position 205661
+[11:53:13] Possible /pseudo 'Maltose-binding periplasmic protein' at tig00000017 position 239053
+[11:53:13] Possible /pseudo 'Protein translocase subunit SecD' at tig00000017 position 253313
+[11:53:13] Possible /pseudo 'Threonine--tRNA ligase' at tig00000017 position 275081
+[11:53:13] Possible /pseudo 'Threonine--tRNA ligase' at tig00000017 position 275512
+[11:53:13] Possible /pseudo 'Threonine--tRNA ligase' at tig00000017 position 276020
+[11:53:13] Possible /pseudo 'Bifunctional NAD(P)H-hydrate repair enzyme Nnr' at tig00000017 position 277222
+[11:53:13] Possible /pseudo 'Vitamin B12 import system permease protein BtuC' at tig00000017 position 301862
+[11:53:13] Possible /pseudo 'Phosphoenolpyruvate synthase regulatory protein' at tig00000017 position 304274
+[11:53:13] Possible /pseudo 'Phosphoenolpyruvate synthase' at tig00000017 position 305355
+[11:53:13] Possible /pseudo 'Phosphoenolpyruvate synthase' at tig00000017 position 305836
+[11:53:13] Possible /pseudo 'Ribokinase' at tig00000017 position 333580
+[11:53:13] Possible /pseudo 'Ribokinase' at tig00000017 position 333849
+[11:53:13] Possible /pseudo 'Ribose import permease protein RbsC' at tig00000017 position 335783
+[11:53:13] Possible /pseudo 'Aminomethyltransferase' at tig00000017 position 344502
+[11:53:13] Possible /pseudo 'Serine hydroxymethyltransferase 2' at tig00000017 position 347015
+[11:53:13] Possible /pseudo '6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating' at tig00000017 position 383760
+[11:53:13] Possible /pseudo 'Periplasmic alpha-amylase' at tig00000017 position 415692
+[11:53:13] Possible /pseudo 'Caffeate CoA-transferase' at tig00000017 position 459003
+[11:53:13] Possible /pseudo 'Sensor histidine kinase RcsC' at tig00000017 position 475314
+[11:53:13] Possible /pseudo 'Delta(1)-pyrroline-2-carboxylate reductase' at tig00000017 position 484245
+[11:53:13] Possible /pseudo 'putative protein' at tig00000017 position 486745
+[11:53:13] Possible /pseudo 'NADP-dependent fatty aldehyde dehydrogenase' at tig00000017 position 488557
+[11:53:13] Possible /pseudo 'Periplasmic oligopeptide-binding protein' at tig00000017 position 504431
+[11:53:13] Possible /pseudo 'Microbial collagenase' at tig00000017 position 533328
+[11:53:13] Possible /pseudo 'Microbial collagenase' at tig00000017 position 537888
+[11:53:13] Possible /pseudo 'Microbial collagenase' at tig00000017 position 539162
+[11:53:13] Possible /pseudo 'Acyl carrier protein' at tig00000017 position 561223
+[11:53:13] Possible /pseudo 'Biosynthetic arginine decarboxylase' at tig00000017 position 580043
+[11:53:13] Possible /pseudo 'Urease subunit alpha' at tig00000017 position 605163
+[11:53:13] Possible /pseudo 'Urease subunit alpha' at tig00000017 position 606248
+[11:53:13] Possible /pseudo 'Urease accessory protein UreD' at tig00000017 position 607871
+[11:53:13] Possible /pseudo 'Glycine betaine transporter 2' at tig00000017 position 651928
+[11:53:13] Possible /pseudo 'Dimethyl sulfoxide reductase DmsA' at tig00000017 position 666393
+[11:53:13] Possible /pseudo 'Glucosylglycerate phosphorylase' at tig00000017 position 676341
+[11:53:13] Possible /pseudo 'Putative alkyl/aryl-sulfatase YjcS' at tig00000017 position 713954
+[11:53:13] Possible /pseudo 'Phosphate-import permease protein PhnE' at tig00000017 position 715962
+[11:53:13] Possible /pseudo 'D-aminoacylase' at tig00000017 position 740008
+[11:53:13] Possible /pseudo 'D-tagatose-1,6-bisphosphate aldolase subunit KbaZ' at tig00000017 position 754165
+[11:53:13] Possible /pseudo 'Glucitol operon repressor' at tig00000017 position 756070
+[11:53:13] Possible /pseudo 'Nitric oxide reductase FlRd-NAD(+) reductase' at tig00000017 position 766367
+[11:53:13] Possible /pseudo 'Epoxide hydrolase A' at tig00000017 position 779536
+[11:53:13] Possible /pseudo 'Chemotaxis response regulator protein-glutamate methylesterase' at tig00000017 position 823301
+[11:53:13] Possible /pseudo 'Methyl-accepting chemotaxis protein II' at tig00000017 position 825933
+[11:53:13] Possible /pseudo 'Methyl-accepting chemotaxis protein II' at tig00000017 position 826072
+[11:53:13] Possible /pseudo 'Chemotaxis protein CheW' at tig00000017 position 828771
+[11:53:13] Possible /pseudo 'tRNA(Met) cytidine acetyltransferase TmcA' at tig00000017 position 833515
+[11:53:13] Possible /pseudo 'Oligopeptide transport ATP-binding protein OppF' at tig00000017 position 841558
+[11:53:13] Possible /pseudo 'putative oxidoreductase YgfF' at tig00000017 position 847870
+[11:53:13] Possible /pseudo 'Cysteine--tRNA ligase' at tig00000017 position 854987
+[11:53:13] Possible /pseudo 'Malate synthase A' at tig00000017 position 865446
+[11:53:13] Possible /pseudo '2-hydroxy-3-oxopropionate reductase' at tig00000017 position 870065
+[11:53:13] Possible /pseudo 'Glycerate 3-kinase' at tig00000017 position 874291
+[11:53:13] Possible /pseudo 'Putative pseudouridine methyltransferase' at tig00000017 position 874991
+[11:53:13] Possible /pseudo 'HTH-type transcriptional regulator SgrR' at tig00000017 position 876201
+[11:53:13] Possible /pseudo 'Putative thiamine biosynthesis protein' at tig00000017 position 911999
+[11:53:13] Possible /pseudo 'Putative thiamine biosynthesis protein' at tig00000017 position 912307
+[11:53:13] Possible /pseudo 'Sodium-dependent dicarboxylate transporter SdcS' at tig00000017 position 947365
+[11:53:13] Possible /pseudo 'Inner membrane transport protein YdhP' at tig00000017 position 962272
+[11:53:13] Possible /pseudo 'Gamma-glutamylputrescine synthetase PuuA' at tig00000017 position 965743
+[11:53:13] Possible /pseudo 'NADP/NAD-dependent aldehyde dehydrogenase PuuC' at tig00000017 position 968462
+[11:53:13] Possible /pseudo 'Gamma-glutamylputrescine oxidoreductase' at tig00000017 position 969646
+[11:53:13] Possible /pseudo 'Gamma-glutamylputrescine oxidoreductase' at tig00000017 position 970509
+[11:53:13] Possible /pseudo '4-aminobutyrate aminotransferase PuuE' at tig00000017 position 974831
+[11:53:13] Possible /pseudo 'Putative dipeptidase' at tig00000017 position 988792
+[11:53:13] Possible /pseudo 'HTH-type transcriptional regulator MalT' at tig00000017 position 994713
+[11:53:13] Possible /pseudo 'Maltodextrin phosphorylase' at tig00000017 position 999446
+[11:53:13] Possible /pseudo 'Maltodextrin phosphorylase' at tig00000017 position 999871
+[11:53:13] Possible /pseudo '1,4-alpha-glucan branching enzyme GlgB' at tig00000017 position 1003682
+[11:53:13] Possible /pseudo 'Adenosine deaminase' at tig00000017 position 1019155
+[11:53:13] Possible /pseudo 'PTS-dependent dihydroxyacetone kinase 2, dihydroxyacetone-binding subunit DhaK' at tig00000017 position 1076088
+[11:53:13] Possible /pseudo 'L-erythrulose-1-phosphate isomerase' at tig00000017 position 1077705
+[11:53:13] Possible /pseudo 'N-acetylmannosamine kinase' at tig00000017 position 1094227
+[11:53:13] Possible /pseudo 'N-acetylmannosamine kinase' at tig00000017 position 1094347
+[11:53:13] Possible /pseudo 'Sialic acid TRAP transporter large permease protein SiaM' at tig00000017 position 1098240
+[11:53:13] Possible /pseudo 'N-acetylneuraminate epimerase' at tig00000017 position 1100770
+[11:53:13] Possible /pseudo 'N-acetylneuraminate epimerase' at tig00000017 position 1101459
+[11:53:13] Possible /pseudo 'N-acetylneuraminate epimerase' at tig00000017 position 1101825
+[11:53:13] Possible /pseudo 'Na(+)/H(+) antiporter NhaD' at tig00000017 position 1121247
+[11:53:13] Possible /pseudo 'Putative alkyl/aryl-sulfatase YjcS' at tig00000017 position 1127025
+[11:53:13] Possible /pseudo 'Glutamine transport ATP-binding protein GlnQ' at tig00000017 position 1154127
+[11:53:13] Possible /pseudo 'HTH-type transcriptional regulator SgrR' at tig00000017 position 1161000
+[11:53:13] Possible /pseudo 'Tryptophanase' at tig00000017 position 1200001
+[11:53:13] Possible /pseudo 'Chitinase A' at tig00000017 position 1201798
+[11:53:13] Possible /pseudo 'Exoribonuclease 2' at tig00000017 position 1249234
+[11:53:13] Possible /pseudo 'Cytosine permease' at tig00000017 position 1273126
+[11:53:13] Possible /pseudo 'L-methionine/branched-chain amino acid exporter YjeH' at tig00000017 position 1283397
+[11:53:13] Possible /pseudo 'Regulatory protein LuxO' at tig00000017 position 1350204
+[11:53:13] Possible /pseudo 'Electron transport complex subunit RsxG' at tig00000017 position 1357732
+[11:53:13] Possible /pseudo 'D-alanyl-D-alanine carboxypeptidase DacA' at tig00000017 position 1361538
+[11:53:13] Possible /pseudo 'Alcohol dehydrogenase 2' at tig00000017 position 1370038
+[11:53:13] Possible /pseudo 'Glyoxalase ElbB' at tig00000017 position 1371259
+[11:53:13] Possible /pseudo '2-aminoethylphosphonate--pyruvate transaminase' at tig00000017 position 1378889
+[11:53:13] Possible /pseudo 'ATPase RavA' at tig00000017 position 1403105
+[11:53:13] Possible /pseudo 'Multidrug resistance protein D' at tig00000017 position 1411343
+[11:53:13] Possible /pseudo 'putative MFS-type transporter YhjX' at tig00000017 position 1435349
+[11:53:13] Possible /pseudo 'Glycine betaine/proline/choline/ectoine transporter' at tig00000017 position 1437292
+[11:53:13] Possible /pseudo 'Electron transfer flavoprotein-ubiquinone oxidoreductase' at tig00000017 position 1442771
+[11:53:13] Possible /pseudo 'Acetyl-CoA acetyltransferase' at tig00000017 position 1468642
+[11:53:13] Possible /pseudo '3-hydroxyisobutyrate dehydrogenase' at tig00000017 position 1474269
+[11:53:13] Possible /pseudo 'Quinone-dependent D-lactate dehydrogenase' at tig00000017 position 1481068
+[11:53:13] Possible /pseudo 'Quinone-dependent D-lactate dehydrogenase' at tig00000017 position 1481492
+[11:53:13] Possible /pseudo 'Nitrate reductase' at tig00000017 position 1489869
+[11:53:13] Possible /pseudo 'Nitrite reductase [NAD(P)H]' at tig00000017 position 1499011
+[11:53:13] Possible /pseudo 'Nuclease SbcCD subunit D' at tig00000017 position 1505630
+[11:53:13] Possible /pseudo 'CAI-1 autoinducer sensor kinase/phosphatase CqsS' at tig00000017 position 1511331
+[11:53:13] Possible /pseudo 'CAI-1 autoinducer synthase' at tig00000017 position 1512411
+[11:53:13] Possible /pseudo 'H(+)/Cl(-) exchange transporter ClcA' at tig00000017 position 1514655
+[11:53:13] Possible /pseudo 'Ribosome biogenesis GTPase A' at tig00000017 position 1517943
+[11:53:13] Possible /pseudo 'Cinnamate reductase' at tig00000017 position 1519164
+[11:53:13] Possible /pseudo 'Cinnamate reductase' at tig00000017 position 1519373
+[11:53:13] Possible /pseudo 'Fatty acid oxidation complex subunit alpha' at tig00000017 position 1523375
+[11:53:13] Possible /pseudo 'Thermolabile hemolysin' at tig00000017 position 1593812
+[11:53:13] Possible /pseudo 'Pre-pro-metalloprotease PrtV' at tig00000017 position 1597399
+[11:53:13] Possible /pseudo 'Anaerobic ribonucleoside-triphosphate reductase' at tig00000017 position 1612996
+[11:53:13] Possible /pseudo 'Autoinducer 2-binding periplasmic protein LuxP' at tig00000017 position 1625052
+[11:53:13] Possible /pseudo 'Putative aliphatic sulfonates transport permease protein SsuC' at tig00000017 position 1639509
+[11:53:13] Possible /pseudo 'Enoyl-[acyl-carrier-protein] reductase [NADH]' at tig00000017 position 1645571
+[11:53:13] Possible /pseudo 'UDP-glucose 4-epimerase' at tig00000017 position 1656308
+[11:53:13] Possible /pseudo 'Cytochrome c-type protein NapC' at tig00000017 position 1657740
+[11:53:13] Possible /pseudo 'Beta-barrel assembly-enhancing protease' at tig00000017 position 1693330
+[11:53:13] Possible /pseudo 'L-threonine 3-dehydrogenase' at tig00000017 position 1714234
+[11:53:13] Possible /pseudo 'Peptidase T' at tig00000017 position 1721156
+[11:53:13] Possible /pseudo 'Arsenical-resistance protein Acr3' at tig00000017 position 1725496
+[11:53:13] Possible /pseudo 'NAD(P) transhydrogenase subunit beta' at tig00000017 position 1761528
+[11:53:13] Possible /pseudo 'NAD(P) transhydrogenase subunit alpha' at tig00000017 position 1762720
+[11:53:13] Possible /pseudo 'Cobyric acid synthase' at tig00000017 position 1770951
+[11:53:13] Possible /pseudo 'PTS system fructose-specific EIIB'BC component' at tig00000017 position 1777197
+[11:53:13] Possible /pseudo 'putative formate transporter 1' at tig00000584 position 6991
+[11:53:13] Possible /pseudo 'ATP-dependent Clp protease ATP-binding subunit ClpA' at tig00000584 position 13888
+[11:53:13] Possible /pseudo 'ATP-dependent Clp protease ATP-binding subunit ClpA' at tig00000584 position 14860
+[11:53:13] Possible /pseudo 'Aspartate--tRNA ligase' at tig00000584 position 20333
+[11:53:13] Possible /pseudo 'Aspartate--tRNA ligase' at tig00000584 position 20770
+[11:53:13] Possible /pseudo 'Long-chain-fatty-acid--CoA ligase' at tig00000584 position 30645
+[11:53:13] Possible /pseudo 'Chromosome partition protein MukB' at tig00000584 position 36709
+[11:53:13] Possible /pseudo 'Chromosome partition protein MukB' at tig00000584 position 38036
+[11:53:13] Possible /pseudo 'Chromosome partition protein MukB' at tig00000584 position 38487
+[11:53:13] Possible /pseudo 'Chromosome partition protein MukE' at tig00000584 position 39061
+[11:53:13] Possible /pseudo 'HTH-type transcriptional repressor PurR' at tig00000584 position 45113
+[11:53:13] Possible /pseudo 'Glycogen synthase' at tig00000584 position 48999
+[11:53:13] Possible /pseudo 'DNA topoisomerase 1' at tig00000584 position 54808
+[11:53:13] Possible /pseudo '3-phosphoshikimate 1-carboxyvinyltransferase' at tig00000584 position 57539
+[11:53:13] Possible /pseudo 'Protein ClpV1' at tig00000584 position 113411
+[11:53:13] Possible /pseudo 'Recombination protein RecR' at tig00000584 position 139572
+[11:53:13] Possible /pseudo 'Putative NAD(P)H nitroreductase YdjA' at tig00000584 position 146487
+[11:53:13] Possible /pseudo 'Cytochrome c-type biogenesis protein CcmF' at tig00000584 position 158816
+[11:53:13] Possible /pseudo 'Flagellar biosynthesis protein FlhA' at tig00000584 position 174847
+[11:53:13] Possible /pseudo 'Protease 3' at tig00000584 position 177449
+[11:53:13] Possible /pseudo 'Fe(2+) transporter FeoB' at tig00000584 position 185259
+[11:53:13] Possible /pseudo 'Fe(2+) transporter FeoB' at tig00000584 position 185522
+[11:53:13] Possible /pseudo 'Cell division protein DedD' at tig00000584 position 196739
+[11:53:13] Possible /pseudo 'Aspartate-semialdehyde dehydrogenase 2' at tig00000584 position 206738
+[11:53:13] Possible /pseudo 'tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC' at tig00000584 position 210610
+[11:53:13] Possible /pseudo 'tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC' at tig00000584 position 211029
+[11:53:13] Possible /pseudo 'tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC' at tig00000584 position 211780
+[11:53:13] Possible /pseudo 'Flagellin D' at tig00000584 position 247662
+[11:53:13] Possible /pseudo 'Flagellin D' at tig00000584 position 247784
+[11:53:13] Possible /pseudo 'Flagellin D' at tig00000584 position 248730
+[11:53:13] Possible /pseudo 'Cytochrome c-552' at tig00000584 position 257997
+[11:53:13] Possible /pseudo 'Succinyl-diaminopimelate desuccinylase' at tig00000584 position 262520
+[11:53:13] Possible /pseudo 'Pyrimidine/purine nucleotide 5'-monophosphate nucleosidase' at tig00000584 position 270585
+[11:53:13] Possible /pseudo 'Pyrimidine/purine nucleotide 5'-monophosphate nucleosidase' at tig00000584 position 271126
+[11:53:13] Possible /pseudo 'Ribosomal RNA large subunit methyltransferase M' at tig00000584 position 277883
+[11:53:13] Possible /pseudo 'Glycine cleavage system transcriptional activator' at tig00000584 position 279694
+[11:53:13] Possible /pseudo 'Succinate--CoA ligase [ADP-forming] subunit alpha' at tig00000584 position 292245
+[11:53:13] Possible /pseudo '2-oxoglutarate dehydrogenase E1 component' at tig00000584 position 297657
+[11:53:13] Possible /pseudo 'Phosphoglucomutase' at tig00000584 position 307082
+[11:53:13] Possible /pseudo 'Esterase YbfF' at tig00000584 position 308500
+[11:53:13] Possible /pseudo 'Glutamine--tRNA ligase' at tig00000584 position 312345
+[11:53:13] Possible /pseudo 'N-acetylglucosamine-6-phosphate deacetylase' at tig00000584 position 315526
+[11:53:13] Possible /pseudo 'N-acetylglucosamine-6-phosphate deacetylase' at tig00000584 position 315906
+[11:53:13] Possible /pseudo 'N-acetylglucosamine repressor' at tig00000584 position 316653
+[11:53:13] Possible /pseudo 'N,N'-diacetylchitobiase' at tig00000584 position 322969
+[11:53:13] Possible /pseudo 'Phosphoribosylformylglycinamidine synthase' at tig00000584 position 336910
+[11:53:13] Possible /pseudo 'p-aminobenzoyl-glutamate transport protein' at tig00000584 position 342066
+[11:53:13] Possible /pseudo 'p-aminobenzoyl-glutamate transport protein' at tig00000584 position 342776
+[11:53:13] Possible /pseudo 'L-methionine gamma-lyase' at tig00000584 position 393018
+[11:53:13] Possible /pseudo 'Inosine-5'-monophosphate dehydrogenase' at tig00000584 position 406460
+[11:53:13] Possible /pseudo 'Histidine--tRNA ligase' at tig00000584 position 414954
+[11:53:13] Possible /pseudo 'Cytoskeleton protein RodZ' at tig00000584 position 417619
+[11:53:13] Possible /pseudo 'RecBCD enzyme subunit RecD' at tig00000584 position 425584
+[11:53:13] Possible /pseudo 'RecBCD enzyme subunit RecD' at tig00000584 position 426390
+[11:53:13] Possible /pseudo 'RecBCD enzyme subunit RecB' at tig00000584 position 427973
+[11:53:13] Possible /pseudo 'RecBCD enzyme subunit RecB' at tig00000584 position 428773
+[11:53:13] Possible /pseudo 'RecBCD enzyme subunit RecC' at tig00000584 position 432085
+[11:53:13] Possible /pseudo 'sn-glycerol-3-phosphate import ATP-binding protein UgpC' at tig00000584 position 439296
+[11:53:13] Possible /pseudo 'Polyphosphate kinase' at tig00000584 position 460224
+[11:53:13] Possible /pseudo 'Exopolyphosphatase' at tig00000584 position 461796
+[11:53:13] Possible /pseudo 'Exopolyphosphatase' at tig00000584 position 462215
+[11:53:13] Possible /pseudo 'Recombination-associated protein RdgC' at tig00000584 position 466650
+[11:53:13] Possible /pseudo 'Penicillin-insensitive murein endopeptidase' at tig00000584 position 469267
+[11:53:13] Possible /pseudo 'Protein translocase subunit SecF' at tig00000584 position 471373
+[11:53:13] Possible /pseudo 'Protein translocase subunit SecD' at tig00000584 position 471953
+[11:53:13] Possible /pseudo 'Protein translocase subunit SecD' at tig00000584 position 472660
+[11:53:13] Possible /pseudo 'Isocitrate lyase' at tig00000584 position 478348
+[11:53:13] Possible /pseudo 'Malate synthase A' at tig00000584 position 480058
+[11:53:13] Possible /pseudo 'Glycerol-3-phosphate transporter' at tig00000584 position 484899
+[11:53:13] Possible /pseudo 'Glycerol kinase' at tig00000584 position 487310
+[11:53:13] Possible /pseudo 'Galactose-1-phosphate uridylyltransferase' at tig00000584 position 502484
+[11:53:13] Possible /pseudo 'Evolved beta-galactosidase subunit alpha' at tig00000584 position 506173
+[11:53:13] Possible /pseudo 'Inner membrane transporter YgjI' at tig00000584 position 510090
+[11:53:13] Possible /pseudo 'Beta-galactosidase' at tig00000584 position 519994
+[11:53:13] Possible /pseudo 'Chaperone protein HscA' at tig00000584 position 552461
+[11:53:13] Possible /pseudo 'HTH-type transcriptional regulator IscR' at tig00000584 position 555793
+[11:53:13] Possible /pseudo 'Inositol-1-monophosphatase' at tig00000584 position 557138
+[11:53:13] Possible /pseudo 'Chaperone protein ClpB' at tig00000584 position 568052
+[11:53:13] Possible /pseudo 'Ribosomal large subunit pseudouridine synthase D' at tig00000584 position 569637
+[11:53:13] Possible /pseudo 'Ribosomal large subunit pseudouridine synthase D' at tig00000584 position 569960
+[11:53:13] Possible /pseudo 'Non-canonical purine NTP phosphatase' at tig00000584 position 578631
+[11:53:13] Possible /pseudo 'Energy-dependent translational throttle protein EttA' at tig00000584 position 581600
+[11:53:13] Possible /pseudo 'T-protein' at tig00000584 position 584952
+[11:53:13] Possible /pseudo 'Transcriptional regulatory protein BtsR' at tig00000584 position 589223
+[11:53:13] Possible /pseudo '4-hydroxy-3-methylbut-2-enyl diphosphate reductase' at tig00000584 position 601834
+[11:53:13] Possible /pseudo 'FKBP-type 16 kDa peptidyl-prolyl cis-trans isomerase' at tig00000584 position 602427
+[11:53:13] Possible /pseudo 'Isoleucine--tRNA ligase' at tig00000584 position 605249
+[11:53:13] Possible /pseudo 'Isoleucine--tRNA ligase' at tig00000584 position 606012
+[11:53:13] Possible /pseudo 'Transcriptional activator protein NhaR' at tig00000584 position 610444
+[11:53:13] Possible /pseudo 'RNA pyrophosphohydrolase' at tig00000584 position 618037
+[11:53:13] Possible /pseudo 'Protein tas' at tig00000584 position 620237
+[11:53:13] Possible /pseudo 'Phosphoglucosamine mutase' at tig00000584 position 636385
+[11:53:13] Possible /pseudo 'Dihydropteroate synthase' at tig00000584 position 637133
+[11:53:13] Possible /pseudo 'Dihydropteroate synthase' at tig00000584 position 637270
+[11:53:13] Possible /pseudo 'ATP-dependent zinc metalloprotease FtsH' at tig00000584 position 638594
+[11:53:13] Possible /pseudo 'ATP-dependent zinc metalloprotease FtsH' at tig00000584 position 638932
+[11:53:13] Possible /pseudo 'ATP-dependent zinc metalloprotease FtsH' at tig00000584 position 639299
+[11:53:13] Possible /pseudo 'D-alanyl-D-alanine carboxypeptidase DacB' at tig00000584 position 644014
+[11:53:13] Possible /pseudo 'Glutamate-1-semialdehyde 2,1-aminomutase' at tig00000584 position 653950
+[11:53:13] Possible /pseudo 'Ribosomal RNA small subunit methyltransferase C' at tig00000584 position 656682
+[11:53:13] Possible /pseudo 'N,N'-diacetylchitobiose phosphorylase' at tig00000584 position 672013
+[11:53:13] Possible /pseudo 'N,N'-diacetylchitobiose phosphorylase' at tig00000584 position 672674
+[11:53:13] Possible /pseudo 'Aconitate hydratase B' at tig00000584 position 684166
+[11:53:13] Possible /pseudo 'Penicillin-binding protein 1B' at tig00000584 position 688304
+[11:53:13] Possible /pseudo '3-methyl-2-oxobutanoate hydroxymethyltransferase' at tig00000584 position 696897
+[11:53:13] Possible /pseudo 'Pyruvate dehydrogenase E1 component' at tig00000584 position 710923
+[11:53:13] Possible /pseudo 'Pyruvate dehydrogenase complex repressor' at tig00000584 position 711691
+[11:53:13] Possible /pseudo 'Dephospho-CoA kinase' at tig00000584 position 723384
+[11:53:13] Possible /pseudo 'tRNA pseudouridine synthase D' at tig00000584 position 734868
+[11:53:13] Possible /pseudo 'Co-chaperone protein DjlA' at tig00000584 position 746862
+[11:53:13] Possible /pseudo 'LPS-assembly protein LptD' at tig00000584 position 748900
+[11:53:13] Possible /pseudo 'GTPase Obg/CgtA' at tig00000584 position 757011
+[11:53:13] Possible /pseudo 'Mannitol-1-phosphate 5-dehydrogenase' at tig00000584 position 766825
+[11:53:13] Possible /pseudo 'HTH-type transcriptional regulator ArgP' at tig00000584 position 778252
+[11:53:13] Possible /pseudo 'D-erythrose-4-phosphate dehydrogenase' at tig00000584 position 784430
+[11:53:13] Possible /pseudo 'Transketolase 1' at tig00000584 position 786058
+[11:53:13] Possible /pseudo 'Transketolase 1' at tig00000584 position 787164
+[11:53:13] Possible /pseudo 'S-adenosylmethionine synthase' at tig00000584 position 787985
+[11:53:13] Possible /pseudo 'S-adenosylmethionine synthase' at tig00000584 position 788547
+[11:53:13] Possible /pseudo 'Ribosomal RNA small subunit methyltransferase E' at tig00000584 position 792090
+[11:53:13] Possible /pseudo 'Glutathione synthetase' at tig00000584 position 792758
+[11:53:13] Possible /pseudo 'dITP/XTP pyrophosphatase' at tig00000584 position 807043
+[11:53:13] Possible /pseudo 'Glutaminase 2' at tig00000584 position 808998
+[11:53:13] Possible /pseudo 'Adenine DNA glycosylase' at tig00000584 position 810985
+[11:53:13] Possible /pseudo '1-acyl-sn-glycerol-3-phosphate acyltransferase' at tig00000584 position 818638
+[11:53:13] Possible /pseudo 'UDP-N-acetylglucosamine 1-carboxyvinyltransferase' at tig00000584 position 819961
+[11:53:13] Possible /pseudo 'Arabinose 5-phosphate isomerase KdsD' at tig00000584 position 825112
+[11:53:13] Possible /pseudo 'Lipopolysaccharide export system protein LptC' at tig00000584 position 826701
+[11:53:13] Possible /pseudo 'Lipopolysaccharide export system protein LptA' at tig00000584 position 827283
+[11:53:13] Possible /pseudo 'Lipopolysaccharide export system ATP-binding protein LptB' at tig00000584 position 827959
+[11:53:13] Possible /pseudo 'Nitrogen regulatory protein' at tig00000584 position 830291
+[11:53:13] Possible /pseudo 'Sulfite reductase [NADPH] flavoprotein alpha-component' at tig00000584 position 853595
+[11:53:13] Possible /pseudo 'Sulfite reductase [NADPH] flavoprotein alpha-component' at tig00000584 position 853959
+[11:53:13] Possible /pseudo 'Sulfite reductase [NADPH] flavoprotein alpha-component' at tig00000584 position 854389
+[11:53:13] Possible /pseudo 'Sulfate adenylyltransferase subunit 2' at tig00000584 position 883933
+[11:53:13] Possible /pseudo 'Siroheme synthase' at tig00000584 position 884544
+[11:53:13] Possible /pseudo 'Siroheme synthase' at tig00000584 position 884801
+[11:53:13] Possible /pseudo '2',3'-cyclic-nucleotide 2'-phosphodiesterase/3'-nucleotidase' at tig00000584 position 886295
+[11:53:13] Possible /pseudo '2',3'-cyclic-nucleotide 2'-phosphodiesterase/3'-nucleotidase' at tig00000584 position 886962
+[11:53:13] Possible /pseudo 'Protein translocase subunit SecY' at tig00000584 position 895174
+[11:53:13] Possible /pseudo 'Protein translocase subunit SecY' at tig00000584 position 895791
+[11:53:13] Possible /pseudo '50S ribosomal protein L24' at tig00000584 position 899803
+[11:53:13] Possible /pseudo 'Ribonuclease R' at tig00000584 position 907360
+[11:53:13] Possible /pseudo 'Ribonuclease R' at tig00000584 position 908400
+[11:53:13] Possible /pseudo 'Isoaspartyl peptidase' at tig00000584 position 913985
+[11:53:13] Possible /pseudo 'putative ABC transporter ATP-binding protein YheS' at tig00000584 position 919307
+[11:53:13] Possible /pseudo 'N-succinylglutamate 5-semialdehyde dehydrogenase' at tig00000584 position 925671
+[11:53:13] Possible /pseudo 'Succinylornithine transaminase/acetylornithine aminotransferase' at tig00000584 position 927715
+[11:53:13] Possible /pseudo 'Anaerobic C4-dicarboxylate transporter DcuA' at tig00000584 position 935053
+[11:53:13] Possible /pseudo 'Ornithine carbamoyltransferase' at tig00000584 position 941844
+[11:53:13] Possible /pseudo 'putative 3-phenylpropionic acid transporter' at tig00000584 position 956254
+[11:53:13] Possible /pseudo 'Acetyl-coenzyme A synthetase' at tig00000584 position 960685
+[11:53:13] Possible /pseudo 'Biotin carboxylase' at tig00000584 position 963683
+[11:53:13] Possible /pseudo 'Ribosomal protein L11 methyltransferase' at tig00000584 position 964700
+[11:53:13] Possible /pseudo 'putative tRNA-dihydrouridine synthase' at tig00000584 position 965809
+[11:53:13] Possible /pseudo 'Glyoxylate/hydroxypyruvate reductase A' at tig00000584 position 975625
+[11:53:13] Possible /pseudo '60 kDa chaperonin' at tig00000584 position 977459
+[11:53:13] Possible /pseudo 'Bifunctional ligase/repressor BirA' at tig00000584 position 983284
+[11:53:13] Possible /pseudo 'UDP-N-acetylglucosamine 2-epimerase' at tig00000584 position 997077
+[11:53:13] Possible /pseudo 'Formamidopyrimidine-DNA glycosylase' at tig00000584 position 1018087
+[11:53:13] Possible /pseudo 'Coenzyme A biosynthesis bifunctional protein CoaBC' at tig00000584 position 1021024
+[11:53:13] Possible /pseudo 'Coenzyme A biosynthesis bifunctional protein CoaBC' at tig00000584 position 1021487
+[11:53:13] Possible /pseudo 'Lipid A biosynthesis lauroyltransferase' at tig00000584 position 1023039
+[11:53:13] Possible /pseudo 'Lipid A biosynthesis myristoyltransferase' at tig00000584 position 1024399
+[11:53:13] Possible /pseudo 'Guanosine-3',5'-bis(diphosphate) 3'-pyrophosphohydrolase' at tig00000584 position 1035935
+[11:53:13] Possible /pseudo 'ATP-dependent DNA helicase RecG' at tig00000584 position 1039585
+[11:53:13] Possible /pseudo 'ATP-dependent DNA helicase RecG' at tig00000584 position 1040165
+[11:53:13] Possible /pseudo 'Transcriptional regulatory protein OmpR' at tig00000584 position 1050800
+[11:53:13] Possible /pseudo 'Sensory histidine kinase/phosphatase NtrB' at tig00000584 position 1078094
+[11:53:13] Possible /pseudo 'DNA-binding transcriptional regulator NtrC' at tig00000584 position 1079250
+[11:53:13] Possible /pseudo 'Trk system potassium uptake protein TrkA' at tig00000584 position 1101494
+[11:53:13] Possible /pseudo 'Stress response kinase A' at tig00000584 position 1108581
+[11:53:13] Possible /pseudo 'Competence protein ComM' at tig00000584 position 1112833
+[11:53:13] Possible /pseudo 'Acetolactate synthase isozyme 2 large subunit' at tig00000584 position 1114828
+[11:53:13] Possible /pseudo 'Acetolactate synthase isozyme 2 large subunit' at tig00000584 position 1115223
+[11:53:13] Possible /pseudo 'Branched-chain-amino-acid aminotransferase' at tig00000584 position 1116353
+[11:53:13] Possible /pseudo 'L-threonine dehydratase biosynthetic IlvA' at tig00000584 position 1118709
+[11:53:13] Possible /pseudo 'putative acrylyl-CoA reductase AcuI' at tig00000584 position 1120458
+[11:53:13] Possible /pseudo 'Valine--pyruvate aminotransferase' at tig00000584 position 1128226
+[11:53:13] Possible /pseudo 'Chromosomal replication initiator protein DnaA' at tig00000584 position 1135472
+[11:53:13] Possible /pseudo 'Membrane protein insertase YidC' at tig00000584 position 1140982
+[11:53:13] Possible /pseudo 'tRNA modification GTPase MnmE' at tig00000584 position 1142690
+[11:53:13] Possible /pseudo 'tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG' at tig00000584 position 1145311
+[11:53:13] Possible /pseudo 'Ribosomal RNA small subunit methyltransferase G' at tig00000584 position 1146379
+[11:53:13] Possible /pseudo 'ATP synthase subunit alpha' at tig00000584 position 1152564
+[11:53:13] Possible /pseudo 'Inner membrane transport protein YdhC' at tig00000584 position 1159809
+[11:53:13] Possible /pseudo '3-ketoacyl-CoA thiolase' at tig00000584 position 1161390
+[11:53:13] Possible /pseudo '3-ketoacyl-CoA thiolase' at tig00000584 position 1161685
+[11:53:13] Possible /pseudo '3-ketoacyl-CoA thiolase' at tig00000584 position 1161870
+[11:53:13] Possible /pseudo 'Trk system potassium uptake protein TrkH' at tig00000584 position 1165897
+[11:53:13] Possible /pseudo 'Trk system potassium uptake protein TrkH' at tig00000584 position 1166039
+[11:53:13] Possible /pseudo 'Trk system potassium uptake protein TrkH' at tig00000584 position 1166493
+[11:53:13] Possible /pseudo 'Phosphomethylpyrimidine synthase' at tig00000584 position 1177049
+[11:53:13] Possible /pseudo 'Phosphomethylpyrimidine synthase' at tig00000584 position 1177314
+[11:53:13] Possible /pseudo 'Ribosomal RNA small subunit methyltransferase J' at tig00000584 position 1191012
+[11:53:13] Possible /pseudo 'Delta-aminolevulinic acid dehydratase' at tig00000584 position 1207196
+[11:53:13] Possible /pseudo 'DNA polymerase I' at tig00000584 position 1209312
+[11:53:13] Possible /pseudo 'Ketol-acid reductoisomerase (NADP(+))' at tig00000584 position 1219564
+[11:53:13] Possible /pseudo 'Glutathione reductase' at tig00000584 position 1239559
+[11:53:13] Possible /pseudo 'Glutathione reductase' at tig00000584 position 1239969
+[11:53:13] Possible /pseudo 'Protein RarD' at tig00000584 position 1255243
+[11:53:13] Possible /pseudo 'ATP-dependent DNA helicase RecQ' at tig00000584 position 1256858
+[11:53:13] Possible /pseudo 'Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase' at tig00000584 position 1259502
+[11:53:13] Possible /pseudo 'ATP-dependent RNA helicase RhlB' at tig00000584 position 1261241
+[11:53:13] Possible /pseudo 'Transcription termination factor Rho' at tig00000584 position 1262791
+[11:53:13] Possible /pseudo 'Porphobilinogen deaminase' at tig00000584 position 1283530
+[11:53:13] Possible /pseudo 'Adenylate cyclase' at tig00000584 position 1285071
+[11:53:13] Possible /pseudo 'Adenylate cyclase' at tig00000584 position 1285976
+[11:53:13] Possible /pseudo 'Diaminopimelate decarboxylase' at tig00000584 position 1288402
+[11:53:13] Possible /pseudo 'Cyclic di-GMP phosphodiesterase CdpA' at tig00000584 position 1294144
+[11:53:13] Possible /pseudo 'Pyridoxal phosphate phosphatase YigL' at tig00000584 position 1297958
+[11:53:13] Possible /pseudo 'Signal recognition particle receptor FtsY' at tig00000584 position 1311291
+[11:53:13] Possible /pseudo 'Glycerol-3-phosphate acyltransferase' at tig00000584 position 1319087
+[11:53:13] Possible /pseudo 'S-(hydroxymethyl)glutathione dehydrogenase' at tig00000584 position 1325268
+[11:53:13] Possible /pseudo 'Soluble pyridine nucleotide transhydrogenase' at tig00000584 position 1327543
+[11:53:13] Possible /pseudo '5,10-methylenetetrahydrofolate reductase' at tig00000584 position 1374078
+[11:53:13] Possible /pseudo 'Bifunctional aspartokinase/homoserine dehydrogenase 2' at tig00000584 position 1374962
+[11:53:13] Possible /pseudo 'Met repressor' at tig00000584 position 1378529
+[11:53:13] Possible /pseudo 'NADP-dependent malic enzyme' at tig00000584 position 1379188
+[11:53:13] Possible /pseudo 'Primosomal protein N'' at tig00000584 position 1381639
+[11:53:13] Possible /pseudo 'ATP-dependent protease ATPase subunit HslU' at tig00000584 position 1386159
+[11:53:13] Possible /pseudo 'Glycine betaine transporter 2' at tig00000584 position 1388211
+[11:53:13] Possible /pseudo 'Fumarate reductase flavoprotein subunit' at tig00000584 position 1391823
+[11:53:13] Possible /pseudo 'Serine acetyltransferase' at tig00000584 position 1406138
+[11:53:13] Possible /pseudo 'Phosphoenolpyruvate carboxylase' at tig00000584 position 1409069
+[11:53:13] Possible /pseudo 'Acetylornithine deacetylase' at tig00000584 position 1411133
+[11:53:13] Possible /pseudo 'N-acetyl-gamma-glutamyl-phosphate reductase' at tig00000584 position 1412383
+[11:53:13] Possible /pseudo 'Penicillin-binding protein 1A' at tig00000584 position 1420342
+[11:53:13] Possible /pseudo 'Penicillin-binding protein 1A' at tig00000584 position 1421903
+[11:53:13] Possible /pseudo '3-dehydroquinate synthase' at tig00000584 position 1427888
+[11:53:13] Possible /pseudo '3-dehydroquinate synthase' at tig00000584 position 1428247
+[11:53:13] Possible /pseudo 'Anaerobic C4-dicarboxylate transporter DcuB' at tig00000584 position 1441044
+[11:53:13] Possible /pseudo '1,4-dihydroxy-2-naphthoate octaprenyltransferase' at tig00000584 position 1445474
+[11:53:13] Possible /pseudo 'DNA-directed RNA polymerase subunit beta' at tig00000584 position 1457613
+[11:53:13] Possible /pseudo 'DNA-directed RNA polymerase subunit beta' at tig00000584 position 1460240
+[11:53:13] Possible /pseudo 'DNA-directed RNA polymerase subunit beta'' at tig00000584 position 1463655
+[11:53:13] Possible /pseudo 'DNA-directed RNA polymerase subunit beta'' at tig00000584 position 1464605
+[11:53:13] Possible /pseudo '2,3-bisphosphoglycerate-independent phosphoglycerate mutase' at tig00000584 position 1472961
+[11:53:13] Possible /pseudo 'Epoxyqueuosine reductase' at tig00000584 position 1484792
+[11:53:13] Possible /pseudo 'GTPase HflX' at tig00000584 position 1491319
+[11:53:13] Possible /pseudo 'Modulator of FtsH protease HflK' at tig00000584 position 1492575
+[11:53:13] Possible /pseudo 'Replicative DNA helicase' at tig00000584 position 1509826
+[11:53:13] Possible /pseudo 'Alanine racemase, biosynthetic' at tig00000584 position 1511594
+[11:53:13] Possible /pseudo 'Glucose-6-phosphate isomerase' at tig00000584 position 1518858
+[11:53:13] Possible /pseudo 'Translocation and assembly module subunit TamA' at tig00000584 position 1530976
+[11:53:13] Possible /pseudo 'Translocation and assembly module subunit TamB' at tig00000584 position 1535297
+[11:53:13] Possible /pseudo 'UvrABC system protein A' at tig00000584 position 1551147
+[11:53:13] Possible /pseudo 'UvrABC system protein A' at tig00000584 position 1551933
+[11:53:13] Possible /pseudo 'Ribonuclease G' at tig00000584 position 1578890
+[11:53:13] Possible /pseudo 'Metalloprotease TldD' at tig00000584 position 1585103
+[11:53:13] Possible /pseudo 'Malate dehydrogenase' at tig00000584 position 1595968
+[11:53:13] Possible /pseudo 'Malate dehydrogenase' at tig00000584 position 1596393
+[11:53:13] Possible /pseudo 'Aspartate carbamoyltransferase' at tig00000584 position 1598235
+[11:53:13] Possible /pseudo 'Ornithine carbamoyltransferase' at tig00000584 position 1600092
+[11:53:13] Possible /pseudo 'RNA polymerase-associated protein RapA' at tig00000584 position 1602551
+[11:53:13] Possible /pseudo 'RNA polymerase-associated protein RapA' at tig00000584 position 1603165
+[11:53:13] Possible /pseudo 'Valine--tRNA ligase' at tig00000584 position 1610127
+[11:53:13] Possible /pseudo 'Lipopolysaccharide export system permease protein LptF' at tig00000584 position 1613572
+[11:53:13] Possible /pseudo 'DNA mismatch repair protein MutS' at tig00000584 position 1616260
+[11:53:13] Possible /pseudo 'DNA mismatch repair protein MutS' at tig00000584 position 1617552
+[11:53:13] Possible /pseudo 'Alanine--tRNA ligase' at tig00000584 position 1622890
+[11:53:13] Possible /pseudo 'Methylmalonyl-CoA carboxyltransferase 5S subunit' at tig00000584 position 1626853
+[11:53:13] Possible /pseudo 'Methylmalonyl-CoA carboxyltransferase 5S subunit' at tig00000584 position 1627163
+[11:53:13] Possible /pseudo '3-isopropylmalate dehydratase small subunit 1' at tig00000584 position 1650859
+[11:53:13] Possible /pseudo '3-isopropylmalate dehydratase large subunit 1' at tig00000584 position 1651799
+[11:53:13] Possible /pseudo '3-isopropylmalate dehydratase large subunit' at tig00000584 position 1652289
+[11:53:13] Possible /pseudo '3-isopropylmalate dehydrogenase' at tig00000584 position 1653691
+[11:53:13] Possible /pseudo '2-isopropylmalate synthase' at tig00000584 position 1654401
+[11:53:13] Possible /pseudo 'Long-chain-fatty-acid--CoA ligase FadD15' at tig00000584 position 1660775
+[11:53:13] Possible /pseudo 'Acetolactate synthase isozyme 3 large subunit' at tig00000584 position 1662958
+[11:53:13] Possible /pseudo 'D-3-phosphoglycerate dehydrogenase' at tig00000584 position 1664262
+[11:53:13] Possible /pseudo 'Ribose-5-phosphate isomerase A' at tig00000584 position 1665842
+[11:53:13] Possible /pseudo '2-octaprenylphenol hydroxylase' at tig00000584 position 1670096
+[11:53:13] Possible /pseudo 'FAD assembly factor SdhE' at tig00000584 position 1673160
+[11:53:13] Possible /pseudo 'L-aspartate oxidase' at tig00000584 position 1674261
+[11:53:13] Possible /pseudo 'L-aspartate oxidase' at tig00000584 position 1674863
+[11:53:13] Possible /pseudo 'ECF RNA polymerase sigma-E factor' at tig00000584 position 1676048
+[11:53:13] Possible /pseudo 'Elongation factor 4' at tig00000584 position 1678922
+[11:53:13] Possible /pseudo 'Signal peptidase I' at tig00000584 position 1681139
+[11:53:13] Possible /pseudo 'Ribonuclease 3' at tig00000584 position 1682177
+[11:53:13] Possible /pseudo 'DNA repair protein RecO' at tig00000584 position 1683613
+[11:53:13] Possible /pseudo 'Pyridoxine 5'-phosphate synthase' at tig00000584 position 1684444
+[11:53:13] Possible /pseudo 'Signal transduction histidine-protein kinase BarA' at tig00000584 position 1689943
+[11:53:13] Possible /pseudo 'Signal transduction histidine-protein kinase BarA' at tig00000584 position 1690221
+[11:53:13] Possible /pseudo '23S rRNA (uracil(1939)-C(5))-methyltransferase RlmD' at tig00000584 position 1691560
+[11:53:13] Possible /pseudo '23S rRNA (uracil(1939)-C(5))-methyltransferase RlmD' at tig00000584 position 1691877
+[11:53:13] Possible /pseudo 'GTP pyrophosphokinase' at tig00000584 position 1694627
+[11:53:13] Possible /pseudo 'Nucleoside triphosphate pyrophosphohydrolase' at tig00000584 position 1695587
+[11:53:13] Possible /pseudo 'CTP synthase' at tig00000584 position 1697226
+[11:53:13] Possible /pseudo 'Bifunctional glutamine synthetase adenylyltransferase/adenylyl-removing enzyme' at tig00000584 position 1712280
+[11:53:13] Possible /pseudo 'Bifunctional protein HldE' at tig00000584 position 1713569
+[11:53:13] Possible /pseudo 'Bifunctional protein HldE' at tig00000584 position 1713831
+[11:53:13] Possible /pseudo 'Aerobic respiration control protein ArcA' at tig00000584 position 1715173
+[11:53:13] Possible /pseudo 'Bifunctional aspartokinase/homoserine dehydrogenase 1' at tig00000584 position 1718420
+[11:53:13] Possible /pseudo 'Bifunctional aspartokinase/homoserine dehydrogenase 1' at tig00000584 position 1719601
+[11:53:13] Possible /pseudo 'Ribosome maturation factor RimP' at tig00000584 position 1738194
+[11:53:13] Possible /pseudo 'Transcription termination/antitermination protein NusA' at tig00000584 position 1739069
+[11:53:13] Possible /pseudo 'Translation initiation factor IF-2' at tig00000584 position 1740705
+[11:53:13] Possible /pseudo 'Translation initiation factor IF-2' at tig00000584 position 1741141
+[11:53:13] Possible /pseudo 'tRNA pseudouridine synthase B' at tig00000584 position 1743538
+[11:53:13] Possible /pseudo 'Glutamate synthase [NADPH] small chain' at tig00000584 position 1751800
+[11:53:13] Possible /pseudo 'Glutamate synthase [NADPH] small chain' at tig00000584 position 1752192
+[11:53:13] Possible /pseudo 'Ferredoxin-dependent glutamate synthase 1' at tig00000584 position 1754251
+[11:53:13] Possible /pseudo 'DNA topoisomerase 4 subunit B' at tig00000584 position 1768940
+[11:53:13] Possible /pseudo 'Cytochrome b' at tig00000584 position 1779226
+[11:53:13] Possible /pseudo 'Penicillin-binding protein activator LpoA' at tig00000584 position 1784204
+[11:53:13] Possible /pseudo 'Peptidoglycan D,D-transpeptidase FtsI' at tig00000584 position 1788560
+[11:53:13] Possible /pseudo 'putative peptidoglycan glycosyltransferase FtsW' at tig00000584 position 1795708
+[11:53:13] Possible /pseudo 'Cell division protein FtsA' at tig00000584 position 1800421
+[11:53:13] Possible /pseudo 'Protein translocase subunit SecA' at tig00000584 position 1805025
+[11:53:13] Possible /pseudo 'Protein translocase subunit SecA' at tig00000584 position 1805963
+[11:53:13] Possible /pseudo '4-hydroxy-tetrahydrodipicolinate reductase' at tig00000584 position 1808364
+[11:53:13] Possible /pseudo 'Carbamoyl-phosphate synthase large chain' at tig00000584 position 1810760
+[11:53:13] Possible /pseudo 'Carbamoyl-phosphate synthase large chain' at tig00000584 position 1812994
+[11:53:13] Possible /pseudo 'putative membrane transporter protein YfcA' at tig00000584 position 1814303
+[11:53:13] Possible /pseudo 'Thymidine phosphorylase' at tig00000584 position 1826608
+[11:53:13] Possible /pseudo 'Phosphopentomutase' at tig00000584 position 1828613
+[11:53:13] Possible /pseudo 'Ribosomal RNA large subunit methyltransferase G' at tig00000584 position 1844337
+[11:53:13] Possible /pseudo 'Na(+)-translocating NADH-quinone reductase subunit A' at tig00000584 position 1846323
+[11:53:13] Possible /pseudo 'Na(+)-translocating NADH-quinone reductase subunit A' at tig00000584 position 1847018
+[11:53:13] Possible /pseudo 'Cytosol non-specific dipeptidase' at tig00000584 position 1865759
+[11:53:13] Possible /pseudo 'Adenine permease AdeP' at tig00000584 position 1867890
+[11:53:13] Possible /pseudo 'Glutamate 5-kinase' at tig00000584 position 1872588
+[11:53:13] Possible /pseudo 'Riboflavin biosynthesis protein RibD' at tig00000584 position 1875005
+[11:53:13] Possible /pseudo 'Riboflavin synthase' at tig00000584 position 1876245
+[11:53:13] Possible /pseudo '6,7-dimethyl-8-ribityllumazine synthase' at tig00000584 position 1878159
+[11:53:13] Possible /pseudo 'Phosphatidate cytidylyltransferase' at tig00000584 position 1889932
+[11:53:13] Possible /pseudo '1-deoxy-D-xylulose 5-phosphate reductoisomerase' at tig00000584 position 1890712
+[11:53:13] Possible /pseudo 'Regulator of sigma-E protease RseP' at tig00000584 position 1891933
+[11:53:13] Possible /pseudo 'Outer membrane protein assembly factor BamA' at tig00000584 position 1893534
+[11:53:13] Possible /pseudo 'Outer membrane protein assembly factor BamA' at tig00000584 position 1894138
+[11:53:13] Possible /pseudo 'Outer membrane protein assembly factor BamA' at tig00000584 position 1894226
+[11:53:13] Possible /pseudo 'Outer membrane protein assembly factor BamA' at tig00000584 position 1895016
+[11:53:13] Possible /pseudo 'Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase' at tig00000584 position 1897924
+[11:53:13] Possible /pseudo 'Lipid-A-disaccharide synthase' at tig00000584 position 1898751
+[11:53:13] Possible /pseudo 'DNA polymerase III subunit alpha' at tig00000584 position 1901313
+[11:53:13] Possible /pseudo 'Acetyl-coenzyme A carboxylase carboxyl transferase subunit alpha' at tig00000584 position 1904285
+[11:53:13] Possible /pseudo 'tRNA(Ile)-lysidine synthase' at tig00000584 position 1905212
+[11:53:13] Possible /pseudo 'Acyl-coenzyme A dehydrogenase' at tig00000584 position 1916105
+[11:53:13] Possible /pseudo 'Phosphoheptose isomerase' at tig00000584 position 1917436
+[11:53:13] Possible /pseudo 'Proline--tRNA ligase' at tig00000584 position 1920900
+[11:53:13] Possible /pseudo 'Proline--tRNA ligase' at tig00000584 position 1921721
+[11:53:13] Possible /pseudo 'Multidrug resistance protein MdtA' at tig00000584 position 1936038
+[11:53:13] Possible /pseudo 'Lipoyl synthase' at tig00000584 position 1943095
+[11:53:13] Possible /pseudo 'Octanoyltransferase' at tig00000584 position 1944085
+[11:53:13] Possible /pseudo 'Peptidoglycan D,D-transpeptidase MrdA' at tig00000584 position 1949785
+[11:53:13] Possible /pseudo 'DNA polymerase III subunit delta' at tig00000584 position 1951241
+[11:53:13] Possible /pseudo 'Leucine--tRNA ligase' at tig00000584 position 1953286
+[11:53:13] Possible /pseudo 'Apolipoprotein N-acyltransferase' at tig00000584 position 1957576
+[11:53:13] Possible /pseudo 'Endoribonuclease YbeY' at tig00000584 position 1959004
+[11:53:13] Possible /pseudo 'tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase' at tig00000584 position 1961402
+[11:53:13] Possible /pseudo 'DNA ligase' at tig00000584 position 1971192
+[11:53:13] Possible /pseudo 'Protein QmcA' at tig00000584 position 1975630
+[11:53:13] Possible /pseudo 'Chaperone protein HtpG' at tig00000584 position 1985925
+[11:53:13] Possible /pseudo 'Chaperone protein HtpG' at tig00000584 position 1986310
+[11:53:13] Possible /pseudo 'Copper-exporting P-type ATPase' at tig00000584 position 1994692
+[11:53:13] Possible /pseudo 'Outer membrane protein A' at tig00000584 position 2001363
+[11:53:13] Possible /pseudo 'Chemotaxis protein methyltransferase 1' at tig00000584 position 2010968
+[11:53:13] Possible /pseudo 'Flagellar basal-body rod protein FlgG' at tig00000584 position 2015557
+[11:53:13] Possible /pseudo 'Flagellar basal-body rod protein FlgG' at tig00000584 position 2016012
+[11:53:13] Possible /pseudo 'Flagellin D' at tig00000584 position 2023857
+[11:53:13] Possible /pseudo 'Flagellin D' at tig00000584 position 2024591
+[11:53:13] Possible /pseudo 'Peptide chain release factor RF1' at tig00000584 position 2034768
+[11:53:13] Possible /pseudo 'Protein UshA' at tig00000584 position 2041608
+[11:53:13] Possible /pseudo 'Uracil permease' at tig00000584 position 2043987
+[11:53:13] Possible /pseudo 'Beta-barrel assembly-enhancing protease' at tig00000584 position 2048525
+[11:53:13] Possible /pseudo 'UvrABC system protein B' at tig00000584 position 2075918
+[11:53:13] Possible /pseudo 'Luminescence regulatory protein LuxO' at tig00000584 position 2077263
+[11:53:13] Possible /pseudo 'Zinc/cadmium/lead-transporting P-type ATPase' at tig00000584 position 2087416
+[11:53:13] Possible /pseudo 'Methionine--tRNA ligase' at tig00000584 position 2092460
+[11:53:13] Possible /pseudo 'Low molecular weight protein-tyrosine-phosphatase YfkJ' at tig00000584 position 2099544
+[11:53:13] Possible /pseudo 'HTH-type transcriptional regulator GalR' at tig00000584 position 2115245
+[11:53:13] Possible /pseudo 'Nucleoid-associated protein YejK' at tig00000584 position 2124663
+[11:53:13] Possible /pseudo 'Malate-2H(+)/Na(+)-lactate antiporter' at tig00000584 position 2128866
+[11:53:13] Possible /pseudo 'Sensor histidine kinase RcsC' at tig00000584 position 2151503
+[11:53:13] Possible /pseudo 'C4-dicarboxylate TRAP transporter large permease protein DctM' at tig00000584 position 2164752
+[11:53:13] Possible /pseudo 'Lon protease' at tig00000584 position 2174682
+[11:53:13] Possible /pseudo '30S ribosomal protein S1' at tig00000584 position 2180311
+[11:53:13] Possible /pseudo 'Lipopolysaccharide assembly protein B' at tig00000584 position 2182178
+[11:53:13] Possible /pseudo 'HTH-type transcriptional regulator CysB' at tig00000584 position 2187527
+[11:53:13] Possible /pseudo 'Replication-associated recombination protein A' at tig00000584 position 2197792
+[11:53:13] Possible /pseudo 'Bacterial leucyl aminopeptidase' at tig00000584 position 2200526
+[11:53:13] Possible /pseudo 'Protease 4' at tig00000584 position 2205778
+[11:53:13] Possible /pseudo '2,4-dienoyl-CoA reductase' at tig00000584 position 2207695
+[11:53:13] Possible /pseudo '2,4-dienoyl-CoA reductase' at tig00000584 position 2208921
+[11:53:13] Possible /pseudo 'Long-chain-fatty-acid--CoA ligase' at tig00000584 position 2215942
+[11:53:13] Possible /pseudo 'Ribonuclease E' at tig00000584 position 2222619
+[11:53:13] Possible /pseudo 'Ribosomal large subunit pseudouridine synthase C' at tig00000584 position 2223885
+[11:53:13] Possible /pseudo 'Maf-like protein YceF' at tig00000584 position 2225093
+[11:53:13] Possible /pseudo '3-oxoacyl-[acyl-carrier-protein] synthase 3 protein 1' at tig00000584 position 2227978
+[11:53:13] Possible /pseudo 'Malonyl CoA-acyl carrier protein transacylase' at tig00000584 position 2229011
+[11:53:13] Possible /pseudo '3-oxoacyl-[acyl-carrier-protein] synthase 2' at tig00000584 position 2231732
+[11:53:13] Possible /pseudo 'Aminodeoxychorismate lyase' at tig00000584 position 2232332
+[11:53:13] Possible /pseudo 'Thymidylate kinase' at tig00000584 position 2234031
+[11:53:13] Possible /pseudo 'Error-prone DNA polymerase' at tig00000584 position 2245680
+[11:53:13] Possible /pseudo 'ATP-dependent RNA helicase RhlE' at tig00000584 position 2259768
+[11:53:13] Possible /pseudo '5'-deoxynucleotidase YfbR' at tig00000584 position 2268920
+[11:53:13] Possible /pseudo 'Glutamate-pyruvate aminotransferase AlaA' at tig00000584 position 2269494
+[11:53:13] Possible /pseudo 'Isochorismate synthase MenF' at tig00000584 position 2270961
+[11:53:13] Possible /pseudo '2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase' at tig00000584 position 2272456
+[11:53:13] Possible /pseudo '1,4-dihydroxy-2-naphthoyl-CoA synthase' at tig00000584 position 2274689
+[11:53:13] Possible /pseudo '2-succinylbenzoate--CoA ligase' at tig00000584 position 2277533
+[11:53:13] Possible /pseudo 'Leukotoxin export ATP-binding protein LtxB' at tig00000584 position 2328124
+[11:53:13] Possible /pseudo 'Leukotoxin export ATP-binding protein LtxB' at tig00000584 position 2328913
+[11:53:13] Possible /pseudo 'Thermolabile hemolysin' at tig00000584 position 2335634
+[11:53:13] Possible /pseudo 'Thermolabile hemolysin' at tig00000584 position 2335893
+[11:53:13] Possible /pseudo 'Nicotinamide riboside transporter PnuC' at tig00000584 position 2358593
+[11:53:13] Possible /pseudo 'D-malate dehydrogenase [decarboxylating]' at tig00000584 position 2364695
+[11:53:13] Possible /pseudo 'Carnitine monooxygenase oxygenase subunit' at tig00000584 position 2369416
+[11:53:13] Possible /pseudo 'Macrolide export ATP-binding/permease protein MacB' at tig00000584 position 2397089
+[11:53:13] Possible /pseudo 'Periplasmic oligopeptide-binding protein' at tig00000584 position 2407117
+[11:53:13] Possible /pseudo 'Oligopeptide transport system permease protein OppB' at tig00000584 position 2408057
+[11:53:13] Possible /pseudo 'Alanine dehydrogenase' at tig00000584 position 2418577
+[11:53:13] Possible /pseudo 'Na(+)/H(+) antiporter NhaB' at tig00000584 position 2425540
+[11:53:13] Possible /pseudo 'Fatty acid metabolism regulator protein' at tig00000584 position 2426514
+[11:53:13] Possible /pseudo 'Transcription-repair-coupling factor' at tig00000584 position 2439121
+[11:53:13] Possible /pseudo 'Transcription-repair-coupling factor' at tig00000584 position 2440742
+[11:53:13] Possible /pseudo 'Transcription-repair-coupling factor' at tig00000584 position 2441401
+[11:53:13] Possible /pseudo 'Lipoprotein-releasing system transmembrane protein LolC' at tig00000584 position 2443120
+[11:53:13] Possible /pseudo 'Lipid A export ATP-binding/permease protein MsbA' at tig00000584 position 2452278
+[11:53:13] Possible /pseudo 'Formate acetyltransferase 1' at tig00000584 position 2467965
+[11:53:13] Possible /pseudo 'Lysine exporter LysO' at tig00000584 position 2483576
+[11:53:13] Possible /pseudo 'Chemotaxis protein CheA' at tig00000584 position 2494082
+[11:53:13] Possible /pseudo 'Chemotaxis protein CheA' at tig00000584 position 2494707
+[11:53:13] Possible /pseudo 'Chemotaxis protein CheW' at tig00000584 position 2497635
+[11:53:13] Possible /pseudo '5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase' at tig00000584 position 2512309
+[11:53:13] Possible /pseudo '5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase' at tig00000584 position 2513120
+[11:53:13] Possible /pseudo 'Tryptophan synthase alpha chain' at tig00000584 position 2549185
+[11:53:13] Possible /pseudo 'Tryptophan synthase beta chain' at tig00000584 position 2550642
+[11:53:13] Possible /pseudo 'Anthranilate synthase component 1' at tig00000584 position 2554937
+[11:53:13] Possible /pseudo '5'-3' exoribonuclease' at tig00000584 position 2556684
+[11:53:13] Possible /pseudo 'NAD-dependent malic enzyme' at tig00000584 position 2572412
+[11:53:13] Possible /pseudo 'Cyclic di-GMP phosphodiesterase' at tig00000584 position 2581419
+[11:53:13] Possible /pseudo 'putative Nudix hydrolase NudL' at tig00000584 position 2600710
+[11:53:13] Possible /pseudo 'Aminodeoxychorismate synthase component 1' at tig00000584 position 2603846
+[11:53:13] Possible /pseudo 'putative protein YcjX' at tig00000584 position 2607556
+[11:53:13] Possible /pseudo 'putative protein YcjX' at tig00000584 position 2608307
+[11:53:13] Possible /pseudo 'C4-dicarboxylate TRAP transporter large permease protein DctM' at tig00000584 position 2627461
+[11:53:13] Possible /pseudo 'Putative arginine/ornithine antiporter' at tig00000584 position 2635155
+[11:53:13] Possible /pseudo 'Histidine decarboxylase' at tig00000584 position 2645471
+[11:53:13] Possible /pseudo 'putative manganese/zinc-exporting P-type ATPase' at tig00000584 position 2649257
+[11:53:13] Possible /pseudo 'putative ATP-dependent transporter SufC' at tig00000584 position 2657801
+[11:53:13] Possible /pseudo 'FeS cluster assembly protein SufB' at tig00000584 position 2658475
+[11:53:13] Possible /pseudo 'Putative metal chaperone YciC' at tig00000584 position 2664328
+[11:53:13] Possible /pseudo 'Efflux pump membrane transporter BepG' at tig00000584 position 2674966
+[11:53:13] Possible /pseudo 'Multidrug resistance protein MdtA' at tig00000584 position 2702854
+[11:53:13] Possible /pseudo 'Carboxynorspermidine synthase' at tig00000584 position 2737849
+[11:53:13] Possible /pseudo 'Carboxynorspermidine/carboxyspermidine decarboxylase' at tig00000584 position 2739739
+[11:53:13] Possible /pseudo 'Ribonucleoside-diphosphate reductase 1 subunit beta' at tig00000584 position 2744266
+[11:53:13] Possible /pseudo 'Ubiquinone biosynthesis O-methyltransferase' at tig00000584 position 2748256
+[11:53:13] Possible /pseudo 'putative protein YjjI' at tig00000584 position 2755370
+[11:53:13] Possible /pseudo 'Phosphoribosylaminoimidazole-succinocarboxamide synthase' at tig00000584 position 2760617
+[11:53:13] Possible /pseudo 'Tryptophan-specific transport protein' at tig00000584 position 2798874
+[11:53:13] Possible /pseudo 'Tryptophanase' at tig00000584 position 2804014
+[11:53:13] Possible /pseudo 'Multidrug resistance protein NorM' at tig00000584 position 2834085
+[11:53:13] Possible /pseudo 'Tungstate-binding protein TupA' at tig00000584 position 2848976
+[11:53:13] Possible /pseudo 'Protein FdhD' at tig00000584 position 2876387
+[11:53:13] Possible /pseudo 'Ammonia channel' at tig00000584 position 2887097
+[11:53:13] Possible /pseudo 'Spermidine/putrescine-binding periplasmic protein' at tig00000584 position 2889693
+[11:53:13] Possible /pseudo 'Spermidine/putrescine-binding periplasmic protein' at tig00000584 position 2890492
+[11:53:13] Possible /pseudo 'Spermidine/putrescine-binding periplasmic protein' at tig00000584 position 2890803
+[11:53:13] Possible /pseudo 'Spermidine/putrescine transport system permease protein PotB' at tig00000584 position 2892633
+[11:53:13] Possible /pseudo 'tRNA-cytidine(32) 2-sulfurtransferase' at tig00000584 position 2899127
+[11:53:13] Possible /pseudo '3-hydroxydecanoyl-[acyl-carrier-protein] dehydratase' at tig00000584 position 2941707
+[11:53:13] Possible /pseudo 'Ribosomal RNA large subunit methyltransferase K/L' at tig00000584 position 2947714
+[11:53:13] Possible /pseudo 'Dihydroorotate dehydrogenase (quinone)' at tig00000584 position 2950091
+[11:53:13] Possible /pseudo 'Aminopeptidase N' at tig00000584 position 2956905
+[11:53:13] Possible /pseudo 'Aminopeptidase N' at tig00000584 position 2957398
+[11:53:13] Possible /pseudo 'RNA chaperone ProQ' at tig00000584 position 2962152
+[11:53:13] Possible /pseudo 'Ribosomal RNA small subunit methyltransferase F' at tig00000584 position 2969504
+[11:53:13] Possible /pseudo 'Siroheme synthase' at tig00000584 position 2975656
+[11:53:13] Possible /pseudo 'Ribosomal RNA large subunit methyltransferase I' at tig00000584 position 2984571
+[11:53:13] Possible /pseudo '7-cyano-7-deazaguanine synthase' at tig00000584 position 3009165
+[11:53:13] Possible /pseudo 'Acetyl-coenzyme A synthetase' at tig00000584 position 3015796
+[11:53:13] Possible /pseudo 'Aconitate hydratase A' at tig00000584 position 3019979
+[11:53:13] Possible /pseudo 'Protein ClpV1' at tig00000584 position 3039847
+[11:53:13] Possible /pseudo 'Protein ClpV1' at tig00000584 position 3041226
+[11:53:13] Possible /pseudo 'Homoserine O-succinyltransferase' at tig00000584 position 3095458
+[11:53:13] Possible /pseudo 'Ribosomal RNA large subunit methyltransferase F' at tig00000584 position 3097729
+[11:53:13] Possible /pseudo 'Adenosylcobinamide-GDP ribazoletransferase' at tig00000584 position 3113200
+[11:53:13] Possible /pseudo 'Formate-dependent phosphoribosylglycinamide formyltransferase' at tig00000584 position 3124624
+[11:53:13] Possible /pseudo 'Formate-dependent phosphoribosylglycinamide formyltransferase' at tig00000584 position 3124914
+[11:53:13] Possible /pseudo 'Thiopurine S-methyltransferase' at tig00000584 position 3125704
+[11:53:13] Possible /pseudo 'Formimidoylglutamase' at tig00000584 position 3131934
+[11:53:13] Possible /pseudo 'Fructokinase' at tig00000584 position 3181904
+[11:53:13] Possible /pseudo 'PTS system trehalose-specific EIIBC component' at tig00000584 position 3186877
+[11:53:13] Possible /pseudo 'putative hydrolase YcaC' at tig00000584 position 3191998
+[11:53:13] Possible /pseudo 'Phenylalanine--tRNA ligase beta subunit' at tig00000584 position 3224038
+[11:53:13] Possible /pseudo 'UvrABC system protein C' at tig00000584 position 3240803
+[11:53:13] Possible /pseudo 'DNA polymerase II' at tig00000584 position 3242677
+[11:53:13] Possible /pseudo 'DNA polymerase II' at tig00000584 position 3243662
+[11:53:13] Possible /pseudo 'Autoinducer 1 sensor kinase/phosphatase LuxN' at tig00000584 position 3249965
+[11:53:13] Possible /pseudo 'Autoinducer 1 sensor kinase/phosphatase LuxN' at tig00000584 position 3250281
+[11:53:13] Possible /pseudo 'Cardiolipin synthase A' at tig00000584 position 3279180
+[11:53:13] Possible /pseudo 'Cystathionine beta-lyase MetC' at tig00000584 position 3281123
+[11:53:13] Possible /pseudo 'Lipase chaperone' at tig00000584 position 3282938
+[11:53:13] Possible /pseudo 'Multidrug resistance protein MdtA' at tig00000584 position 3287460
+[11:53:13] Possible /pseudo 'Multidrug resistance protein MdtA' at tig00000584 position 3288217
+[11:53:13] Possible /pseudo 'Psp operon transcriptional activator' at tig00000584 position 3291360
+[11:53:13] Possible /pseudo 'Peptide transport periplasmic protein SapA' at tig00000584 position 3292747
+[11:53:13] Possible /pseudo 'Imidazole glycerol phosphate synthase subunit HisH' at tig00000584 position 3303697
+[11:53:13] Possible /pseudo 'Histidinol dehydrogenase' at tig00000584 position 3306927
+[11:53:13] Possible /pseudo 'ATP phosphoribosyltransferase' at tig00000584 position 3307654
+[11:53:13] Possible /pseudo 'tRNA-specific 2-thiouridylase MnmA' at tig00000584 position 3314335
+[11:53:13] Possible /pseudo 'Adenosylmethionine-8-amino-7-oxononanoate aminotransferase' at tig00000584 position 3329348
+[11:53:13] Possible /pseudo 'Methyl-accepting chemotaxis protein McpU' at tig00000584 position 3338512
+[11:53:13] Possible /pseudo 'Enoyl-[acyl-carrier-protein] reductase [NADH] 1' at tig00000584 position 3341152
+[11:53:13] Possible /pseudo 'Acyl-coenzyme A dehydrogenase' at tig00000584 position 3343534
+[11:53:13] Possible /pseudo 'Sensor histidine kinase RcsC' at tig00000584 position 3363250
+[11:53:13] Possible /pseudo 'Crossover junction endodeoxyribonuclease RuvC' at tig00000584 position 3380791
+[11:53:13] Found 2102 unique /gene codes.
+[11:53:13] Fixed 2 duplicate /gene - hslU_1 hslU_2
+[11:53:13] Fixed 2 duplicate /gene - luxP_1 luxP_2
+[11:53:13] Fixed 2 duplicate /gene - torS_1 torS_2
+[11:53:13] Fixed 2 duplicate /gene - dus_1 dus_2
+[11:53:13] Fixed 3 duplicate /gene - ileS_1 ileS_2 ileS_3
+[11:53:13] Fixed 2 duplicate /gene - ygfF_1 ygfF_2
+[11:53:13] Fixed 2 duplicate /gene - dnaE_1 dnaE_2
+[11:53:13] Fixed 4 duplicate /gene - nagA_1 nagA_2 nagA_3 nagA_4
+[11:53:13] Fixed 2 duplicate /gene - msrB_1 msrB_2
+[11:53:13] Fixed 2 duplicate /gene - ygjI_1 ygjI_2
+[11:53:13] Fixed 4 duplicate /gene - secF_1 secF_2 secF_3 secF_4
+[11:53:13] Fixed 2 duplicate /gene - yxeM_1 yxeM_2
+[11:53:13] Fixed 3 duplicate /gene - ilvI_1 ilvI_2 ilvI_3
+[11:53:13] Fixed 3 duplicate /gene - nqrB_1 nqrB_2 nqrB_3
+[11:53:13] Fixed 2 duplicate /gene - mgtE_1 mgtE_2
+[11:53:13] Fixed 5 duplicate /gene - bepA_1 bepA_2 bepA_3 bepA_4 bepA_5
+[11:53:13] Fixed 3 duplicate /gene - hemN_1 hemN_2 hemN_3
+[11:53:13] Fixed 2 duplicate /gene - rluC_1 rluC_2
+[11:53:13] Fixed 2 duplicate /gene - mleN_1 mleN_2
+[11:53:13] Fixed 3 duplicate /gene - clpA_1 clpA_2 clpA_3
+[11:53:13] Fixed 6 duplicate /gene - sasA_1 sasA_2 sasA_3 sasA_4 sasA_5 sasA_6
+[11:53:13] Fixed 6 duplicate /gene - hdfR_1 hdfR_2 hdfR_3 hdfR_4 hdfR_5 hdfR_6
+[11:53:13] Fixed 3 duplicate /gene - rlmD_1 rlmD_2 rlmD_3
+[11:53:13] Fixed 2 duplicate /gene - dnaB_1 dnaB_2
+[11:53:13] Fixed 4 duplicate /gene - fabV_1 fabV_2 fabV_3 fabV_4
+[11:53:13] Fixed 2 duplicate /gene - murA_1 murA_2
+[11:53:13] Fixed 2 duplicate /gene - lpxB_1 lpxB_2
+[11:53:13] Fixed 2 duplicate /gene - bepC_1 bepC_2
+[11:53:13] Fixed 2 duplicate /gene - exoI_1 exoI_2
+[11:53:13] Fixed 4 duplicate /gene - btuB_1 btuB_2 btuB_3 btuB_4
+[11:53:13] Fixed 4 duplicate /gene - yfcA_1 yfcA_2 yfcA_3 yfcA_4
+[11:53:13] Fixed 2 duplicate /gene - prtV_1 prtV_2
+[11:53:13] Fixed 2 duplicate /gene - eptA_1 eptA_2
+[11:53:13] Fixed 2 duplicate /gene - tfoX1_1 tfoX1_2
+[11:53:13] Fixed 3 duplicate /gene - ppnN_1 ppnN_2 ppnN_3
+[11:53:13] Fixed 3 duplicate /gene - znuA_1 znuA_2 znuA_3
+[11:53:13] Fixed 2 duplicate /gene - dauR_1 dauR_2
+[11:53:13] Fixed 2 duplicate /gene - ycaC_1 ycaC_2
+[11:53:13] Fixed 2 duplicate /gene - ephA_1 ephA_2
+[11:53:13] Fixed 2 duplicate /gene - ompL_1 ompL_2
+[11:53:13] Fixed 2 duplicate /gene - rhlB_1 rhlB_2
+[11:53:13] Fixed 4 duplicate /gene - gltD_1 gltD_2 gltD_3 gltD_4
+[11:53:13] Fixed 3 duplicate /gene - sucD_1 sucD_2 sucD_3
+[11:53:13] Fixed 3 duplicate /gene - secY_1 secY_2 secY_3
+[11:53:13] Fixed 2 duplicate /gene - fhuB_1 fhuB_2
+[11:53:13] Fixed 2 duplicate /gene - glpX_1 glpX_2
+[11:53:13] Fixed 3 duplicate /gene - dacA_1 dacA_2 dacA_3
+[11:53:13] Fixed 3 duplicate /gene - rlmL_1 rlmL_2 rlmL_3
+[11:53:13] Fixed 2 duplicate /gene - mutM_1 mutM_2
+[11:53:13] Fixed 2 duplicate /gene - sapD_1 sapD_2
+[11:53:13] Fixed 2 duplicate /gene - zur_1 zur_2
+[11:53:13] Fixed 2 duplicate /gene - nnr_1 nnr_2
+[11:53:13] Fixed 2 duplicate /gene - uspA_1 uspA_2
+[11:53:13] Fixed 4 duplicate /gene - napA_1 napA_2 napA_3 napA_4
+[11:53:13] Fixed 2 duplicate /gene - lolC_1 lolC_2
+[11:53:13] Fixed 2 duplicate /gene - mrcB_1 mrcB_2
+[11:53:13] Fixed 2 duplicate /gene - glnB_1 glnB_2
+[11:53:13] Fixed 4 duplicate /gene - mfd_1 mfd_2 mfd_3 mfd_4
+[11:53:13] Fixed 2 duplicate /gene - rbgA_1 rbgA_2
+[11:53:13] Fixed 2 duplicate /gene - acuI_1 acuI_2
+[11:53:13] Fixed 2 duplicate /gene - ptrA_1 ptrA_2
+[11:53:13] Fixed 2 duplicate /gene - mshA_1 mshA_2
+[11:53:13] Fixed 2 duplicate /gene - ribBA_1 ribBA_2
+[11:53:13] Fixed 2 duplicate /gene - gnd_1 gnd_2
+[11:53:13] Fixed 2 duplicate /gene - dcuB_1 dcuB_2
+[11:53:13] Fixed 2 duplicate /gene - pyrI_1 pyrI_2
+[11:53:13] Fixed 3 duplicate /gene - oppB_1 oppB_2 oppB_3
+[11:53:13] Fixed 2 duplicate /gene - pabC_1 pabC_2
+[11:53:13] Fixed 2 duplicate /gene - ettA_1 ettA_2
+[11:53:13] Fixed 2 duplicate /gene - ybfF_1 ybfF_2
+[11:53:13] Fixed 4 duplicate /gene - mnmC_1 mnmC_2 mnmC_3 mnmC_4
+[11:53:13] Fixed 2 duplicate /gene - mnmA_1 mnmA_2
+[11:53:13] Fixed 2 duplicate /gene - potB_1 potB_2
+[11:53:13] Fixed 2 duplicate /gene - cdpA_1 cdpA_2
+[11:53:13] Fixed 2 duplicate /gene - znuB_1 znuB_2
+[11:53:13] Fixed 3 duplicate /gene - sdaA_1 sdaA_2 sdaA_3
+[11:53:13] Fixed 3 duplicate /gene - gor_1 gor_2 gor_3
+[11:53:13] Fixed 2 duplicate /gene - deoB_1 deoB_2
+[11:53:13] Fixed 2 duplicate /gene - hflK_1 hflK_2
+[11:53:13] Fixed 3 duplicate /gene - mutS_1 mutS_2 mutS_3
+[11:53:13] Fixed 2 duplicate /gene - lpxM_1 lpxM_2
+[11:53:13] Fixed 2 duplicate /gene - hisB_1 hisB_2
+[11:53:13] Fixed 2 duplicate /gene - hemB_1 hemB_2
+[11:53:13] Fixed 2 duplicate /gene - menA_1 menA_2
+[11:53:13] Fixed 2 duplicate /gene - fkpB_1 fkpB_2
+[11:53:13] Fixed 2 duplicate /gene - glgC_1 glgC_2
+[11:53:13] Fixed 5 duplicate /gene - fabG_1 fabG_2 fabG_3 fabG_4 fabG_5
+[11:53:13] Fixed 2 duplicate /gene - macB_1 macB_2
+[11:53:13] Fixed 2 duplicate /gene - pheT_1 pheT_2
+[11:53:13] Fixed 2 duplicate /gene - torD_1 torD_2
+[11:53:13] Fixed 4 duplicate /gene - ccpA_1 ccpA_2 ccpA_3 ccpA_4
+[11:53:13] Fixed 2 duplicate /gene - nudL_1 nudL_2
+[11:53:13] Fixed 2 duplicate /gene - hlyU_1 hlyU_2
+[11:53:13] Fixed 2 duplicate /gene - dadA_1 dadA_2
+[11:53:13] Fixed 2 duplicate /gene - rpe_1 rpe_2
+[11:53:13] Fixed 2 duplicate /gene - glxK_1 glxK_2
+[11:53:13] Fixed 2 duplicate /gene - ilvA_1 ilvA_2
+[11:53:13] Fixed 2 duplicate /gene - thlA_1 thlA_2
+[11:53:13] Fixed 2 duplicate /gene - cobS_1 cobS_2
+[11:53:13] Fixed 2 duplicate /gene - leuO_1 leuO_2
+[11:53:13] Fixed 2 duplicate /gene - fadR_1 fadR_2
+[11:53:13] Fixed 2 duplicate /gene - glyA2_1 glyA2_2
+[11:53:13] Fixed 2 duplicate /gene - dctB_1 dctB_2
+[11:53:13] Fixed 2 duplicate /gene - clpB_1 clpB_2
+[11:53:13] Fixed 2 duplicate /gene - napF_1 napF_2
+[11:53:13] Fixed 2 duplicate /gene - thrB_1 thrB_2
+[11:53:13] Fixed 2 duplicate /gene - miaB_1 miaB_2
+[11:53:13] Fixed 2 duplicate /gene - nreC_1 nreC_2
+[11:53:13] Fixed 2 duplicate /gene - amy_1 amy_2
+[11:53:13] Fixed 2 duplicate /gene - rutC_1 rutC_2
+[11:53:13] Fixed 2 duplicate /gene - cysE_1 cysE_2
+[11:53:13] Fixed 2 duplicate /gene - sufB_1 sufB_2
+[11:53:13] Fixed 2 duplicate /gene - iaaA_1 iaaA_2
+[11:53:13] Fixed 2 duplicate /gene - chiP_1 chiP_2
+[11:53:13] Fixed 3 duplicate /gene - folP_1 folP_2 folP_3
+[11:53:13] Fixed 3 duplicate /gene - rpoB_1 rpoB_2 rpoB_3
+[11:53:13] Fixed 2 duplicate /gene - ribD_1 ribD_2
+[11:53:13] Fixed 5 duplicate /gene - trkH_1 trkH_2 trkH_3 trkH_4 trkH_5
+[11:53:13] Fixed 2 duplicate /gene - argE_1 argE_2
+[11:53:13] Fixed 2 duplicate /gene - aroA_1 aroA_2
+[11:53:13] Fixed 2 duplicate /gene - oppC_1 oppC_2
+[11:53:13] Fixed 2 duplicate /gene - valS_1 valS_2
+[11:53:13] Fixed 3 duplicate /gene - proB_1 proB_2 proB_3
+[11:53:13] Fixed 2 duplicate /gene - recO_1 recO_2
+[11:53:13] Fixed 2 duplicate /gene - lacZ_1 lacZ_2
+[11:53:13] Fixed 2 duplicate /gene - priA_1 priA_2
+[11:53:13] Fixed 2 duplicate /gene - fadJ_1 fadJ_2
+[11:53:13] Fixed 7 duplicate /gene - dctM_1 dctM_2 dctM_3 dctM_4 dctM_5 dctM_6 dctM_7
+[11:53:13] Fixed 2 duplicate /gene - gmhA_1 gmhA_2
+[11:53:13] Fixed 4 duplicate /gene - mdtL_1 mdtL_2 mdtL_3 mdtL_4
+[11:53:13] Fixed 7 duplicate /gene - luxO_1 luxO_2 luxO_3 luxO_4 luxO_5 luxO_6 luxO_7
+[11:53:13] Fixed 3 duplicate /gene - metE_1 metE_2 metE_3
+[11:53:13] Fixed 2 duplicate /gene - aruC_1 aruC_2
+[11:53:13] Fixed 3 duplicate /gene - glnQ_1 glnQ_2 glnQ_3
+[11:53:13] Fixed 2 duplicate /gene - cshA_1 cshA_2
+[11:53:13] Fixed 2 duplicate /gene - nanR_1 nanR_2
+[11:53:13] Fixed 2 duplicate /gene - dmsA_1 dmsA_2
+[11:53:13] Fixed 2 duplicate /gene - pntA_1 pntA_2
+[11:53:13] Fixed 2 duplicate /gene - tufB_1 tufB_2
+[11:53:13] Fixed 2 duplicate /gene - pat_1 pat_2
+[11:53:13] Fixed 2 duplicate /gene - maa_1 maa_2
+[11:53:13] Fixed 3 duplicate /gene - recB_1 recB_2 recB_3
+[11:53:13] Fixed 3 duplicate /gene - araQ_1 araQ_2 araQ_3
+[11:53:13] Fixed 2 duplicate /gene - fadL_1 fadL_2
+[11:53:13] Fixed 2 duplicate /gene - hexR_1 hexR_2
+[11:53:13] Fixed 2 duplicate /gene - apxIB_1 apxIB_2
+[11:53:13] Fixed 2 duplicate /gene - purC_1 purC_2
+[11:53:13] Fixed 2 duplicate /gene - panB_1 panB_2
+[11:53:13] Fixed 2 duplicate /gene - yjeH_1 yjeH_2
+[11:53:13] Fixed 2 duplicate /gene - yfbR_1 yfbR_2
+[11:53:13] Fixed 2 duplicate /gene - ahpF_1 ahpF_2
+[11:53:13] Fixed 2 duplicate /gene - yqjZ_1 yqjZ_2
+[11:53:13] Fixed 2 duplicate /gene - folK_1 folK_2
+[11:53:13] Fixed 2 duplicate /gene - damX_1 damX_2
+[11:53:13] Fixed 2 duplicate /gene - tyrR_1 tyrR_2
+[11:53:13] Fixed 2 duplicate /gene - msrA_1 msrA_2
+[11:53:13] Fixed 2 duplicate /gene - rng_1 rng_2
+[11:53:13] Fixed 3 duplicate /gene - fadB_1 fadB_2 fadB_3
+[11:53:13] Fixed 2 duplicate /gene - hcr_1 hcr_2
+[11:53:13] Fixed 5 duplicate /gene - clpV1_1 clpV1_2 clpV1_3 clpV1_4 clpV1_5
+[11:53:13] Fixed 2 duplicate /gene - glnM_1 glnM_2
+[11:53:13] Fixed 2 duplicate /gene - nasB_1 nasB_2
+[11:53:13] Fixed 2 duplicate /gene - leuC1_1 leuC1_2
+[11:53:13] Fixed 2 duplicate /gene - ptxB_1 ptxB_2
+[11:53:13] Fixed 3 duplicate /gene - oxyR_1 oxyR_2 oxyR_3
+[11:53:13] Fixed 3 duplicate /gene - polB_1 polB_2 polB_3
+[11:53:13] Fixed 2 duplicate /gene - psuT_1 psuT_2
+[11:53:13] Fixed 2 duplicate /gene - talB_1 talB_2
+[11:53:13] Fixed 2 duplicate /gene - ruvC_1 ruvC_2
+[11:53:13] Fixed 2 duplicate /gene - glnS_1 glnS_2
+[11:53:13] Fixed 2 duplicate /gene - pcpR_1 pcpR_2
+[11:53:13] Fixed 5 duplicate /gene - gcvA_1 gcvA_2 gcvA_3 gcvA_4 gcvA_5
+[11:53:13] Fixed 2 duplicate /gene - yjjI_1 yjjI_2
+[11:53:13] Fixed 2 duplicate /gene - lepB_1 lepB_2
+[11:53:13] Fixed 2 duplicate /gene - argD_1 argD_2
+[11:53:13] Fixed 4 duplicate /gene - cph2_1 cph2_2 cph2_3 cph2_4
+[11:53:13] Fixed 3 duplicate /gene - cheY_1 cheY_2 cheY_3
+[11:53:13] Fixed 2 duplicate /gene - lepA_1 lepA_2
+[11:53:13] Fixed 3 duplicate /gene - focA_1 focA_2 focA_3
+[11:53:13] Fixed 2 duplicate /gene - chb_1 chb_2
+[11:53:13] Fixed 7 duplicate /gene - flaD_1 flaD_2 flaD_3 flaD_4 flaD_5 flaD_6 flaD_7
+[11:53:13] Fixed 2 duplicate /gene - cspG_1 cspG_2
+[11:53:13] Fixed 2 duplicate /gene - menF_1 menF_2
+[11:53:13] Fixed 3 duplicate /gene - hutG_1 hutG_2 hutG_3
+[11:53:13] Fixed 2 duplicate /gene - lapB_1 lapB_2
+[11:53:13] Fixed 2 duplicate /gene - glnL_1 glnL_2
+[11:53:13] Fixed 4 duplicate /gene - nanM_1 nanM_2 nanM_3 nanM_4
+[11:53:13] Fixed 2 duplicate /gene - atpA_1 atpA_2
+[11:53:13] Fixed 2 duplicate /gene - argO_1 argO_2
+[11:53:13] Fixed 3 duplicate /gene - glpE_1 glpE_2 glpE_3
+[11:53:13] Fixed 2 duplicate /gene - nirD_1 nirD_2
+[11:53:13] Fixed 3 duplicate /gene - carB_1 carB_2 carB_3
+[11:53:13] Fixed 2 duplicate /gene - lipB_1 lipB_2
+[11:53:13] Fixed 2 duplicate /gene - glgB_1 glgB_2
+[11:53:13] Fixed 4 duplicate /gene - cheA_1 cheA_2 cheA_3 cheA_4
+[11:53:13] Fixed 2 duplicate /gene - pyrE_1 pyrE_2
+[11:53:13] Fixed 2 duplicate /gene - rseP_1 rseP_2
+[11:53:13] Fixed 2 duplicate /gene - cdgJ_1 cdgJ_2
+[11:53:13] Fixed 2 duplicate /gene - dmlA_1 dmlA_2
+[11:53:13] Fixed 2 duplicate /gene - yqjA_1 yqjA_2
+[11:53:13] Fixed 2 duplicate /gene - cat_1 cat_2
+[11:53:13] Fixed 2 duplicate /gene - mnmG_1 mnmG_2
+[11:53:13] Fixed 3 duplicate /gene - gloB_1 gloB_2 gloB_3
+[11:53:13] Fixed 3 duplicate /gene - chbP_1 chbP_2 chbP_3
+[11:53:13] Fixed 2 duplicate /gene - lolD_1 lolD_2
+[11:53:13] Fixed 2 duplicate /gene - ushA_1 ushA_2
+[11:53:13] Fixed 2 duplicate /gene - yeaW_1 yeaW_2
+[11:53:13] Fixed 2 duplicate /gene - recC_1 recC_2
+[11:53:13] Fixed 2 duplicate /gene - argT_1 argT_2
+[11:53:13] Fixed 2 duplicate /gene - proQ_1 proQ_2
+[11:53:13] Fixed 2 duplicate /gene - ftsW_1 ftsW_2
+[11:53:13] Fixed 2 duplicate /gene - ppc_1 ppc_2
+[11:53:13] Fixed 2 duplicate /gene - glgX_1 glgX_2
+[11:53:13] Fixed 2 duplicate /gene - cra_1 cra_2
+[11:53:13] Fixed 2 duplicate /gene - rsgA_1 rsgA_2
+[11:53:13] Fixed 2 duplicate /gene - phaA_1 phaA_2
+[11:53:13] Fixed 2 duplicate /gene - rbsC_1 rbsC_2
+[11:53:13] Fixed 2 duplicate /gene - epsE_1 epsE_2
+[11:53:13] Fixed 2 duplicate /gene - hdc_1 hdc_2
+[11:53:13] Fixed 4 duplicate /gene - ydaF_1 ydaF_2 ydaF_3 ydaF_4
+[11:53:13] Fixed 3 duplicate /gene - malE_1 malE_2 malE_3
+[11:53:13] Fixed 2 duplicate /gene - ydcP_1 ydcP_2
+[11:53:13] Fixed 3 duplicate /gene - plsC_1 plsC_2 plsC_3
+[11:53:13] Fixed 2 duplicate /gene - hcaT_1 hcaT_2
+[11:53:13] Fixed 3 duplicate /gene - aspS_1 aspS_2 aspS_3
+[11:53:13] Fixed 2 duplicate /gene - alaA_1 alaA_2
+[11:53:13] Fixed 2 duplicate /gene - spoT_1 spoT_2
+[11:53:13] Fixed 2 duplicate /gene - atoC_1 atoC_2
+[11:53:13] Fixed 3 duplicate /gene - napC_1 napC_2 napC_3
+[11:53:13] Fixed 2 duplicate /gene - speA_1 speA_2
+[11:53:13] Fixed 2 duplicate /gene - alr_1 alr_2
+[11:53:13] Fixed 2 duplicate /gene - ydhC_1 ydhC_2
+[11:53:13] Fixed 2 duplicate /gene - sppA_1 sppA_2
+[11:53:13] Fixed 2 duplicate /gene - truD_1 truD_2
+[11:53:13] Fixed 2 duplicate /gene - nudC_1 nudC_2
+[11:53:13] Fixed 2 duplicate /gene - apbE_1 apbE_2
+[11:53:13] Fixed 7 duplicate /gene - pgrR_1 pgrR_2 pgrR_3 pgrR_4 pgrR_5 pgrR_6 pgrR_7
+[11:53:13] Fixed 2 duplicate /gene - petB_1 petB_2
+[11:53:13] Fixed 3 duplicate /gene - rsxG_1 rsxG_2 rsxG_3
+[11:53:13] Fixed 2 duplicate /gene - rsmC_1 rsmC_2
+[11:53:13] Fixed 4 duplicate /gene - mcpU_1 mcpU_2 mcpU_3 mcpU_4
+[11:53:13] Fixed 2 duplicate /gene - truB_1 truB_2
+[11:53:13] Fixed 2 duplicate /gene - lacF_1 lacF_2
+[11:53:13] Fixed 3 duplicate /gene - metG_1 metG_2 metG_3
+[11:53:13] Fixed 2 duplicate /gene - acnB_1 acnB_2
+[11:53:13] Fixed 4 duplicate /gene - oppD_1 oppD_2 oppD_3 oppD_4
+[11:53:13] Fixed 2 duplicate /gene - glmM_1 glmM_2
+[11:53:13] Fixed 2 duplicate /gene - menE_1 menE_2
+[11:53:13] Fixed 2 duplicate /gene - glnE_1 glnE_2
+[11:53:13] Fixed 2 duplicate /gene - rlmM_1 rlmM_2
+[11:53:13] Fixed 2 duplicate /gene - prfA_1 prfA_2
+[11:53:13] Fixed 3 duplicate /gene - hldE_1 hldE_2 hldE_3
+[11:53:13] Fixed 2 duplicate /gene - accA_1 accA_2
+[11:53:13] Fixed 4 duplicate /gene - oppA_1 oppA_2 oppA_3 oppA_4
+[11:53:13] Fixed 2 duplicate /gene - pdxJ_1 pdxJ_2
+[11:53:13] Fixed 11 duplicate /gene - mdtA_1 mdtA_2 mdtA_3 mdtA_4 mdtA_5 mdtA_6 mdtA_7 mdtA_8 mdtA_9 mdtA_10 mdtA_11
+[11:53:13] Fixed 2 duplicate /gene - rsmG_1 rsmG_2
+[11:53:13] Fixed 2 duplicate /gene - argR_1 argR_2
+[11:53:13] Fixed 2 duplicate /gene - lptA_1 lptA_2
+[11:53:13] Fixed 2 duplicate /gene - lysO_1 lysO_2
+[11:53:13] Fixed 2 duplicate /gene - malS_1 malS_2
+[11:53:13] Fixed 2 duplicate /gene - rlmI_1 rlmI_2
+[11:53:13] Fixed 2 duplicate /gene - sufC_1 sufC_2
+[11:53:13] Fixed 2 duplicate /gene - mdtK_1 mdtK_2
+[11:53:13] Fixed 4 duplicate /gene - ompR_1 ompR_2 ompR_3 ompR_4
+[11:53:13] Fixed 2 duplicate /gene - rlmB_1 rlmB_2
+[11:53:13] Fixed 2 duplicate /gene - srkA_1 srkA_2
+[11:53:13] Fixed 2 duplicate /gene - yddE_1 yddE_2
+[11:53:13] Fixed 2 duplicate /gene - polA_1 polA_2
+[11:53:13] Fixed 2 duplicate /gene - mutY_1 mutY_2
+[11:53:13] Fixed 4 duplicate /gene - argF_1 argF_2 argF_3 argF_4
+[11:53:13] Fixed 2 duplicate /gene - deaD_1 deaD_2
+[11:53:13] Fixed 2 duplicate /gene - dsbA_1 dsbA_2
+[11:53:13] Fixed 2 duplicate /gene - frmA_1 frmA_2
+[11:53:13] Fixed 2 duplicate /gene - epd_1 epd_2
+[11:53:13] Fixed 9 duplicate /gene - rhaS_1 rhaS_2 rhaS_3 rhaS_4 rhaS_5 rhaS_6 rhaS_7 rhaS_8 rhaS_9
+[11:53:13] Fixed 2 duplicate /gene - pctC_1 pctC_2
+[11:53:13] Fixed 2 duplicate /gene - cqsS_1 cqsS_2
+[11:53:13] Fixed 2 duplicate /gene - accD_1 accD_2
+[11:53:13] Fixed 3 duplicate /gene - nanK_1 nanK_2 nanK_3
+[11:53:13] Fixed 2 duplicate /gene - lacA_1 lacA_2
+[11:53:13] Fixed 2 duplicate /gene - cysD_1 cysD_2
+[11:53:13] Fixed 2 duplicate /gene - nudF_1 nudF_2
+[11:53:13] Fixed 2 duplicate /gene - hemC_1 hemC_2
+[11:53:13] Fixed 2 duplicate /gene - gtf1_1 gtf1_2
+[11:53:13] Fixed 2 duplicate /gene - soxR_1 soxR_2
+[11:53:13] Fixed 2 duplicate /gene - eda_1 eda_2
+[11:53:13] Fixed 6 duplicate /gene - secD_1 secD_2 secD_3 secD_4 secD_5 secD_6
+[11:53:13] Fixed 3 duplicate /gene - malT_1 malT_2 malT_3
+[11:53:13] Fixed 3 duplicate /gene - mrdA_1 mrdA_2 mrdA_3
+[11:53:13] Fixed 3 duplicate /gene - mcpA_1 mcpA_2 mcpA_3
+[11:53:13] Fixed 2 duplicate /gene - glpK_1 glpK_2
+[11:53:13] Fixed 2 duplicate /gene - mtr_1 mtr_2
+[11:53:13] Fixed 2 duplicate /gene - cpdA_1 cpdA_2
+[11:53:13] Fixed 2 duplicate /gene - tyrA_1 tyrA_2
+[11:53:13] Fixed 3 duplicate /gene - mrcA_1 mrcA_2 mrcA_3
+[11:53:13] Fixed 2 duplicate /gene - ebgA_1 ebgA_2
+[11:53:13] Fixed 2 duplicate /gene - gshB_1 gshB_2
+[11:53:13] Fixed 3 duplicate /gene - purT_1 purT_2 purT_3
+[11:53:13] Fixed 2 duplicate /gene - cobQ_1 cobQ_2
+[11:53:13] Fixed 2 duplicate /gene - accC_1 accC_2
+[11:53:13] Fixed 3 duplicate /gene - pspF_1 pspF_2 pspF_3
+[11:53:13] Fixed 2 duplicate /gene - ttcA_1 ttcA_2
+[11:53:13] Fixed 9 duplicate /gene - bepE_1 bepE_2 bepE_3 bepE_4 bepE_5 bepE_6 bepE_7 bepE_8 bepE_9
+[11:53:13] Fixed 2 duplicate /gene - lptC_1 lptC_2
+[11:53:13] Fixed 3 duplicate /gene - cpdB_1 cpdB_2 cpdB_3
+[11:53:13] Fixed 3 duplicate /gene - rpiA_1 rpiA_2 rpiA_3
+[11:53:13] Fixed 2 duplicate /gene - tolC_1 tolC_2
+[11:53:13] Fixed 2 duplicate /gene - fdhD_1 fdhD_2
+[11:53:13] Fixed 3 duplicate /gene - rarD_1 rarD_2 rarD_3
+[11:53:13] Fixed 2 duplicate /gene - lpoA_1 lpoA_2
+[11:53:13] Fixed 2 duplicate /gene - rsmJ_1 rsmJ_2
+[11:53:13] Fixed 2 duplicate /gene - ubiE_1 ubiE_2
+[11:53:13] Fixed 2 duplicate /gene - phoB_1 phoB_2
+[11:53:13] Fixed 2 duplicate /gene - kefC_1 kefC_2
+[11:53:13] Fixed 2 duplicate /gene - udp_1 udp_2
+[11:53:13] Fixed 5 duplicate /gene - gph_1 gph_2 gph_3 gph_4 gph_5
+[11:53:13] Fixed 2 duplicate /gene - kdgK_1 kdgK_2
+[11:53:13] Fixed 2 duplicate /gene - sdhE_1 sdhE_2
+[11:53:13] Fixed 2 duplicate /gene - ppsR_1 ppsR_2
+[11:53:13] Fixed 2 duplicate /gene - gppA_1 gppA_2
+[11:53:13] Fixed 2 duplicate /gene - alaS_1 alaS_2
+[11:53:13] Fixed 3 duplicate /gene - nagE_1 nagE_2 nagE_3
+[11:53:13] Fixed 2 duplicate /gene - nhaR_1 nhaR_2
+[11:53:13] Fixed 3 duplicate /gene - aer_1 aer_2 aer_3
+[11:53:13] Fixed 6 duplicate /gene - lrp_1 lrp_2 lrp_3 lrp_4 lrp_5 lrp_6
+[11:53:13] Fixed 2 duplicate /gene - coaE_1 coaE_2
+[11:53:13] Fixed 2 duplicate /gene - cdsA_1 cdsA_2
+[11:53:13] Fixed 2 duplicate /gene - katG_1 katG_2
+[11:53:13] Fixed 2 duplicate /gene - pnuC_1 pnuC_2
+[11:53:13] Fixed 2 duplicate /gene - nasA_1 nasA_2
+[11:53:13] Fixed 16 duplicate /gene - rcsC_1 rcsC_2 rcsC_3 rcsC_4 rcsC_5 rcsC_6 rcsC_7 rcsC_8 rcsC_9 rcsC_10 rcsC_11 rcsC_12 rcsC_13 rcsC_14 rcsC_15 rcsC_16
+[11:53:13] Fixed 5 duplicate /gene - barA_1 barA_2 barA_3 barA_4 barA_5
+[11:53:13] Fixed 2 duplicate /gene - dxr_1 dxr_2
+[11:53:13] Fixed 2 duplicate /gene - lnt_1 lnt_2
+[11:53:13] Fixed 2 duplicate /gene - dinG_1 dinG_2
+[11:53:13] Fixed 2 duplicate /gene - pyrG_1 pyrG_2
+[11:53:13] Fixed 2 duplicate /gene - ctpC_1 ctpC_2
+[11:53:13] Fixed 2 duplicate /gene - rne_1 rne_2
+[11:53:13] Fixed 2 duplicate /gene - leuC_1 leuC_2
+[11:53:13] Fixed 4 duplicate /gene - tyrP_1 tyrP_2 tyrP_3 tyrP_4
+[11:53:13] Fixed 2 duplicate /gene - pflB_1 pflB_2
+[11:53:13] Fixed 2 duplicate /gene - leuB_1 leuB_2
+[11:53:13] Fixed 3 duplicate /gene - acpP_1 acpP_2 acpP_3
+[11:53:13] Fixed 2 duplicate /gene - allS_1 allS_2
+[11:53:13] Fixed 2 duplicate /gene - maeB_1 maeB_2
+[11:53:13] Fixed 2 duplicate /gene - sucA_1 sucA_2
+[11:53:13] Fixed 2 duplicate /gene - atpH_1 atpH_2
+[11:53:13] Fixed 2 duplicate /gene - cysL_1 cysL_2
+[11:53:13] Fixed 2 duplicate /gene - zntA_1 zntA_2
+[11:53:13] Fixed 3 duplicate /gene - epsF_1 epsF_2 epsF_3
+[11:53:13] Fixed 2 duplicate /gene - map_1 map_2
+[11:53:13] Fixed 2 duplicate /gene - hisG_1 hisG_2
+[11:53:13] Fixed 4 duplicate /gene - dsdC_1 dsdC_2 dsdC_3 dsdC_4
+[11:53:13] Fixed 2 duplicate /gene - hin_1 hin_2
+[11:53:13] Fixed 3 duplicate /gene - emrD_1 emrD_2 emrD_3
+[11:53:13] Fixed 3 duplicate /gene - xerC_1 xerC_2 xerC_3
+[11:53:13] Fixed 2 duplicate /gene - prmA_1 prmA_2
+[11:53:13] Fixed 3 duplicate /gene - gltP_1 gltP_2 gltP_3
+[11:53:13] Fixed 2 duplicate /gene - ispH_1 ispH_2
+[11:53:13] Fixed 3 duplicate /gene - aroB_1 aroB_2 aroB_3
+[11:53:13] Fixed 2 duplicate /gene - uvrB_1 uvrB_2
+[11:53:13] Fixed 2 duplicate /gene - cysB_1 cysB_2
+[11:53:13] Fixed 3 duplicate /gene - polC_1 polC_2 polC_3
+[11:53:13] Fixed 3 duplicate /gene - ydhP_1 ydhP_2 ydhP_3
+[11:53:13] Fixed 2 duplicate /gene - aceE_1 aceE_2
+[11:53:13] Fixed 2 duplicate /gene - yciC_1 yciC_2
+[11:53:13] Fixed 5 duplicate /gene - tdh_1 tdh_2 tdh_3 tdh_4 tdh_5
+[11:53:13] Fixed 2 duplicate /gene - rdgC_1 rdgC_2
+[11:53:13] Fixed 2 duplicate /gene - ureD_1 ureD_2
+[11:53:13] Fixed 2 duplicate /gene - ilvE_1 ilvE_2
+[11:53:13] Fixed 2 duplicate /gene - bepF_1 bepF_2
+[11:53:13] Fixed 2 duplicate /gene - ribB_1 ribB_2
+[11:53:13] Fixed 2 duplicate /gene - clsA_1 clsA_2
+[11:53:13] Fixed 3 duplicate /gene - dld_1 dld_2 dld_3
+[11:53:13] Fixed 2 duplicate /gene - fhuD_1 fhuD_2
+[11:53:13] Fixed 2 duplicate /gene - ompA_1 ompA_2
+[11:53:13] Fixed 2 duplicate /gene - dnaA_1 dnaA_2
+[11:53:13] Fixed 2 duplicate /gene - metF_1 metF_2
+[11:53:13] Fixed 2 duplicate /gene - norW_1 norW_2
+[11:53:13] Fixed 2 duplicate /gene - relA_1 relA_2
+[11:53:13] Fixed 2 duplicate /gene - rimK_1 rimK_2
+[11:53:13] Fixed 3 duplicate /gene - pctB_1 pctB_2 pctB_3
+[11:53:13] Fixed 4 duplicate /gene - luxN_1 luxN_2 luxN_3 luxN_4
+[11:53:13] Fixed 2 duplicate /gene - tpm_1 tpm_2
+[11:53:13] Fixed 5 duplicate /gene - abgT_1 abgT_2 abgT_3 abgT_4 abgT_5
+[11:53:13] Fixed 3 duplicate /gene - nasD_1 nasD_2 nasD_3
+[11:53:13] Fixed 2 duplicate /gene - wecA_1 wecA_2
+[11:53:13] Fixed 2 duplicate /gene - pyrD_1 pyrD_2
+[11:53:13] Fixed 2 duplicate /gene - mdtF_1 mdtF_2
+[11:53:13] Fixed 3 duplicate /gene - rpoE_1 rpoE_2 rpoE_3
+[11:53:13] Fixed 3 duplicate /gene - secA_1 secA_2 secA_3
+[11:53:13] Fixed 2 duplicate /gene - envZ_1 envZ_2
+[11:53:13] Fixed 2 duplicate /gene - aguA_1 aguA_2
+[11:53:13] Fixed 4 duplicate /gene - menH_1 menH_2 menH_3 menH_4
+[11:53:13] Fixed 3 duplicate /gene - galR_1 galR_2 galR_3
+[11:53:13] Fixed 3 duplicate /gene - rssB_1 rssB_2 rssB_3
+[11:53:13] Fixed 2 duplicate /gene - trkA_1 trkA_2
+[11:53:13] Fixed 2 duplicate /gene - fabH1_1 fabH1_2
+[11:53:13] Fixed 2 duplicate /gene - glsA2_1 glsA2_2
+[11:53:13] Fixed 2 duplicate /gene - soj_1 soj_2
+[11:53:13] Fixed 2 duplicate /gene - rodZ_1 rodZ_2
+[11:53:13] Fixed 2 duplicate /gene - nodD2_1 nodD2_2
+[11:53:13] Fixed 3 duplicate /gene - rluD_1 rluD_2 rluD_3
+[11:53:13] Fixed 2 duplicate /gene - gabR_1 gabR_2
+[11:53:13] Fixed 2 duplicate /gene - holA_1 holA_2
+[11:53:13] Fixed 2 duplicate /gene - ydjA_1 ydjA_2
+[11:53:13] Fixed 2 duplicate /gene - tmcA_1 tmcA_2
+[11:53:13] Fixed 2 duplicate /gene - gpmI_1 gpmI_2
+[11:53:13] Fixed 2 duplicate /gene - ssuC_1 ssuC_2
+[11:53:13] Fixed 2 duplicate /gene - rdgB_1 rdgB_2
+[11:53:13] Fixed 2 duplicate /gene - prt_1 prt_2
+[11:53:13] Fixed 2 duplicate /gene - mnmE_1 mnmE_2
+[11:53:13] Fixed 2 duplicate /gene - rnc_1 rnc_2
+[11:53:13] Fixed 3 duplicate /gene - cysS_1 cysS_2 cysS_3
+[11:53:13] Fixed 2 duplicate /gene - pgcA_1 pgcA_2
+[11:53:13] Fixed 5 duplicate /gene - mepA_1 mepA_2 mepA_3 mepA_4 mepA_5
+[11:53:13] Fixed 2 duplicate /gene - cheR_1 cheR_2
+[11:53:13] Fixed 7 duplicate /gene - cysG_1 cysG_2 cysG_3 cysG_4 cysG_5 cysG_6 cysG_7
+[11:53:13] Fixed 4 duplicate /gene - alsT_1 alsT_2 alsT_3 alsT_4
+[11:53:13] Fixed 2 duplicate /gene - lipA_1 lipA_2
+[11:53:13] Fixed 5 duplicate /gene - gltB_1 gltB_2 gltB_3 gltB_4 gltB_5
+[11:53:13] Fixed 4 duplicate /gene - feoB_1 feoB_2 feoB_3 feoB_4
+[11:53:13] Fixed 2 duplicate /gene - metC_1 metC_2
+[11:53:13] Fixed 2 duplicate /gene - nrfA_1 nrfA_2
+[11:53:13] Fixed 2 duplicate /gene - ydhF_1 ydhF_2
+[11:53:13] Fixed 2 duplicate /gene - rppH_1 rppH_2
+[11:53:13] Fixed 2 duplicate /gene - ydgI_1 ydgI_2
+[11:53:13] Fixed 2 duplicate /gene - chiA_1 chiA_2
+[11:53:13] Fixed 3 duplicate /gene - lon_1 lon_2 lon_3
+[11:53:13] Fixed 3 duplicate /gene - metK_1 metK_2 metK_3
+[11:53:13] Fixed 2 duplicate /gene - potA_1 potA_2
+[11:53:13] Fixed 2 duplicate /gene - dan_1 dan_2
+[11:53:13] Fixed 2 duplicate /gene - hisD_1 hisD_2
+[11:53:13] Fixed 4 duplicate /gene - puuB_1 puuB_2 puuB_3 puuB_4
+[11:53:13] Fixed 5 duplicate /gene - argP_1 argP_2 argP_3 argP_4 argP_5
+[11:53:13] Fixed 3 duplicate /gene - yhaJ_1 yhaJ_2 yhaJ_3
+[11:53:13] Fixed 2 duplicate /gene - trpA_1 trpA_2
+[11:53:13] Fixed 2 duplicate /gene - nhaD_1 nhaD_2
+[11:53:13] Fixed 2 duplicate /gene - rnb_1 rnb_2
+[11:53:13] Fixed 3 duplicate /gene - yabJ_1 yabJ_2 yabJ_3
+[11:53:13] Fixed 2 duplicate /gene - ftsI_1 ftsI_2
+[11:53:13] Fixed 2 duplicate /gene - dctD_1 dctD_2
+[11:53:13] Fixed 3 duplicate /gene - adeP_1 adeP_2 adeP_3
+[11:53:13] Fixed 2 duplicate /gene - asd2_1 asd2_2
+[11:53:13] Fixed 2 duplicate /gene - birA_1 birA_2
+[11:53:13] Fixed 2 duplicate /gene - dhaK-2_1 dhaK-2_2
+[11:53:13] Fixed 2 duplicate /gene - curA_1 curA_2
+[11:53:13] Fixed 2 duplicate /gene - ppk_1 ppk_2
+[11:53:13] Fixed 3 duplicate /gene - galE_1 galE_2 galE_3
+[11:53:13] Fixed 3 duplicate /gene - astD_1 astD_2 astD_3
+[11:53:13] Fixed 3 duplicate /gene - ccmF_1 ccmF_2 ccmF_3
+[11:53:13] Fixed 2 duplicate /gene - pgi_1 pgi_2
+[11:53:13] Fixed 2 duplicate /gene - ftsA_1 ftsA_2
+[11:53:13] Fixed 2 duplicate /gene - yiaD_1 yiaD_2
+[11:53:13] Fixed 2 duplicate /gene - lptD_1 lptD_2
+[11:53:13] Fixed 2 duplicate /gene - maeA_1 maeA_2
+[11:53:13] Fixed 3 duplicate /gene - srlR_1 srlR_2 srlR_3
+[11:53:13] Fixed 3 duplicate /gene - fldZ_1 fldZ_2 fldZ_3
+[11:53:13] Fixed 2 duplicate /gene - gloA_1 gloA_2
+[11:53:13] Fixed 3 duplicate /gene - ilvG_1 ilvG_2 ilvG_3
+[11:53:13] Fixed 2 duplicate /gene - norG_1 norG_2
+[11:53:13] Fixed 2 duplicate /gene - cqsA_1 cqsA_2
+[11:53:13] Fixed 2 duplicate /gene - hisH_1 hisH_2
+[11:53:13] Fixed 4 duplicate /gene - yahB_1 yahB_2 yahB_3 yahB_4
+[11:53:13] Fixed 2 duplicate /gene - lptF_1 lptF_2
+[11:53:13] Fixed 4 duplicate /gene - fadE_1 fadE_2 fadE_3 fadE_4
+[11:53:13] Fixed 2 duplicate /gene - plsB_1 plsB_2
+[11:53:13] Fixed 2 duplicate /gene - trpB_1 trpB_2
+[11:53:13] Fixed 3 duplicate /gene - yheS_1 yheS_2 yheS_3
+[11:53:13] Fixed 3 duplicate /gene - eamB_1 eamB_2 eamB_3
+[11:53:13] Fixed 5 duplicate /gene - ugpC_1 ugpC_2 ugpC_3 ugpC_4 ugpC_5
+[11:53:13] Fixed 4 duplicate /gene - btuC_1 btuC_2 btuC_3 btuC_4
+[11:53:13] Fixed 2 duplicate /gene - mazG_1 mazG_2
+[11:53:13] Fixed 4 duplicate /gene - cysJ_1 cysJ_2 cysJ_3 cysJ_4
+[11:53:13] Fixed 2 duplicate /gene - gsk_1 gsk_2
+[11:53:13] Fixed 4 duplicate /gene - gntR_1 gntR_2 gntR_3 gntR_4
+[11:53:13] Fixed 2 duplicate /gene - amtB_1 amtB_2
+[11:53:13] Fixed 2 duplicate /gene - cmpC_1 cmpC_2
+[11:53:13] Fixed 2 duplicate /gene - ugpA_1 ugpA_2
+[11:53:13] Fixed 3 duplicate /gene - ftsY_1 ftsY_2 ftsY_3
+[11:53:13] Fixed 2 duplicate /gene - yeiR_1 yeiR_2
+[11:53:13] Fixed 3 duplicate /gene - carA_1 carA_2 carA_3
+[11:53:13] Fixed 3 duplicate /gene - lpxL_1 lpxL_2 lpxL_3
+[11:53:13] Fixed 2 duplicate /gene - uvrC_1 uvrC_2
+[11:53:13] Fixed 2 duplicate /gene - yknY_1 yknY_2
+[11:53:13] Fixed 2 duplicate /gene - dedD_1 dedD_2
+[11:53:13] Fixed 4 duplicate /gene - yidZ_1 yidZ_2 yidZ_3 yidZ_4
+[11:53:13] Fixed 4 duplicate /gene - dsbD_1 dsbD_2 dsbD_3 dsbD_4
+[11:53:13] Fixed 2 duplicate /gene - nfdA_1 nfdA_2
+[11:53:13] Fixed 2 duplicate /gene - avtA_1 avtA_2
+[11:53:13] Fixed 3 duplicate /gene - gspK_1 gspK_2 gspK_3
+[11:53:13] Fixed 2 duplicate /gene - acr3_1 acr3_2
+[11:53:13] Fixed 2 duplicate /gene - fadD_1 fadD_2
+[11:53:13] Fixed 2 duplicate /gene - srmB_1 srmB_2
+[11:53:13] Fixed 2 duplicate /gene - dapE_1 dapE_2
+[11:53:13] Fixed 2 duplicate /gene - ptsN_1 ptsN_2
+[11:53:13] Fixed 2 duplicate /gene - glnG_1 glnG_2
+[11:53:13] Fixed 2 duplicate /gene - phnE_1 phnE_2
+[11:53:13] Fixed 2 duplicate /gene - lifO_1 lifO_2
+[11:53:13] Fixed 2 duplicate /gene - ghrA_1 ghrA_2
+[11:53:13] Fixed 2 duplicate /gene - comM_1 comM_2
+[11:53:13] Fixed 2 duplicate /gene - ribN_1 ribN_2
+[11:53:13] Fixed 4 duplicate /gene - ftsH_1 ftsH_2 ftsH_3 ftsH_4
+[11:53:13] Fixed 3 duplicate /gene - rnr_1 rnr_2 rnr_3
+[11:53:13] Fixed 2 duplicate /gene - uup_1 uup_2
+[11:53:13] Fixed 2 duplicate /gene - hisS_1 hisS_2
+[11:53:13] Fixed 2 duplicate /gene - ackA_1 ackA_2
+[11:53:13] Fixed 2 duplicate /gene - bicA_1 bicA_2
+[11:53:13] Fixed 2 duplicate /gene - codB_1 codB_2
+[11:53:13] Fixed 2 duplicate /gene - pncC_1 pncC_2
+[11:53:13] Fixed 7 duplicate /gene - btuD_1 btuD_2 btuD_3 btuD_4 btuD_5 btuD_6 btuD_7
+[11:53:13] Fixed 2 duplicate /gene - tuf1_1 tuf1_2
+[11:53:13] Fixed 2 duplicate /gene - resA_1 resA_2
+[11:53:13] Fixed 5 duplicate /gene - rhtB_1 rhtB_2 rhtB_3 rhtB_4 rhtB_5
+[11:53:13] Fixed 3 duplicate /gene - recG_1 recG_2 recG_3
+[11:53:13] Fixed 3 duplicate /gene - malK_1 malK_2 malK_3
+[11:53:13] Fixed 2 duplicate /gene - sdaB_1 sdaB_2
+[11:53:13] Fixed 4 duplicate /gene - cheV_1 cheV_2 cheV_3 cheV_4
+[11:53:13] Fixed 2 duplicate /gene - rlmF_1 rlmF_2
+[11:53:13] Fixed 2 duplicate /gene - argG_1 argG_2
+[11:53:13] Fixed 2 duplicate /gene - fnr_1 fnr_2
+[11:53:13] Fixed 2 duplicate /gene - phnR_1 phnR_2
+[11:53:13] Fixed 2 duplicate /gene - tilS_1 tilS_2
+[11:53:13] Fixed 2 duplicate /gene - recQ_1 recQ_2
+[11:53:13] Fixed 2 duplicate /gene - parE_1 parE_2
+[11:53:13] Fixed 4 duplicate /gene - aceB_1 aceB_2 aceB_3 aceB_4
+[11:53:13] Fixed 2 duplicate /gene - clsC_1 clsC_2
+[11:53:13] Fixed 3 duplicate /gene - yhjX_1 yhjX_2 yhjX_3
+[11:53:13] Fixed 2 duplicate /gene - nagC_1 nagC_2
+[11:53:13] Fixed 3 duplicate /gene - pepN_1 pepN_2 pepN_3
+[11:53:13] Fixed 4 duplicate /gene - msbA_1 msbA_2 msbA_3 msbA_4
+[11:53:13] Fixed 2 duplicate /gene - add_1 add_2
+[11:53:13] Fixed 4 duplicate /gene - arcA_1 arcA_2 arcA_3 arcA_4
+[11:53:13] Fixed 3 duplicate /gene - rpoC_1 rpoC_2 rpoC_3
+[11:53:13] Fixed 2 duplicate /gene - puuA_1 puuA_2
+[11:53:13] Fixed 2 duplicate /gene - glgA_1 glgA_2
+[11:53:13] Fixed 4 duplicate /gene - mcpQ_1 mcpQ_2 mcpQ_3 mcpQ_4
+[11:53:13] Fixed 2 duplicate /gene - ahpC_1 ahpC_2
+[11:53:13] Fixed 2 duplicate /gene - yejK_1 yejK_2
+[11:53:13] Fixed 3 duplicate /gene - flgG_1 flgG_2 flgG_3
+[11:53:13] Fixed 5 duplicate /gene - fadA_1 fadA_2 fadA_3 fadA_4 fadA_5
+[11:53:13] Fixed 3 duplicate /gene - rapA_1 rapA_2 rapA_3
+[11:53:13] Fixed 2 duplicate /gene - tupA_1 tupA_2
+[11:53:13] Fixed 3 duplicate /gene - htpG_1 htpG_2 htpG_3
+[11:53:13] Fixed 3 duplicate /gene - mltF_1 mltF_2 mltF_3
+[11:53:13] Fixed 2 duplicate /gene - rho_1 rho_2
+[11:53:13] Fixed 3 duplicate /gene - pdhR_1 pdhR_2 pdhR_3
+[11:53:13] Fixed 4 duplicate /gene - potD_1 potD_2 potD_3 potD_4
+[11:53:13] Fixed 2 duplicate /gene - aceA_1 aceA_2
+[11:53:13] Fixed 2 duplicate /gene - srpB_1 srpB_2
+[11:53:13] Fixed 4 duplicate /gene - ubiG_1 ubiG_2 ubiG_3 ubiG_4
+[11:53:13] Fixed 2 duplicate /gene - btsR_1 btsR_2
+[11:53:13] Fixed 4 duplicate /gene - purR_1 purR_2 purR_3 purR_4
+[11:53:13] Fixed 3 duplicate /gene - siaT_1 siaT_2 siaT_3
+[11:53:13] Fixed 2 duplicate /gene - betB_1 betB_2
+[11:53:13] Fixed 6 duplicate /gene - tktA_1 tktA_2 tktA_3 tktA_4 tktA_5 tktA_6
+[11:53:13] Fixed 2 duplicate /gene - fumC_1 fumC_2
+[11:53:13] Fixed 2 duplicate /gene - gndA_1 gndA_2
+[11:53:13] Fixed 2 duplicate /gene - pilT_1 pilT_2
+[11:53:13] Fixed 2 duplicate /gene - dacB_1 dacB_2
+[11:53:13] Fixed 2 duplicate /gene - leuA_1 leuA_2
+[11:53:13] Fixed 2 duplicate /gene - bglB_1 bglB_2
+[11:53:13] Fixed 2 duplicate /gene - metAS_1 metAS_2
+[11:53:13] Fixed 2 duplicate /gene - ybeY_1 ybeY_2
+[11:53:13] Fixed 2 duplicate /gene - mepM_1 mepM_2
+[11:53:13] Fixed 2 duplicate /gene - lhpI_1 lhpI_2
+[11:53:13] Fixed 2 duplicate /gene - ubiI_1 ubiI_2
+[11:53:13] Fixed 3 duplicate /gene - fusA_1 fusA_2 fusA_3
+[11:53:13] Fixed 3 duplicate /gene - sdcS_1 sdcS_2 sdcS_3
+[11:53:13] Fixed 2 duplicate /gene - gbpA_1 gbpA_2
+[11:53:13] Fixed 2 duplicate /gene - djlA_1 djlA_2
+[11:53:13] Fixed 3 duplicate /gene - yclQ_1 yclQ_2 yclQ_3
+[11:53:13] Fixed 3 duplicate /gene - copA_1 copA_2 copA_3
+[11:53:13] Fixed 2 duplicate /gene - rpsA_1 rpsA_2
+[11:53:13] Fixed 2 duplicate /gene - pstS1_1 pstS1_2
+[11:53:13] Fixed 2 duplicate /gene - pdxA_1 pdxA_2
+[11:53:13] Fixed 2 duplicate /gene - mmsB_1 mmsB_2
+[11:53:13] Fixed 3 duplicate /gene - caiT_1 caiT_2 caiT_3
+[11:53:13] Fixed 2 duplicate /gene - ycaD_1 ycaD_2
+[11:53:13] Fixed 4 duplicate /gene - yjcS_1 yjcS_2 yjcS_3 yjcS_4
+[11:53:13] Fixed 3 duplicate /gene - tar_1 tar_2 tar_3
+[11:53:13] Fixed 2 duplicate /gene - lpxA_1 lpxA_2
+[11:53:13] Fixed 2 duplicate /gene - glpD_1 glpD_2
+[11:53:13] Fixed 2 duplicate /gene - decR_1 decR_2
+[11:53:13] Fixed 2 duplicate /gene - glpT_1 glpT_2
+[11:53:13] Fixed 2 duplicate /gene - pgm_1 pgm_2
+[11:53:13] Fixed 5 duplicate /gene - oppF_1 oppF_2 oppF_3 oppF_4 oppF_5
+[11:53:13] Fixed 3 duplicate /gene - ligA_1 ligA_2 ligA_3
+[11:53:13] Fixed 2 duplicate /gene - kbaZ_1 kbaZ_2
+[11:53:13] Fixed 3 duplicate /gene - lptB_1 lptB_2 lptB_3
+[11:53:13] Fixed 2 duplicate /gene - trpG_1 trpG_2
+[11:53:13] Fixed 4 duplicate /gene - fhuC_1 fhuC_2 fhuC_3 fhuC_4
+[11:53:13] Fixed 2 duplicate /gene - putA_1 putA_2
+[11:53:13] Fixed 2 duplicate /gene - lysA_1 lysA_2
+[11:53:13] Fixed 4 duplicate /gene - mukB_1 mukB_2 mukB_3 mukB_4
+[11:53:13] Fixed 2 duplicate /gene - cheR1_1 cheR1_2
+[11:53:13] Fixed 2 duplicate /gene - hemL_1 hemL_2
+[11:53:13] Fixed 2 duplicate /gene - yidC_1 yidC_2
+[11:53:13] Fixed 3 duplicate /gene - ureC_1 ureC_2 ureC_3
+[11:53:13] Fixed 2 duplicate /gene - adhB_1 adhB_2
+[11:53:13] Fixed 2 duplicate /gene - guaB_1 guaB_2
+[11:53:13] Fixed 5 duplicate /gene - hscA_1 hscA_2 hscA_3 hscA_4 hscA_5
+[11:53:13] Fixed 2 duplicate /gene - leuS_1 leuS_2
+[11:53:13] Fixed 4 duplicate /gene - acs_1 acs_2 acs_3 acs_4
+[11:53:13] Fixed 2 duplicate /gene - acrB_1 acrB_2
+[11:53:13] Fixed 2 duplicate /gene - dcuA_1 dcuA_2
+[11:53:13] Fixed 3 duplicate /gene - topA_1 topA_2 topA_3
+[11:53:13] Fixed 2 duplicate /gene - xerD_1 xerD_2
+[11:53:13] Fixed 2 duplicate /gene - lcfB_1 lcfB_2
+[11:53:13] Fixed 6 duplicate /gene - bamA_1 bamA_2 bamA_3 bamA_4 bamA_5 bamA_6
+[11:53:13] Fixed 2 duplicate /gene - adhE_1 adhE_2
+[11:53:13] Fixed 2 duplicate /gene - puuC_1 puuC_2
+[11:53:13] Fixed 3 duplicate /gene - thrA_1 thrA_2 thrA_3
+[11:53:13] Fixed 2 duplicate /gene - acoR_1 acoR_2
+[11:53:13] Fixed 3 duplicate /gene - malP_1 malP_2 malP_3
+[11:53:13] Fixed 3 duplicate /gene - cyaA_1 cyaA_2 cyaA_3
+[11:53:13] Fixed 4 duplicate /gene - mdh_1 mdh_2 mdh_3 mdh_4
+[11:53:13] Fixed 2 duplicate /gene - recR_1 recR_2
+[11:53:13] Fixed 2 duplicate /gene - tamA_1 tamA_2
+[11:53:13] Fixed 4 duplicate /gene - tnaA_1 tnaA_2 tnaA_3 tnaA_4
+[11:53:13] Fixed 2 duplicate /gene - mukE_1 mukE_2
+[11:53:13] Fixed 2 duplicate /gene - pntB_1 pntB_2
+[11:53:13] Fixed 3 duplicate /gene - glxR_1 glxR_2 glxR_3
+[11:53:13] Fixed 2 duplicate /gene - yiaV_1 yiaV_2
+[11:53:13] Fixed 2 duplicate /gene - fabA_1 fabA_2
+[11:53:13] Fixed 2 duplicate /gene - flhA_1 flhA_2
+[11:53:13] Fixed 2 duplicate /gene - pyrC_1 pyrC_2
+[11:53:13] Fixed 2 duplicate /gene - phnW_1 phnW_2
+[11:53:13] Fixed 6 duplicate /gene - sgrR_1 sgrR_2 sgrR_3 sgrR_4 sgrR_5 sgrR_6
+[11:53:13] Fixed 2 duplicate /gene - mtlD_1 mtlD_2
+[11:53:13] Fixed 2 duplicate /gene - treP_1 treP_2
+[11:53:13] Fixed 3 duplicate /gene - ltxB_1 ltxB_2 ltxB_3
+[11:53:13] Fixed 2 duplicate /gene - yciV_1 yciV_2
+[11:53:13] Fixed 3 duplicate /gene - dgkA_1 dgkA_2 dgkA_3
+[11:53:13] Fixed 2 duplicate /gene - kdsD_1 kdsD_2
+[11:53:13] Fixed 2 duplicate /gene - tas_1 tas_2
+[11:53:13] Fixed 2 duplicate /gene - ravA_1 ravA_2
+[11:53:13] Fixed 2 duplicate /gene - queG_1 queG_2
+[11:53:13] Fixed 2 duplicate /gene - rsmE_1 rsmE_2
+[11:53:13] Fixed 3 duplicate /gene - pepT_1 pepT_2 pepT_3
+[11:53:13] Fixed 2 duplicate /gene - nrdD_1 nrdD_2
+[11:53:13] Fixed 3 duplicate /gene - ppsA_1 ppsA_2 ppsA_3
+[11:53:13] Fixed 4 duplicate /gene - sufS_1 sufS_2 sufS_3 sufS_4
+[11:53:13] Fixed 2 duplicate /gene - yfkJ_1 yfkJ_2
+[11:53:13] Fixed 2 duplicate /gene - calB_1 calB_2
+[11:53:13] Fixed 5 duplicate /gene - cheW_1 cheW_2 cheW_3 cheW_4 cheW_5
+[11:53:13] Fixed 2 duplicate /gene - ilvC_1 ilvC_2
+[11:53:13] Fixed 2 duplicate /gene - nusA_1 nusA_2
+[11:53:13] Fixed 3 duplicate /gene - infB_1 infB_2 infB_3
+[11:53:13] Fixed 3 duplicate /gene - rbsK_1 rbsK_2 rbsK_3
+[11:53:13] Fixed 2 duplicate /gene - sapA_1 sapA_2
+[11:53:13] Fixed 2 duplicate /gene - tldD_1 tldD_2
+[11:53:13] Fixed 2 duplicate /gene - iscR_1 iscR_2
+[11:53:13] Fixed 2 duplicate /gene - tamB_1 tamB_2
+[11:53:13] Fixed 2 duplicate /gene - znuC_1 znuC_2
+[11:53:13] Fixed 2 duplicate /gene - deoA_1 deoA_2
+[11:53:13] Fixed 2 duplicate /gene - cpxR_1 cpxR_2
+[11:53:13] Fixed 2 duplicate /gene - queC_1 queC_2
+[11:53:13] Fixed 3 duplicate /gene - ribE_1 ribE_2 ribE_3
+[11:53:13] Fixed 2 duplicate /gene - menD_1 menD_2
+[11:53:13] Fixed 3 duplicate /gene - cynR_1 cynR_2 cynR_3
+[11:53:13] Fixed 3 duplicate /gene - lgrB_1 lgrB_2 lgrB_3
+[11:53:13] Fixed 4 duplicate /gene - thrS_1 thrS_2 thrS_3 thrS_4
+[11:53:13] Fixed 4 duplicate /gene - rhlE_1 rhlE_2 rhlE_3 rhlE_4
+[11:53:13] Fixed 2 duplicate /gene - nspC_1 nspC_2
+[11:53:13] Fixed 2 duplicate /gene - rimP_1 rimP_2
+[11:53:13] Fixed 2 duplicate /gene - purL_1 purL_2
+[11:53:13] Fixed 2 duplicate /gene - trpE_1 trpE_2
+[11:53:13] Fixed 2 duplicate /gene - frdA_1 frdA_2
+[11:53:13] Fixed 2 duplicate /gene - ycfH_1 ycfH_2
+[11:53:13] Fixed 2 duplicate /gene - sthA_1 sthA_2
+[11:53:13] Fixed 3 duplicate /gene - uvrA_1 uvrA_2 uvrA_3
+[11:53:13] Fixed 2 duplicate /gene - sbcD_1 sbcD_2
+[11:53:13] Fixed 3 duplicate /gene - ppx_1 ppx_2 ppx_3
+[11:53:13] Fixed 4 duplicate /gene - bepG_1 bepG_2 bepG_3 bepG_4
+[11:53:13] Fixed 2 duplicate /gene - scrK_1 scrK_2
+[11:53:13] Fixed 2 duplicate /gene - fhuA_1 fhuA_2
+[11:53:13] Fixed 2 duplicate /gene - thyA_1 thyA_2
+[11:53:13] Fixed 2 duplicate /gene - leuE_1 leuE_2
+[11:53:13] Fixed 4 duplicate /gene - fabF_1 fabF_2 fabF_3 fabF_4
+[11:53:13] Fixed 3 duplicate /gene - proS_1 proS_2 proS_3
+[11:53:13] Fixed 3 duplicate /gene - kefG_1 kefG_2 kefG_3
+[11:53:13] Fixed 8 duplicate /gene - cheB_1 cheB_2 cheB_3 cheB_4 cheB_5 cheB_6 cheB_7 cheB_8
+[11:53:13] Fixed 2 duplicate /gene - hutH_1 hutH_2
+[11:53:13] Fixed 2 duplicate /gene - tmk_1 tmk_2
+[11:53:13] Fixed 3 duplicate /gene - nupX_1 nupX_2 nupX_3
+[11:53:13] Fixed 2 duplicate /gene - nrdB_1 nrdB_2
+[11:53:13] Fixed 2 duplicate /gene - argC_1 argC_2
+[11:53:13] Fixed 3 duplicate /gene - dppB_1 dppB_2 dppB_3
+[11:53:13] Fixed 2 duplicate /gene - macA_1 macA_2
+[11:53:13] Fixed 2 duplicate /gene - gcvT_1 gcvT_2
+[11:53:13] Fixed 5 duplicate /gene - fruA_1 fruA_2 fruA_3 fruA_4 fruA_5
+[11:53:13] Fixed 2 duplicate /gene - bioA_1 bioA_2
+[11:53:13] Fixed 3 duplicate /gene - coaBC_1 coaBC_2 coaBC_3
+[11:53:13] Fixed 2 duplicate /gene - elbB_1 elbB_2
+[11:53:13] Fixed 2 duplicate /gene - yigL_1 yigL_2
+[11:53:13] Fixed 2 duplicate /gene - fabD_1 fabD_2
+[11:53:13] Fixed 2 duplicate /gene - ald_1 ald_2
+[11:53:13] Fixed 2 duplicate /gene - groL_1 groL_2
+[11:53:13] Fixed 3 duplicate /gene - ycjX_1 ycjX_2 ycjX_3
+[11:53:13] Fixed 2 duplicate /gene - serA_1 serA_2
+[11:53:13] Fixed 4 duplicate /gene - mcpP_1 mcpP_2 mcpP_3 mcpP_4
+[11:53:13] Fixed 2 duplicate /gene - rplX_1 rplX_2
+[11:53:13] Fixed 2 duplicate /gene - nhaB_1 nhaB_2
+[11:53:13] Fixed 2 duplicate /gene - rarA_1 rarA_2
+[11:53:13] Fixed 3 duplicate /gene - fadH_1 fadH_2 fadH_3
+[11:53:13] Fixed 2 duplicate /gene - aldH_1 aldH_2
+[11:53:13] Fixed 2 duplicate /gene - menB_1 menB_2
+[11:53:13] Fixed 8 duplicate /gene - rhaR_1 rhaR_2 rhaR_3 rhaR_4 rhaR_5 rhaR_6 rhaR_7 rhaR_8
+[11:53:13] Fixed 2 duplicate /gene - cgtA_1 cgtA_2
+[11:53:13] Fixed 3 duplicate /gene - mcpH_1 mcpH_2 mcpH_3
+[11:53:13] Fixed 3 duplicate /gene - cnrA_1 cnrA_2 cnrA_3
+[11:53:13] Fixed 2 duplicate /gene - dnaJ_1 dnaJ_2
+[11:53:13] Fixed 2 duplicate /gene - mprA_1 mprA_2
+[11:53:13] Fixed 2 duplicate /gene - nimR_1 nimR_2
+[11:53:13] Fixed 2 duplicate /gene - hisC_1 hisC_2
+[11:53:13] Fixed 3 duplicate /gene - nadB_1 nadB_2 nadB_3
+[11:53:13] Fixed 2 duplicate /gene - arcB_1 arcB_2
+[11:53:13] Fixed 6 duplicate /gene - mdtC_1 mdtC_2 mdtC_3 mdtC_4 mdtC_5 mdtC_6
+[11:53:13] Fixed 2 duplicate /gene - clcA_1 clcA_2
+[11:53:13] Fixed 3 duplicate /gene - norM_1 norM_2 norM_3
+[11:53:13] Fixed 2 duplicate /gene - acnM_1 acnM_2
+[11:53:13] Fixed 2 duplicate /gene - yceF_1 yceF_2
+[11:53:13] Fixed 2 duplicate /gene - siaM_1 siaM_2
+[11:53:13] Fixed 2 duplicate /gene - metL_1 metL_2
+[11:53:13] Fixed 2 duplicate /gene - metJ_1 metJ_2
+[11:53:13] Fixed 2 duplicate /gene - hflX_1 hflX_2
+[11:53:13] Fixed 2 duplicate /gene - puuE_1 puuE_2
+[11:53:13] Fixed 2 duplicate /gene - pabB_1 pabB_2
+[11:53:13] Fixed 2 duplicate /gene - rsmF_1 rsmF_2
+[11:53:13] Fixed 3 duplicate /gene - thiC_1 thiC_2 thiC_3
+[11:53:13] Fixed 3 duplicate /gene - pyrB_1 pyrB_2 pyrB_3
+[11:53:13] Fixed 4 duplicate /gene - swrC_1 swrC_2 swrC_3 swrC_4
+[11:53:13] Fixed 19 duplicate /gene - dmlR_1 dmlR_2 dmlR_3 dmlR_4 dmlR_5 dmlR_6 dmlR_7 dmlR_8 dmlR_9 dmlR_10 dmlR_11 dmlR_12 dmlR_13 dmlR_14 dmlR_15 dmlR_16 dmlR_17 dmlR_18 dmlR_19
+[11:53:13] Fixed 3 duplicate /gene - recD_1 recD_2 recD_3
+[11:53:13] Fixed 2 duplicate /gene - leuD1_1 leuD1_2
+[11:53:13] Fixed 2 duplicate /gene - galT_1 galT_2
+[11:53:13] Fixed 4 duplicate /gene - ptsG_1 ptsG_2 ptsG_3 ptsG_4
+[11:53:13] Fixed 2 duplicate /gene - qmcA_1 qmcA_2
+[11:53:13] Fixed 2 duplicate /gene - dapB_1 dapB_2
+[11:53:13] Fixed 2 duplicate /gene - pepD_1 pepD_2
+[11:53:13] Fixed 3 duplicate /gene - nqrA_1 nqrA_2 nqrA_3
+[11:53:13] Fixed 3 duplicate /gene - yejF_1 yejF_2 yejF_3
+[11:53:13] Fixed 2 duplicate /gene - manA_1 manA_2
+[11:53:13] Fixed 2 duplicate /gene - dnaE2_1 dnaE2_2
+[11:53:13] Fixed 2 duplicate /gene - suhB_1 suhB_2
+[11:53:13] Fixed 2 duplicate /gene - rlmG_1 rlmG_2
+[11:53:13] Fixed 2 duplicate /gene - cydA_1 cydA_2
+[11:53:13] Fixed 749 colliding /gene names.
+[11:53:13] Adding /locus_tag identifiers
+[11:53:13] Assigned 6469 locus_tags to CDS and RNA features.
+[11:53:13] Writing outputs to vibrio/
+[11:53:16] Generating annotation statistics file
+[11:53:16] Generating Genbank and Sequin files
+[11:53:16] Running: tbl2asn -V b -a r10k -l paired-ends -M n -N 1 -y 'Annotated using prokka 1.13.3 from https://github.com/tseemann/prokka' -Z vibrio\/vibrio\.err -i vibrio\/vibrio\.fsa 2> /dev/null
+[11:53:29] Deleting unwanted file: vibrio/errorsummary.val
+[11:53:29] Deleting unwanted file: vibrio/vibrio.dr
+[11:53:29] Deleting unwanted file: vibrio/vibrio.fixedproducts
+[11:53:29] Deleting unwanted file: vibrio/vibrio.ecn
+[11:53:29] Deleting unwanted file: vibrio/vibrio.val
+[11:53:29] Repairing broken .GBK output that tbl2asn produces...
+[11:53:29] Running: sed 's/COORDINATES: profile/COORDINATES:profile/' < vibrio\/vibrio\.gbf > vibrio\/vibrio\.gbk
+[11:53:29] Deleting unwanted file: vibrio/vibrio.gbf
+[11:53:29] Output files:
+[11:53:29] vibrio/vibrio.log
+[11:53:29] vibrio/vibrio.fna
+[11:53:29] vibrio/vibrio.gff
+[11:53:29] vibrio/vibrio.faa
+[11:53:29] vibrio/vibrio.ffn
+[11:53:29] vibrio/vibrio.tbl
+[11:53:29] vibrio/vibrio.fsa
+[11:53:29] vibrio/vibrio.tsv
+[11:53:29] vibrio/vibrio.txt
+[11:53:29] vibrio/vibrio.sqn
+[11:53:29] vibrio/vibrio.err
+[11:53:29] vibrio/vibrio.gbk
+[11:53:29] Annotation finished successfully.
+[11:53:29] Walltime used: 3.43 minutes
+[11:53:29] If you use this result please cite the Prokka paper:
+[11:53:29] Seemann T (2014) Prokka: rapid prokaryotic genome annotation. Bioinformatics. 30(14):2068-9.
+[11:53:29] Type 'prokka --citation' for more details.
+[11:53:29] Thank you, come again.

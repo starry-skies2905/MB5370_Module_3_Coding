@@ -1,0 +1,17 @@
+S1	E1	S2	E2	Reference	Contig	IDY	Ambiguous	Best_group
+1279125	1368464	8	88554	tig00000584	ctg1	97.75		True
+local misassembly
+1370270	2997238	90291	1705867	tig00000584	ctg1	99.1		True
+relocation, inconsistency = 4922
+3002516	3002910	1706223	1706614	tig00000584	ctg1	98.99		True
+local misassembly
+3004884	3386632	1708642	2087388	tig00000584	ctg1	98.99		True
+fake: not a misassembly [linear representation of circular genome]
+1	125345	2087389	2211859	tig00000584	ctg1	99.15		True
+local misassembly
+125934	1268161	2211860	3344006	tig00000584	ctg1	98.79		True
+CONTIG	ctg1	3344006	misassembled
+1436171	1777926	684	339377	tig00000017	ctg2	98.77		True
+fake: not a misassembly [linear representation of circular genome]
+1	1434345	339378	1763661	tig00000017	ctg2	99.1		True
+CONTIG	ctg2	1764934	correct

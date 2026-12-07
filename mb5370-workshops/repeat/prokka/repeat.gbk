@@ -1,0 +1,144 @@
+LOCUS       repeat_1                5655 bp    DNA     linear       06-DEC-2026
+DEFINITION  Genus species strain strain.
+ACCESSION   
+VERSION
+KEYWORDS    .
+SOURCE      Genus species
+  ORGANISM  Genus species
+            Unclassified.
+COMMENT     Annotated using prokka 1.14.6 from
+            https://github.com/tseemann/prokka.
+FEATURES             Location/Qualifiers
+     source          1..5655
+                     /organism="Genus species"
+                     /mol_type="genomic DNA"
+                     /strain="strain"
+     rRNA            complement(9..119)
+                     /locus_tag="IJNIMFGA_00001"
+                     /product="5S ribosomal RNA"
+     rRNA            complement(212..3091)
+                     /locus_tag="IJNIMFGA_00002"
+                     /product="23S ribosomal RNA"
+     CDS             3289..3426
+                     /locus_tag="IJNIMFGA_00003"
+                     /inference="ab initio prediction:Prodigal:002006"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /translation="MGIVVIRQLSKLLKSMFLHKEVHFLKTFGVENSNHILVTEVVWK
+                     S"
+     tRNA            complement(3446..3520)
+                     /locus_tag="IJNIMFGA_00004"
+                     /product="tRNA-Val"
+                     /inference="COORDINATES:profile:Aragorn:001002"
+                     /note="tRNA-Val(tac)"
+     tRNA            complement(3551..3626)
+                     /locus_tag="IJNIMFGA_00005"
+                     /product="tRNA-Lys"
+                     /inference="COORDINATES:profile:Aragorn:001002"
+                     /note="tRNA-Lys(ttt)"
+     tRNA            complement(3629..3704)
+                     /locus_tag="IJNIMFGA_00006"
+                     /product="tRNA-Glu"
+                     /inference="COORDINATES:profile:Aragorn:001002"
+                     /note="tRNA-Glu(ttc)"
+     rRNA            complement(3793..5339)
+                     /locus_tag="IJNIMFGA_00007"
+                     /product="16S ribosomal RNA"
+ORIGIN      
+        1 ttaaagcctg gcgatgtcct actctcacat ggggaagccc cacactacca tcggcgctaa
+       61 ttcgtttcac ttctgagttc ggcatggaat caggtgggtc caaatcgcta tggtcgccaa
+      121 gcaaattctt taattcggaa aactgattaa aagtctaaat acacattcaa agttcttgct
+      181 ttgagtccat caaaaccctt tgggtgttgt atggttaagc ctcacgggca attagtacag
+      241 gttagctcaa cgcctcacaa cgcttacaca ccctgcctat caacgttcta gtctcgaaca
+      301 accctttagg actctcaagg agtcagggaa gactcatctc agggctcgct tcccgcttag
+      361 atgctttcag cggttatcga ttccgaactt agctaccggg caatgcgtct ggcgacacaa
+      421 cccgaacacc agaggttcgt ccactccggt cctctcgtac taggagcagc ccccttcaat
+      481 cttccaacgc ccacggcgag atagggaccg aactgtctca cgacgttcta aacccagctc
+      541 gcgtaccact ttaaatggcg aacagccata cccttgggac cgacttcagc ccgggatgtg
+      601 atgagccgac atcgaggtgc caaacaccgc cgtcgatatg aactcttggg cggtatcagc
+      661 ctgttatccc cggagtacct tttatccgtt gagcgatggc ccttccatac agaaccaccg
+      721 gatcactatg acctgctttc gcacctgctc gaattgtcat tctcgcagtc aagcgggctt
+      781 atgccattgc actaacctca cgatgtccaa ccgtgattag cccaccttcg tgctcctccg
+      841 ttactctttg ggaggagacc gccccagtca aactacccac caggcactgt cctcaacccg
+      901 gataacgggt ctaagttaga acatcaacac tacaagggtg gtatttcaag gacggctcca
+      961 ccgatactgg cgtatcggtt tcaaagcctc ccacctatcc tacacatgta gggtcaatgt
+     1021 tcagtgccaa gctgtagtaa aggttcacgg ggtctttccg tctagccgcg ggtacactgc
+     1081 atcttcacag cgatttcaat ttcactgagt ctcgggtgga gacagcgtgg ccatcattac
+     1141 gccattcgtg caggtcggaa cttacccgac aaggaatttc gctaccttag gaccgttata
+     1201 gttacggccg ccgtttacca gggcttcgat caagagcttc gacttacgtc taaccccatc
+     1261 aattaacctt ccggcaccgg gcaggcgtca caccgtatac gtcatcttac gattttgcac
+     1321 agtgctgtgt ttttaataaa cagttgcagc cacctggtat ctgcgactct caatagctcc
+     1381 atccgcaagg gacttcaccg tcaagagcgt accttctccc gaagttacgg taccattttg
+     1441 cctagttcct tcacccgagt tctctcaagc gccttggtat tctctacccg accacctgtg
+     1501 tcggtttggg gtacgattcc ttacaatctg aagcttagag gcttttctcg gaagcatggc
+     1561 atcaatgact tcactaccgt agtagctcga catcgtgtct cagccttaaa gagagccgga
+     1621 tttacctaac tctcaagcct acgcacttga acctggacaa ccgtcgccag gcccacctag
+     1681 ccttctccgt cccccatcgc aattgtaaga agtacgggaa tattaacccg tttcccatcg
+     1741 actacgcctt tcggcctcgc cttagggtcg acttaccctg ccccgattaa cgttggacag
+     1801 gaacccttgg tcttccggcg aggaggtttt tcaccccttt atcgttactc atgtcagcat
+     1861 tcgcacttct gatacctcca gcaagcttta caactcacct tcaacggctt acagaacgct
+     1921 cccctaccca atacaataaa ttgcattgcc gcagcttcgg tttatagctt agccccgtta
+     1981 catcttccgc gcaggccgac tcgactagtg agctattacg ctttctttaa atgatggctg
+     2041 cttctaagcc aacatcctag ctgtctaagc cttcccacat cgtttcccac ttagctataa
+     2101 tttgggacct tagctggcgg tctgggttgt ttccctctcc acgacggacg ttagcacccg
+     2161 ccgtgtgtct cccggatagt acttactggt attcgggttt gcaaagggtt ggtaagtcgg
+     2221 gatgacccct agccttaaca gtgctctacc cccagtagta ttcgtccgag gctctaccta
+     2281 aatagatttc ggggagaacc agctatctcc aggtttgatt ggcctttcac ccctagccac
+     2341 aagtcatccg ctaatttttc aacattagtc ggttcggtcc tccagttgat gttactcaac
+     2401 cttcaacctg cccatggcta gatcacctgg tttcgggtct atatccagca actcgacgcc
+     2461 cagttaagac tcgatttctc tacggctccc ctagatggtt aaccttgcta ctgaatataa
+     2521 gtcgctgacc cattatacaa aaggtacgca gtcacaccac gaaggtgctc ctactgcttg
+     2581 tacgtacacg gtttcaggtt ctatttcact cccctcacag gggttctttt cgcctttccc
+     2641 tcacggtact ggttcactat cggtcagtca gtagtattta gccttggagg atggtccccc
+     2701 atattcagac aggatatcac gtgtcccgcc ctactcgatt tcactgatga tgagatgtcg
+     2761 gttacagggc tatcaccctg tatcgcgcca ctttccagag gcttcacctg tctcattaaa
+     2821 agcttaaggg ctagtccaat ttcgctcgcc gctactttcg gaatctcggt tgatttcttt
+     2881 tcctcggggt acttagatgt ttcagttccc cggttcgccc tgttaaccta tgtattcagt
+     2941 taacagtaat tgcttatgca attgggtttc cccattcaga aatcccagac tcaaatggtt
+     3001 gttactacct aatctgggct tatcgcaagt tactacgtct ttcatcgcct ctgactgcca
+     3061 aggcatccac cgtgtacgct tagtcactta accatacaac cccaaagggt cttctgttta
+     3121 aacaaccaaa gttgtctgca tttttataca tgtgcagaca cgattttgcc ggactcaaat
+     3181 attaaacatc acaaggatgt ttccaagaac acttgaatgt gtgttggtac ctaattcata
+     3241 gaattaggat ttgagaactt taattgaata acaacgcatc tcaaagagat ggggattgtt
+     3301 gttattcgtc agctttccaa attgttaaag agcatgtttc ttcacaagga agtacatttt
+     3361 ctaaagactt tcggcgtcga aaattccaac cacatactcg ttactgaagt ggtttggaaa
+     3421 tcctaatcca aaaatactta gagaatggtg ggcgataccg ggctcgaacc agtgacccct
+     3481 gcttgtaagg caggtgctct cccaactgag ctaatcgccc acataagttt taattcttcg
+     3541 tggagaagaa tggtgggtcg tgcaggattc gaacctgcga ccaattgatt aaaagtcaac
+     3601 tgctctacca actgagctaa cgacccaatg gtatcccgta ggggagtcga acccctgtta
+     3661 ccgccgtgaa agggcggtgt cctaagcctc tagacgaacg ggacactaag ttgaacatct
+     3721 tggggatgtt ctatctctta aactacataa accatcaatc tgtgtgaaca ctcatcgcaa
+     3781 taatcatcgt ataaggaggt gatccagccc cgggttcccc tagggctacc ttgttacgac
+     3841 ttcaccccag tcatgaacca caaagtggtg agcgtcctcc cgaaggttaa actacccact
+     3901 tcttttgcag cccactccca tggtgtgacg ggcggtgtgt acaaggcccg ggaacgtatt
+     3961 caccgtggca ttctgatcca cgattactag cgattccgac ttcacggagt cgagttgcag
+     4021 actccgatcc ggactacgac gcacttttgg gattcgctca ctttcgcaag ttggccgccc
+     4081 tctgtatgcg ccattgtagc acgtgtgtag ccctactcgt aagggccatg atgacttgac
+     4141 gtcgtcccca ccttcctccg gtttatcacc taagcagtct cctggagttc ccaccattac
+     4201 gtgctggcaa acaaggataa gggttgcgct cgttgcggga cttaacccaa catttcacaa
+     4261 cacgagctga cgacagccat gcagcacctg tctcagagtt cccgaaggca ccaatccatc
+     4321 tctggaaagt tctctggatg tcaagagtag gtaaggttct tcgcgttgca tcgaattaaa
+     4381 ccacatgctc caccgcttgt gcgggccccc gtcaattcat ttgagtttta atcttgcgac
+     4441 cgtactcccc gggcggtcta cttaacgcgt tagctccgaa agccacggct caaggccaca
+     4501 acctccaagt agacatcgtt tacggcgtgg actaccaggg tatctaatcc tgtttgctcc
+     4561 ccacgctttc gcatctgagt gtcagtatct cgtccagggg ccgccttcgc cactccagta
+     4621 ttccttcaga tctctacgca tttcaccgct acacctgaaa ttctacccct ctacagtact
+     4681 ctagtctgcc agtttcaaat gcaattccga ggttgagccc cgggctttca catctgactt
+     4741 aacaaaccac ctgcatgcgc tttacgccca gtaattccga ttaacgctcg caccctccgt
+     4801 attaccgcgg ctgctggcac ggagttagct aatgcttctt ctgcagctaa cgtcaaatcc
+     4861 atacgctatt aacgcatgaa ccttcctcac tgctgaaagt actttacaac ccgaaggcct
+     4921 tcttcataca cgcggcatgg ctgcatcagg cttgcgccca ttgtgcaata ttccccactg
+     4981 ctgcctcccg taggagtctg gaccgtgtct ccagttccag tgtggctgat catcctctca
+     5041 gaccagctag ggatcgtcgc cttggtgagc ccttacctca ccaactagct aatcccacct
+     5101 gggcatatcc tgacgcgaga ggcccgaagg tcccctcttt gagccgaagc tattatgcgg
+     5161 tattagccat cgtttccaat ggttatcccc acatcagggc aatttcccgg gcattactca
+     5221 cccgtccgcc gctcgacgcc gttaacgtcc ccgaaggttc agttaactcg tttccgctcg
+     5281 acttgcatgt gttaggcctg ccgccagcgt tcaatctgag ccatgatcaa actcttcaat
+     5341 ttaagatttt gttcggctca atgaatactg aacattacat aaagtaatgt ttgaattgac
+     5401 tgtgctgagt ctttcgactc gttggtcact tcgtatcatt gaaacctaat ttgaaaccga
+     5461 agtttctaat tggattatca tcaacgagtg cccacacaga ttgataggtt tatattgtta
+     5521 aagagctttg ctttcagtgc tttagcactt aagcaggacg cgtataatac gctattgact
+     5581 cagtaagtca acataaaact ctaagaaaac ttaaagattt atggtgactt gtctacaaag
+     5641 tagacaaagt cgaaa
+//

@@ -1,0 +1,17 @@
+Genomic features of type "ANY" loaded: 6469
+reference chromosomes:
+	tig00000017 (total length: 1777926 bp, total length without N's: 1777926 bp, maximal covered length: 1776101 bp)
+	tig00000584 (total length: 3386632 bp, total length without N's: 3386632 bp, maximal covered length: 3366026 bp)
+
+total genome size: 5164558
+
+gap min size: 50
+partial gene/operon min size: 100
+
+
+
+assembly                 | genome    | duplication | gaps      | genes     | partial   | operons   | partial   |
+                         | fraction  | ratio       | number    |           | genes     |           | operons   |
+========================================================================================================================
+redbean_asm              | 99.566    | 0.992       | 6         | 6448      | 6         | -         | -         |
+flye_asm                 | 0.078     | 1.000       | 3         | 5         | 1         | -         | -         |

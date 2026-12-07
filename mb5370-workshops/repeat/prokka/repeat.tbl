@@ -1,0 +1,29 @@
+>Feature repeat_1
+119	9	rRNA
+			locus_tag	IJNIMFGA_00001
+			product	5S ribosomal RNA
+			score	1.6e-16
+3091	212	rRNA
+			locus_tag	IJNIMFGA_00002
+			product	23S ribosomal RNA
+			score	0
+3289	3426	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	IJNIMFGA_00003
+			product	hypothetical protein
+3520	3446	tRNA
+			inference	COORDINATES:profile:Aragorn:001002
+			locus_tag	IJNIMFGA_00004
+			product	tRNA-Val(tac)
+3626	3551	tRNA
+			inference	COORDINATES:profile:Aragorn:001002
+			locus_tag	IJNIMFGA_00005
+			product	tRNA-Lys(ttt)
+3704	3629	tRNA
+			inference	COORDINATES:profile:Aragorn:001002
+			locus_tag	IJNIMFGA_00006
+			product	tRNA-Glu(ttc)
+5339	3793	rRNA
+			locus_tag	IJNIMFGA_00007
+			product	16S ribosomal RNA
+			score	0

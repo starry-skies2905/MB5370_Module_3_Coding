@@ -1,0 +1,11 @@
+[samfaipath] build FASTA index...
+[M::mm_idx_gen::0.872*1.01] collected minimizers
+[M::mm_idx_gen::1.043*1.43] sorted minimizers
+[M::main::1.043*1.43] loaded/built the index for 42 target sequence(s)
+[M::mm_mapopt_update::1.147*1.39] mid_occ = 20
+[M::mm_idx_stat] kmer size: 17; skip: 10; is_hpc: 0; #seq: 42
+[M::mm_idx_stat::1.208*1.37] distinct minimizers: 3192531 (96.92% are singletons); average occurrences: 1.050; average spacing: 5.484; total length: 18374333
+[M::worker_pipeline::5.436*2.54] mapped 44 sequences
+[M::main] Version: 2.24-r1155-dirty
+[M::main] CMD: flye-minimap2 -x map-ont -t 4 -k 17 -a -p 0.5 -N 10 --sam-hit-only -L -K 1G -z 1000 -Q --secondary-seq -I 64G /home/jd168902/mb5370-workshops/flye_metagenome/mock/40-polishing/filtered_contigs.fasta /home/jd168902/mb5370-workshops/flye_metagenome/mock/30-contigger/graph_final.fasta
+[M::main] Real time: 5.465 sec; CPU: 13.816 sec; Peak RSS: 0.394 GB

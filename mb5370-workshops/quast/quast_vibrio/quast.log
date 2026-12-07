@@ -1,0 +1,304 @@
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/EGG-INFO/scripts/quast.py -o quast_vibrio redbean_asm/vibrio.fasta flye_asm/vibrio.fasta -L -t 4 --circos --glimmer -r vibrio/vibrio.fna --features vibrio/vibrio.gff --nanopore amtp4_20x.fastq
+
+Version: 5.2.0
+
+System information:
+  OS: Linux-6.8.0-142-generic-x86_64-with-glibc2.35 (linux_64)
+  Python version: 3.10.6
+  CPUs number: 16
+
+Started: 2026-12-06 08:59:03
+
+Logging to /home/jd168902/mb5370-workshops/quast/quast_vibrio/quast.log
+
+CWD: /home/jd168902/mb5370-workshops/quast
+Main parameters: 
+  MODE: default, threads: 4, min contig length: 500, min alignment length: 65, min alignment IDY: 95.0, \
+  ambiguity: one, min local misassembly length: 200, min extensive misassembly length: 1000
+
+Reference:
+  /home/jd168902/mb5370-workshops/quast/vibrio/vibrio.fna ==> vibrio
+
+Contigs:
+  Pre-processing...
+  1  redbean_asm/vibrio.fasta ==> redbean_asm
+  2  flye_asm/vibrio.fasta ==> flye_asm
+
+2026-12-06 08:59:07
+Running Reads analyzer...
+NOTICE: Permission denied accessing /usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/gridss. GRIDSS will be downloaded to home directory /home/jd168902/.quast
+Downloading gridss (file: gridss-1.4.1.jar)...
+gridss successfully downloaded!
+  Logging to files /home/jd168902/mb5370-workshops/quast/quast_vibrio/reads_stats/reads_stats.log and /home/jd168902/mb5370-workshops/quast/quast_vibrio/reads_stats/reads_stats.err...
+  Will not search Structural Variations (needs paired-end reads)
+  2  Pre-processing reads...
+  2  Running BWA...
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/bwa/bwa \
+index -p /home/jd168902/mb5370-workshops/quast/quast_vibrio/quast_corrected_input/flye_asm.fasta \
+/home/jd168902/mb5370-workshops/quast/quast_vibrio/quast_corrected_input/flye_asm.fasta \
+>> /home/jd168902/mb5370-workshops/quast/quast_vibrio/reads_stats/reads_stats.err \
+2>> /home/jd168902/mb5370-workshops/quast/quast_vibrio/reads_stats/reads_stats.err
+  Pre-processing reads...
+  Running BWA for reference...
+  1  Pre-processing reads...
+  1  Running BWA...
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/bwa/bwa \
+index -p /home/jd168902/mb5370-workshops/quast/quast_vibrio/quast_corrected_input/vibrio.fna \
+/home/jd168902/mb5370-workshops/quast/quast_vibrio/quast_corrected_input/vibrio.fna \
+>> /home/jd168902/mb5370-workshops/quast/quast_vibrio/reads_stats/reads_stats.err \
+2>> /home/jd168902/mb5370-workshops/quast/quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/bwa/bwa \
+index -p /home/jd168902/mb5370-workshops/quast/quast_vibrio/quast_corrected_input/redbean_asm.fasta \
+/home/jd168902/mb5370-workshops/quast/quast_vibrio/quast_corrected_input/redbean_asm.fasta \
+>> /home/jd168902/mb5370-workshops/quast/quast_vibrio/reads_stats/reads_stats.err \
+2>> /home/jd168902/mb5370-workshops/quast/quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/minimap2/minimap2 \
+-t 1 -ax map-ont /home/jd168902/mb5370-workshops/quast/quast_vibrio/quast_corrected_input/flye_asm.fasta \
+/home/jd168902/mb5370-workshops/quast/amtp4_20x.fastq > flye_asm.nanopore1.sam 2>> \
+/home/jd168902/mb5370-workshops/quast/quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/minimap2/minimap2 \
+-t 1 -ax map-ont /home/jd168902/mb5370-workshops/quast/quast_vibrio/quast_corrected_input/vibrio.fna \
+/home/jd168902/mb5370-workshops/quast/amtp4_20x.fastq > vibrio.nanopore1.sam 2>> /home/jd168902/mb5370-workshops/quast/quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/minimap2/minimap2 \
+-t 1 -ax map-ont /home/jd168902/mb5370-workshops/quast/quast_vibrio/quast_corrected_input/redbean_asm.fasta \
+/home/jd168902/mb5370-workshops/quast/amtp4_20x.fastq > redbean_asm.nanopore1.sam \
+2>> /home/jd168902/mb5370-workshops/quast/quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/sambamba/sambamba_linux \
+view -t 1 -h -S -f bam flye_asm.nanopore1.sam > flye_asm.nanopore1.bam 2>> /home/jd168902/mb5370-workshops/quast/quast_vibrio/reads_stats/reads_stats.err
+  2  Done.
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/sambamba/sambamba_linux \
+view -H -S quast_vibrio/reads_stats/temp_output/flye_asm.sam > quast_vibrio/reads_stats/flye_asm.sam.header \
+2>> quast_vibrio/reads_stats/reads_stats.err
+  2  Sorting SAM-file...
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/sambamba/sambamba_linux \
+view -t 1 -h -S -f bam quast_vibrio/reads_stats/temp_output/flye_asm.all.correct.sam \
+> quast_vibrio/reads_stats/temp_output/flye_asm.bam 2>> quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/sambamba/sambamba_linux \
+view -t 1 -h -S -f bam vibrio.nanopore1.sam > vibrio.nanopore1.bam 2>> /home/jd168902/mb5370-workshops/quast/quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/sambamba/sambamba_linux \
+view -t 1 -h -S -f bam redbean_asm.nanopore1.sam > redbean_asm.nanopore1.bam 2>> /home/jd168902/mb5370-workshops/quast/quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/sambamba/sambamba_linux \
+flagstat -t 1 quast_vibrio/reads_stats/temp_output/flye_asm.bam > quast_vibrio/reads_stats/flye_asm.stat \
+2>> quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/bedtools/bin/bedtools \
+bamtobed -i quast_vibrio/reads_stats/temp_output/flye_asm.bam > quast_vibrio/reads_stats/temp_output/flye_asm.bed \
+2>> quast_vibrio/reads_stats/reads_stats.err
+sort -k1,1 -k2,2n quast_vibrio/reads_stats/temp_output/flye_asm.bed > quast_vibrio/reads_stats/temp_output/flye_asm.sorted.bed \
+2>> quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/bedtools/bin/bedtools \
+genomecov -i quast_vibrio/reads_stats/temp_output/flye_asm.sorted.bed -g quast_vibrio/quast_corrected_input/flye_asm.fasta.fai \
+> quast_vibrio/reads_stats/temp_output/flye_asm.genomecov 2>> quast_vibrio/reads_stats/reads_stats.err
+  2  Analysis is finished.
+  Done.
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/sambamba/sambamba_linux \
+view -H -S quast_vibrio/reads_stats/temp_output/vibrio.sam > quast_vibrio/reads_stats/vibrio.sam.header \
+2>> quast_vibrio/reads_stats/reads_stats.err
+  Sorting SAM-file for reference...
+  1  Done.
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/sambamba/sambamba_linux \
+view -H -S quast_vibrio/reads_stats/temp_output/redbean_asm.sam > quast_vibrio/reads_stats/redbean_asm.sam.header \
+2>> quast_vibrio/reads_stats/reads_stats.err
+  1  Sorting SAM-file...
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/sambamba/sambamba_linux \
+view -t 1 -h -S -f bam quast_vibrio/reads_stats/temp_output/vibrio.all.correct.sam \
+> quast_vibrio/reads_stats/temp_output/vibrio.bam 2>> quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/sambamba/sambamba_linux \
+view -t 1 -h -S -f bam quast_vibrio/reads_stats/temp_output/redbean_asm.all.correct.sam \
+> quast_vibrio/reads_stats/temp_output/redbean_asm.bam 2>> quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/sambamba/sambamba_linux \
+flagstat -t 1 quast_vibrio/reads_stats/temp_output/vibrio.bam > quast_vibrio/reads_stats/vibrio.stat \
+2>> quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/sambamba/sambamba_linux \
+flagstat -t 1 quast_vibrio/reads_stats/temp_output/redbean_asm.bam > quast_vibrio/reads_stats/redbean_asm.stat \
+2>> quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/bedtools/bin/bedtools \
+bamtobed -i quast_vibrio/reads_stats/temp_output/vibrio.bam > quast_vibrio/reads_stats/temp_output/vibrio.bed \
+2>> quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/bedtools/bin/bedtools \
+bamtobed -i quast_vibrio/reads_stats/temp_output/redbean_asm.bam > quast_vibrio/reads_stats/temp_output/redbean_asm.bed \
+2>> quast_vibrio/reads_stats/reads_stats.err
+sort -k1,1 -k2,2n quast_vibrio/reads_stats/temp_output/vibrio.bed > quast_vibrio/reads_stats/temp_output/vibrio.sorted.bed \
+2>> quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/bedtools/bin/bedtools \
+genomecov -i quast_vibrio/reads_stats/temp_output/vibrio.sorted.bed -g quast_vibrio/quast_corrected_input/vibrio.fna.fai \
+> quast_vibrio/reads_stats/temp_output/vibrio.genomecov 2>> quast_vibrio/reads_stats/reads_stats.err
+  Analysis for reference is finished.
+sort -k1,1 -k2,2n quast_vibrio/reads_stats/temp_output/redbean_asm.bed > quast_vibrio/reads_stats/temp_output/redbean_asm.sorted.bed \
+2>> quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/bedtools/bin/bedtools \
+genomecov -i quast_vibrio/reads_stats/temp_output/redbean_asm.sorted.bed -g quast_vibrio/quast_corrected_input/redbean_asm.fasta.fai \
+> quast_vibrio/reads_stats/temp_output/redbean_asm.genomecov 2>> quast_vibrio/reads_stats/reads_stats.err
+  1  Analysis is finished.
+  Creating total report...
+    saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/reads_stats/reads_report.txt, reads_report.tsv, and reads_report.tex
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/sambamba/sambamba_linux \
+view -t 4 -h -f bam -F not unmapped quast_vibrio/reads_stats/temp_output/vibrio.bam \
+> quast_vibrio/reads_stats/temp_output/vibrio.mapped.bam 2>> quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/sambamba/sambamba_linux \
+sort -t 4 --tmpdir quast_vibrio/reads_stats/temp_output -m 7GB -o quast_vibrio/reads_stats/temp_output/vibrio.mapped.sorted.bam \
+quast_vibrio/reads_stats/temp_output/vibrio.mapped.bam 2>> quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/sambamba/sambamba_linux \
+view -t 4 -h quast_vibrio/reads_stats/temp_output/vibrio.mapped.sorted.bam > quast_vibrio/reads_stats/temp_output/vibrio.all.correct.sorted.sam \
+2>> quast_vibrio/reads_stats/reads_stats.err
+  Calculating reads coverage...
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/bedtools/bin/bedtools \
+genomecov -ibam quast_vibrio/reads_stats/temp_output/vibrio.mapped.sorted.bam -g quast_vibrio/quast_corrected_input/vibrio.fna.fai \
+-bga > quast_vibrio/reads_stats/vibrio.cov_raw 2>> quast_vibrio/reads_stats/reads_stats.err
+  Calculating physical coverage...
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/sambamba/sambamba_linux \
+view -t 4 -h -f bam -F proper_pair and not supplementary and not duplicate and template_length > -1000 and template_length < 1000 \
+quast_vibrio/reads_stats/temp_output/vibrio.bam > quast_vibrio/reads_stats/temp_output/vibrio.physical.bam \
+2>> quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/sambamba/sambamba_linux \
+sort -t 4 --tmpdir quast_vibrio/reads_stats/temp_output -m 7GB -o quast_vibrio/reads_stats/temp_output/vibrio.physical.sorted.bam \
+quast_vibrio/reads_stats/temp_output/vibrio.physical.bam -n 2>> quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/bedtools/bin/bedtools \
+bamtobed -i quast_vibrio/reads_stats/temp_output/vibrio.physical.sorted.bam -bedpe \
+> quast_vibrio/reads_stats/temp_output/vibrio.physical.bedpe 2>> quast_vibrio/reads_stats/reads_stats.err
+sort -k1,1 -k2,2n quast_vibrio/reads_stats/temp_output/vibrio.physical.bed > quast_vibrio/reads_stats/temp_output/vibrio.physical.sorted.bed \
+2>> quast_vibrio/reads_stats/reads_stats.err
+/usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/bedtools/bin/bedtools \
+genomecov -i quast_vibrio/reads_stats/temp_output/vibrio.physical.sorted.bed -g quast_vibrio/quast_corrected_input/vibrio.fna.fai \
+-bga > quast_vibrio/reads_stats/vibrio.physical.raw.cov 2>> quast_vibrio/reads_stats/reads_stats.err
+  Coverage distribution along the reference genome is in /home/jd168902/mb5370-workshops/quast/quast_vibrio/reads_stats/vibrio.cov
+Done.
+
+2026-12-06 09:01:56
+Running Basic statistics processor...
+  Reference genome:
+    vibrio.fna, length = 5164558, num fragments = 2, GC % = 44.92
+  Contig files: 
+    1  redbean_asm
+    2  flye_asm
+  Calculating N50 and L50...
+    1  redbean_asm, N50 = 3344006, L50 = 1, auN = 2798499.9, Total length = 5108940, GC % = 44.87, # N's per 100 kbp =  0.00
+    2  flye_asm, N50 = 7026, L50 = 1, auN = 5936.6, Total length = 11070, GC % = 54.14, # N's per 100 kbp =  0.00
+  Drawing Nx plot...
+    saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/basic_stats/Nx_plot.pdf
+  Drawing NGx plot...
+    saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/basic_stats/NGx_plot.pdf
+  Drawing cumulative plot...
+    saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/basic_stats/cumulative_plot.pdf
+  Drawing GC content plot...
+    saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/basic_stats/GC_content_plot.pdf
+  Drawing redbean_asm GC content plot...
+    saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/basic_stats/redbean_asm_GC_content_plot.pdf
+  Drawing flye_asm GC content plot...
+    saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/basic_stats/flye_asm_GC_content_plot.pdf
+Done.
+
+2026-12-06 09:02:00
+Running Contig analyzer...
+  1  redbean_asm
+  1  Logging to files /home/jd168902/mb5370-workshops/quast/quast_vibrio/contigs_reports/contigs_report_redbean_asm.stdout and contigs_report_redbean_asm.stderr...
+  1  Aligning contigs to the reference
+  2  flye_asm
+  2  Logging to files /home/jd168902/mb5370-workshops/quast/quast_vibrio/contigs_reports/contigs_report_flye_asm.stdout and contigs_report_flye_asm.stderr...
+  2  Aligning contigs to the reference
+  1  /usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/minimap2/minimap2 \
+     -c -x asm10 -B5 -O4,16 --no-long-join -r 200 -N 50 -s 65 -z 200 --mask-level \
+     0.9 --min-occ 200 -g 2500 --score-N 2 --cs -t 2 quast_vibrio/quast_corrected_input/vibrio.fna \
+     quast_vibrio/quast_corrected_input/redbean_asm.fasta > quast_vibrio/contigs_reports/minimap_output/redbean_asm.coords_tmp \
+     2>> quast_vibrio/contigs_reports/contigs_report_redbean_asm.stderr
+  2  /usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/minimap2/minimap2 \
+     -c -x asm10 -B5 -O4,16 --no-long-join -r 200 -N 50 -s 65 -z 200 --mask-level \
+     0.9 --min-occ 200 -g 2500 --score-N 2 --cs -t 2 quast_vibrio/quast_corrected_input/vibrio.fna \
+     quast_vibrio/quast_corrected_input/flye_asm.fasta > quast_vibrio/contigs_reports/minimap_output/flye_asm.coords_tmp \
+     2>> quast_vibrio/contigs_reports/contigs_report_flye_asm.stderr
+  2  Analysis is finished.
+
+  1  Analysis is finished.
+
+  Creating total report...
+    saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/contigs_reports/misassemblies_report.txt, misassemblies_report.tsv, and misassemblies_report.tex
+  Transposed version of total report...
+    saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/contigs_reports/transposed_report_misassemblies.txt, transposed_report_misassemblies.tsv, and transposed_report_misassemblies.tex
+  Creating total report...
+    saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/contigs_reports/unaligned_report.txt, unaligned_report.tsv, and unaligned_report.tex
+  Drawing misassemblies by types plot...
+    saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/contigs_reports/misassemblies_plot.pdf
+  Drawing misassemblies FRCurve plot...
+    saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/contigs_reports/misassemblies_frcurve_plot.pdf
+Done.
+
+2026-12-06 09:02:04
+Running NA-NGA calculation...
+  1  redbean_asm, Largest alignment = 1762978, NA50 = 1704124, NGA50 = 1704124, LA50 = 2, LGA50 = 2
+  2  flye_asm, Largest alignment = 4044, NA50 = None, LA50 = None
+  Drawing cumulative plot...
+    saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/aligned_stats/cumulative_plot.pdf
+  Drawing NAx plot...
+    saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/aligned_stats/NAx_plot.pdf
+  Drawing NGAx plot...
+    saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/aligned_stats/NGAx_plot.pdf
+Done.
+
+2026-12-06 09:02:05
+Running Genome analyzer...
+  NOTICE: No file with operons were provided. Use the -O option if you want to specify it.
+  Loaded 6469 genomic features of type "ANY"
+  1  redbean_asm
+  2  flye_asm
+  2  Analysis is finished.
+  1  Analysis is finished.
+  Drawing genomic features cumulative plot...
+    saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/genome_stats/features_cumulative_plot.pdf
+  Drawing genomic features FRCurve plot...
+    saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/genome_stats/features_frcurve_plot.pdf
+  Drawing # complete genomic features histogram...
+    saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/genome_stats/complete_features_histogram.pdf
+  Drawing Genome fraction, % histogram...
+    saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/genome_stats/genome_fraction_histogram.pdf
+Done.
+
+2026-12-06 09:02:08
+Running GlimmerHMM...
+  1  redbean_asm
+  2  flye_asm
+  2    /usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/glimmer/glimmerhmm \
+       quast_vibrio/predicted_genes/tmp/tmpqjw15yfr/0.fasta -d /usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/glimmer/trained/arabidopsis \
+       -g -o quast_vibrio/predicted_genes/tmp/tmpqjw15yfr/0.gff >> quast_vibrio/predicted_genes/flye_asm_glimmer.stderr \
+       2>> quast_vibrio/predicted_genes/flye_asm_glimmer.stderr
+  1    /usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/glimmer/glimmerhmm \
+       quast_vibrio/predicted_genes/tmp/tmpyswvljyv/0.fasta -d /usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/glimmer/trained/arabidopsis \
+       -g -o quast_vibrio/predicted_genes/tmp/tmpyswvljyv/0.gff >> quast_vibrio/predicted_genes/redbean_asm_glimmer.stderr \
+       2>> quast_vibrio/predicted_genes/redbean_asm_glimmer.stderr
+  2    /usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/glimmer/glimmerhmm \
+       quast_vibrio/predicted_genes/tmp/tmpqjw15yfr/1.fasta -d /usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/glimmer/trained/arabidopsis \
+       -g -o quast_vibrio/predicted_genes/tmp/tmpqjw15yfr/1.gff >> quast_vibrio/predicted_genes/flye_asm_glimmer.stderr \
+       2>> quast_vibrio/predicted_genes/flye_asm_glimmer.stderr
+  2    Genes = 15 unique, 15 total
+  2    Predicted genes (GFF): /home/jd168902/mb5370-workshops/quast/quast_vibrio/predicted_genes/flye_asm_glimmer_genes.gff
+  1    /usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/glimmer/glimmerhmm \
+       quast_vibrio/predicted_genes/tmp/tmpyswvljyv/1.fasta -d /usr/local/lib/python3.10/dist-packages/quast-5.2.0-py3.10.egg/quast_libs/glimmer/trained/arabidopsis \
+       -g -o quast_vibrio/predicted_genes/tmp/tmpyswvljyv/1.gff >> quast_vibrio/predicted_genes/redbean_asm_glimmer.stderr \
+       2>> quast_vibrio/predicted_genes/redbean_asm_glimmer.stderr
+  1    Genes = 4211 unique, 4211 total
+  1    Predicted genes (GFF): /home/jd168902/mb5370-workshops/quast/quast_vibrio/predicted_genes/redbean_asm_glimmer_genes.gff
+Done.
+
+2026-12-06 09:02:32
+Creating large visual summaries...
+This may take a while: press Ctrl-C to skip this step..
+  1 of 3: Creating PDF with all tables and plots...
+  2 of 3: Creating Icarus viewers...
+  3 of 3: Creating Circos plot...
+/usr/local/circos/bin/circos -conf quast_vibrio/circos/circos.conf > quast_vibrio/circos/circos.log \
+2> quast_vibrio/circos/circos.err
+Done
+
+2026-12-06 09:03:01
+RESULTS:
+  Text versions of total report are saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/report.txt, report.tsv, and report.tex
+  Text versions of transposed total report are saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/transposed_report.txt, transposed_report.tsv, and transposed_report.tex
+  HTML version (interactive tables and plots) is saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/report.html
+  PDF version (tables and plots) is saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/report.pdf
+  Circos plot is saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/circos/circos.png (legend is in legend.txt, configuration file is in circos.conf)
+  Icarus (contig browser) is saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/icarus.html
+  Log is saved to /home/jd168902/mb5370-workshops/quast/quast_vibrio/quast.log
+
+Finished: 2026-12-06 09:03:01
+Elapsed time: 0:03:58.008919
+NOTICEs: 2; WARNINGs: 1; non-fatal ERRORs: 0
+
+Thank you for using QUAST!

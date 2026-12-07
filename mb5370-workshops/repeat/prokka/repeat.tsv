@@ -1,0 +1,8 @@
+locus_tag	ftype	length_bp	gene	EC_number	COG	product
+IJNIMFGA_00001	rRNA	111				5S ribosomal RNA
+IJNIMFGA_00002	rRNA	2880				23S ribosomal RNA
+IJNIMFGA_00003	CDS	138				hypothetical protein
+IJNIMFGA_00004	tRNA	75				tRNA-Val(tac)
+IJNIMFGA_00005	tRNA	76				tRNA-Lys(ttt)
+IJNIMFGA_00006	tRNA	76				tRNA-Glu(ttc)
+IJNIMFGA_00007	rRNA	1547				16S ribosomal RNA

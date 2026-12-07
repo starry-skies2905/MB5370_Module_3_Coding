@@ -1,0 +1,3691 @@
+[2026-12-06 07:46:28] root: INFO: Starting Flye 2.9.6-b1802
+[2026-12-06 07:46:28] root: DEBUG: Cmd: /usr/local/bin/flye --nano-raw amtp4.fastq --out-dir amtp4 --genome-size 5m --threads 4
+[2026-12-06 07:46:28] root: DEBUG: Python version: 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]
+[2026-12-06 07:46:28] root: INFO: >>>STAGE: configure
+[2026-12-06 07:46:28] root: INFO: Configuring run
+[2026-12-06 07:46:29] root: INFO: Total read length: 42405410
+[2026-12-06 07:46:29] root: INFO: Input genome size: 5000000
+[2026-12-06 07:46:29] root: INFO: Estimated coverage: 8
+[2026-12-06 07:46:29] root: INFO: Reads N50/N90: 6484 / 1767
+[2026-12-06 07:46:29] root: INFO: Minimum overlap set to 2000
+[2026-12-06 07:46:29] root: INFO: >>>STAGE: assembly
+[2026-12-06 07:46:29] root: INFO: Assembling disjointigs
+[2026-12-06 07:46:29] root: DEBUG: -----Begin assembly log------
+[2026-12-06 07:46:29] root: DEBUG: Running: flye-modules assemble --reads /home/jd168902/mb5370-workshops/flye_genome/amtp4.fastq --out-asm /home/jd168902/mb5370-workshops/flye_genome/amtp4/00-assembly/draft_assembly.fasta --config /opt/Flye-2.9.6/flye/config/bin_cfg/asm_raw_reads.cfg --log /home/jd168902/mb5370-workshops/flye_genome/amtp4/flye.log --threads 4 --genome-size 5000000 --min-ovlp 2000
+[2026-12-06 07:46:29] DEBUG: Build date: Oct 25 2026 06:37:04
+[2026-12-06 07:46:29] DEBUG: Total RAM: 31 Gb
+[2026-12-06 07:46:29] DEBUG: Available RAM: 29 Gb
+[2026-12-06 07:46:29] DEBUG: Total CPUs: 16
+[2026-12-06 07:46:29] DEBUG: Loading /opt/Flye-2.9.6/flye/config/bin_cfg/asm_raw_reads.cfg
+[2026-12-06 07:46:29] DEBUG: Loading /opt/Flye-2.9.6/flye/config/bin_cfg/asm_defaults.cfg
+[2026-12-06 07:46:29] DEBUG: 	big_genome_threshold=29000000
+[2026-12-06 07:46:29] DEBUG: 	meta_read_filter_kmer_freq=100
+[2026-12-06 07:46:29] DEBUG: 	chain_large_gap_penalty=2
+[2026-12-06 07:46:29] DEBUG: 	chain_small_gap_penalty=0.5
+[2026-12-06 07:46:29] DEBUG: 	chain_gap_jump_threshold=100
+[2026-12-06 07:46:29] DEBUG: 	max_jump_gap=500
+[2026-12-06 07:46:29] DEBUG: 	max_coverage_drop_rate=5
+[2026-12-06 07:46:29] DEBUG: 	max_extensions_drop_rate=5
+[2026-12-06 07:46:29] DEBUG: 	chimera_window=100
+[2026-12-06 07:46:29] DEBUG: 	chimera_overhang=1000
+[2026-12-06 07:46:29] DEBUG: 	min_reads_in_disjointig=4
+[2026-12-06 07:46:29] DEBUG: 	max_inner_reads=10
+[2026-12-06 07:46:29] DEBUG: 	max_inner_fraction=0.25
+[2026-12-06 07:46:29] DEBUG: 	aggressive_dup_filter=1
+[2026-12-06 07:46:29] DEBUG: 	max_separation=500
+[2026-12-06 07:46:29] DEBUG: 	unique_edge_length=50000
+[2026-12-06 07:46:29] DEBUG: 	min_repeat_res_support=0.51
+[2026-12-06 07:46:29] DEBUG: 	out_paths_ratio=5
+[2026-12-06 07:46:29] DEBUG: 	graph_cov_drop_rate=5
+[2026-12-06 07:46:29] DEBUG: 	coverage_estimate_window=100
+[2026-12-06 07:46:29] DEBUG: 	max_bubble_length=50000
+[2026-12-06 07:46:29] DEBUG: 	loop_coverage_rate=1.5
+[2026-12-06 07:46:29] DEBUG: 	repeat_edge_cov_mult=1.75
+[2026-12-06 07:46:29] DEBUG: 	weak_detach_rate=5
+[2026-12-06 07:46:29] DEBUG: 	tip_coverage_rate=2
+[2026-12-06 07:46:29] DEBUG: 	tip_length_rate=2
+[2026-12-06 07:46:29] DEBUG: 	output_gfa_before_rr=1
+[2026-12-06 07:46:29] DEBUG: 	remove_alt_edges=0
+[2026-12-06 07:46:29] DEBUG: 	low_cutoff_warning=1
+[2026-12-06 07:46:29] DEBUG: 	kmer_size=17
+[2026-12-06 07:46:29] DEBUG: 	use_minimizers=0
+[2026-12-06 07:46:29] DEBUG: 	reads_base_alignment=0
+[2026-12-06 07:46:29] DEBUG: 	meta_read_top_kmer_rate=0.40
+[2026-12-06 07:46:29] DEBUG: 	maximum_jump=1500
+[2026-12-06 07:46:29] DEBUG: 	maximum_overhang=1500
+[2026-12-06 07:46:29] DEBUG: 	repeat_kmer_rate=100
+[2026-12-06 07:46:29] DEBUG: 	assemble_ovlp_divergence=0.10
+[2026-12-06 07:46:29] DEBUG: 	assemble_divergence_relative=1
+[2026-12-06 07:46:29] DEBUG: 	repeat_graph_ovlp_divergence=0.08
+[2026-12-06 07:46:29] DEBUG: 	read_align_ovlp_divergence=0.25
+[2026-12-06 07:46:29] DEBUG: 	hpc_scoring_on=0
+[2026-12-06 07:46:29] DEBUG: 	add_unassembled_reads=0
+[2026-12-06 07:46:29] DEBUG: 	extend_contigs_with_repeats=0
+[2026-12-06 07:46:29] DEBUG: 	min_read_cov_cutoff=3
+[2026-12-06 07:46:29] DEBUG: 	short_tip_length=20000
+[2026-12-06 07:46:29] DEBUG: 	long_tip_length=100000
+[2026-12-06 07:46:29] DEBUG: Running with k-mer size: 17
+[2026-12-06 07:46:29] DEBUG: Running with minimum overlap 2000
+[2026-12-06 07:46:29] DEBUG: Metagenome mode: N
+[2026-12-06 07:46:29] DEBUG: Short mode: N
+[2026-12-06 07:46:29] INFO: Reading sequences
+[2026-12-06 07:46:29] DEBUG: Building positional index
+[2026-12-06 07:46:29] DEBUG: Total sequence: 37328040 bp
+[2026-12-06 07:46:45] INFO: Counting k-mers:
+[2026-12-06 07:46:51] DEBUG: Updating k-mer histogram
+[2026-12-06 07:47:56] DEBUG: Hash size: 53910
+[2026-12-06 07:47:56] DEBUG: Total k-mers 26990185
+[2026-12-06 07:47:56] INFO: Filling index table (1/2)
+[2026-12-06 07:48:07] DEBUG: Mean k-mer frequency: 3.51013
+[2026-12-06 07:48:07] DEBUG: Repetitive k-mer frequency: 351
+[2026-12-06 07:48:07] DEBUG: Filtered 123596 repetitive k-mers (0.00943691)
+[2026-12-06 07:48:07] INFO: Filling index table (2/2)
+[2026-12-06 07:48:18] DEBUG: Sorting k-mer index
+[2026-12-06 07:48:18] DEBUG: Selected k-mers: 4064253
+[2026-12-06 07:48:18] DEBUG: Index size: 13306046
+[2026-12-06 07:48:18] DEBUG: Mean k-mer index frequency: 3.27392
+[2026-12-06 07:48:18] DEBUG: Peak RAM usage: 8 Gb
+[2026-12-06 07:48:18] DEBUG: Estimating k-mer identity bias
+[2026-12-06 07:48:20] DEBUG: Initial divergence estimate : 0.107018
+[2026-12-06 07:48:20] DEBUG: Relative threshold: Y
+[2026-12-06 07:48:20] DEBUG: Max divergence threshold set to 0.207018
+[2026-12-06 07:48:20] INFO: Extending reads
+[2026-12-06 07:48:20] DEBUG: Estimating overlap coverage
+[2026-12-06 07:48:28] INFO: Overlap-based coverage: 5
+[2026-12-06 07:48:28] INFO: Median overlap divergence: 0.104937
+[2026-12-06 07:48:28] DEBUG: Sequence divergence distribution: 
+
+    |                   *                     |                                                          
+    |                   *                     |                                                          
+    |                   *                     |                                                          
+    |                 * ***                   |                                                          
+    |                 * ***                   |                                                          
+    |                 *****                   |                                                          
+    |                 *****                   |                                                          
+    |                 *****                   |                                                          
+    |                ********                 |                                                          
+    |                ********                 |                                                          
+    |                **********               |                                                          
+    |                **********               |                                                          
+    |               ************              |                                                          
+    |               *************             |                                                          
+    |               *************             |                                                          
+    |              ***************            |                                                          
+    |              ****************           |                                                          
+    |              **************** **        |                                                          
+    |             **********************      |                                                          
+    |            ***************************  |                                                          
+    ----------------------------------------------------------------------------------------------------
+    0%        5%        10%       15%       20%       25%       30%       35%       40%       45%       
+
+    Q25 = 0.091, Q50 = 0.1, Q75 = 0.12
+
+[2026-12-06 07:48:28] DEBUG: Assembled disjointig 1
+	With 28 reads
+	Start read: +12026acc-7024-40c4-b0a8-83a65dbbf5ad
+	At position: 15
+	leftTip: 1 rightTip: 1
+	Suspicious: 5
+	Short ext: 2
+	Mean extensions: 2
+	Avg overlap len: 5215
+	Min overlap len: 1440
+	Inner reads: 0
+	Length: 167273
+[2026-12-06 07:48:28] DEBUG: Inner: 258 covered: 248 total: 12442
+[2026-12-06 07:48:28] DEBUG: Assembled disjointig 2
+	With 37 reads
+	Start read: +128692ff-f3e2-45c7-82e7-9fb54bc44dee
+	At position: 14
+	leftTip: 1 rightTip: 1
+	Suspicious: 5
+	Short ext: 1
+	Mean extensions: 2
+	Avg overlap len: 4104
+	Min overlap len: 1470
+	Inner reads: 0
+	Length: 173817
+[2026-12-06 07:48:28] DEBUG: Inner: 564 covered: 544 total: 12442
+[2026-12-06 07:48:28] DEBUG: Assembled disjointig 3
+	With 26 reads
+	Start read: +3fc6a024-0471-4eac-a213-e58a62195c20
+	At position: 24
+	leftTip: 1 rightTip: 1
+	Suspicious: 8
+	Short ext: 6
+	Mean extensions: 3
+	Avg overlap len: 6618
+	Min overlap len: 1068
+	Inner reads: 0
+	Length: 149679
+[2026-12-06 07:48:28] DEBUG: Inner: 858 covered: 830 total: 12442
+[2026-12-06 07:48:28] DEBUG: Assembled disjointig 4
+	With 14 reads
+	Start read: +ce1ab881-de90-4152-9b5c-b401079ad369
+	At position: 6
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 2
+	Avg overlap len: 4066
+	Min overlap len: 1612
+	Inner reads: 0
+	Length: 53804
+[2026-12-06 07:48:28] DEBUG: Inner: 960 covered: 932 total: 12442
+[2026-12-06 07:48:29] DEBUG: Assembled disjointig 5
+	With 21 reads
+	Start read: +f95dce46-76ba-4b15-99d1-2136271589af
+	At position: 16
+	leftTip: 1 rightTip: 1
+	Suspicious: 4
+	Short ext: 1
+	Mean extensions: 3
+	Avg overlap len: 4783
+	Min overlap len: 1081
+	Inner reads: 0
+	Length: 96704
+[2026-12-06 07:48:29] DEBUG: Inner: 1162 covered: 1130 total: 12442
+[2026-12-06 07:48:29] DEBUG: Assembled disjointig 6
+	With 32 reads
+	Start read: +2baa0a1c-6d02-4209-b9f9-5f409d7daee7
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 5
+	Short ext: 5
+	Mean extensions: 2
+	Avg overlap len: 4776
+	Min overlap len: 1336
+	Inner reads: 0
+	Length: 177239
+[2026-12-06 07:48:29] DEBUG: Inner: 1468 covered: 1428 total: 12442
+[2026-12-06 07:48:29] DEBUG: Assembled disjointig 7
+	With 65 reads
+	Start read: +ba3ce56b-b187-4540-9775-3498157aee7e
+	At position: 38
+	leftTip: 1 rightTip: 1
+	Suspicious: 6
+	Short ext: 2
+	Mean extensions: 3
+	Avg overlap len: 5764
+	Min overlap len: 1078
+	Inner reads: 0
+	Length: 389435
+[2026-12-06 07:48:29] DEBUG: Inner: 2286 covered: 2242 total: 12442
+[2026-12-06 07:48:29] DEBUG: Assembled disjointig 8
+	With 35 reads
+	Start read: +565e1ef8-3121-4abc-ab30-5be61f288f62
+	At position: 2
+	leftTip: 1 rightTip: 0
+	Suspicious: 7
+	Short ext: 6
+	Mean extensions: 2
+	Avg overlap len: 3379
+	Min overlap len: 1198
+	Inner reads: 0
+	Length: 154376
+[2026-12-06 07:48:29] DEBUG: Inner: 2592 covered: 2530 total: 12442
+[2026-12-06 07:48:29] DEBUG: Discarded disjointig with 34 reads and 32 inner overlaps
+[2026-12-06 07:48:29] DEBUG: Discarded disjointig with 84 reads and 48 inner overlaps
+[2026-12-06 07:48:29] DEBUG: Assembled disjointig 9
+	With 29 reads
+	Start read: +4026e9c2-d17b-46f1-88a7-435d03574144
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 5
+	Short ext: 5
+	Mean extensions: 3
+	Avg overlap len: 3674
+	Min overlap len: 1234
+	Inner reads: 0
+	Length: 167349
+[2026-12-06 07:48:29] DEBUG: Inner: 2912 covered: 2854 total: 12442
+[2026-12-06 07:48:29] DEBUG: Assembled disjointig 10
+	With 13 reads
+	Start read: +8e5fc96e-7804-4ac0-9935-a32a3c96cac2
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 2
+	Mean extensions: 4
+	Avg overlap len: 2903
+	Min overlap len: 1227
+	Inner reads: 0
+	Length: 75711
+[2026-12-06 07:48:29] DEBUG: Inner: 3062 covered: 2994 total: 12442
+[2026-12-06 07:48:30] DEBUG: Discarded disjointig with 45 reads and 27 inner overlaps
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 11
+	With 9 reads
+	Start read: +6f85e0c3-f894-47d6-9cab-442c347cf825
+	At position: 4
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 58
+	Avg overlap len: 13874
+	Min overlap len: 1285
+	Inner reads: 0
+	Length: 47751
+[2026-12-06 07:48:31] DEBUG: Inner: 5060 covered: 4864 total: 12442
+[2026-12-06 07:48:31] DEBUG: Discarded disjointig with 10 reads and 8 inner overlaps
+[2026-12-06 07:48:31] DEBUG: Discarded disjointig with 8 reads and 6 inner overlaps
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 12
+	With 5 reads
+	Start read: +a37bf058-765e-4da4-aec0-f9981bb768d0
+	At position: 5
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 8277
+	Min overlap len: 1986
+	Inner reads: 0
+	Length: 22463
+[2026-12-06 07:48:31] DEBUG: Inner: 5114 covered: 4922 total: 12442
+[2026-12-06 07:48:31] DEBUG: Discarded disjointig with 4 reads and 2 inner overlaps
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 13
+	With 4 reads
+	Start read: +37afcd05-5945-482d-a2cc-387b3e3bca11
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 3
+	Short ext: 1
+	Mean extensions: 2
+	Avg overlap len: 3380
+	Min overlap len: 1495
+	Inner reads: 0
+	Length: 12294
+[2026-12-06 07:48:31] DEBUG: Inner: 5134 covered: 4946 total: 12442
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 14
+	With 8 reads
+	Start read: +7d5219d7-2ba1-41a8-95a2-b88f3c769315
+	At position: 3
+	leftTip: 0 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 3
+	Avg overlap len: 4253
+	Min overlap len: 1258
+	Inner reads: 0
+	Length: 31669
+[2026-12-06 07:48:31] DEBUG: Inner: 5182 covered: 4988 total: 12442
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 15
+	With 19 reads
+	Start read: +c9d3af91-9de4-48f1-9ca3-3aec08d24db4
+	At position: 16
+	leftTip: 1 rightTip: 1
+	Suspicious: 4
+	Short ext: 0
+	Mean extensions: 2
+	Avg overlap len: 5912
+	Min overlap len: 2600
+	Inner reads: 0
+	Length: 119948
+[2026-12-06 07:48:31] DEBUG: Inner: 5358 covered: 5158 total: 12442
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 16
+	With 6 reads
+	Start read: +2b5dc6c0-d500-4213-ae91-7ae424636a4e
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 2
+	Avg overlap len: 4841
+	Min overlap len: 2569
+	Inner reads: 0
+	Length: 27048
+[2026-12-06 07:48:31] DEBUG: Inner: 5408 covered: 5206 total: 12442
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 17
+	With 14 reads
+	Start read: +acf6a5bd-781b-4805-a4b8-89e0cc26b405
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 3
+	Avg overlap len: 6903
+	Min overlap len: 2392
+	Inner reads: 0
+	Length: 112258
+[2026-12-06 07:48:31] DEBUG: Inner: 5614 covered: 5406 total: 12442
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 18
+	With 9 reads
+	Start read: +af7d9ea0-aaee-4820-8f9b-9f9cf021ed3b
+	At position: 3
+	leftTip: 1 rightTip: 1
+	Suspicious: 3
+	Short ext: 1
+	Mean extensions: 2
+	Avg overlap len: 4661
+	Min overlap len: 1216
+	Inner reads: 0
+	Length: 44810
+[2026-12-06 07:48:31] DEBUG: Inner: 5704 covered: 5490 total: 12442
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 19
+	With 2 reads
+	Start read: +58686afc-d7a3-440e-9b3d-e0ec8e20dbeb
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 6330
+	Min overlap len: 6330
+	Inner reads: 0
+	Length: 8866
+[2026-12-06 07:48:31] DEBUG: Inner: 5710 covered: 5496 total: 12442
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 20
+	With 20 reads
+	Start read: +1d2f0cff-7dd2-41e7-8f9d-4a4cc0f74024
+	At position: 8
+	leftTip: 1 rightTip: 1
+	Suspicious: 6
+	Short ext: 4
+	Mean extensions: 3
+	Avg overlap len: 5202
+	Min overlap len: 1446
+	Inner reads: 0
+	Length: 115340
+[2026-12-06 07:48:31] DEBUG: Inner: 5938 covered: 5720 total: 12442
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 21
+	With 11 reads
+	Start read: +3cb26e38-42b7-420b-b2a6-99832c9602a5
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 3
+	Avg overlap len: 4026
+	Min overlap len: 1904
+	Inner reads: 0
+	Length: 37992
+[2026-12-06 07:48:31] DEBUG: Inner: 6010 covered: 5794 total: 12442
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 22
+	With 9 reads
+	Start read: +311e114d-6b4f-4d4f-a1f1-f68d84eeff0a
+	At position: 3
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 2
+	Avg overlap len: 5020
+	Min overlap len: 1478
+	Inner reads: 0
+	Length: 60924
+[2026-12-06 07:48:31] DEBUG: Inner: 6120 covered: 5902 total: 12442
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 23
+	With 14 reads
+	Start read: +dbd89cb7-abdf-41aa-8b54-1f970d748e0a
+	At position: 13
+	leftTip: 1 rightTip: 1
+	Suspicious: 3
+	Short ext: 1
+	Mean extensions: 2
+	Avg overlap len: 6897
+	Min overlap len: 1915
+	Inner reads: 0
+	Length: 70469
+[2026-12-06 07:48:31] DEBUG: Inner: 6230 covered: 6008 total: 12442
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 24
+	With 25 reads
+	Start read: +21f86486-0cc1-4161-af0a-5a627062544e
+	At position: 6
+	leftTip: 1 rightTip: 1
+	Suspicious: 5
+	Short ext: 2
+	Mean extensions: 3
+	Avg overlap len: 5520
+	Min overlap len: 1981
+	Inner reads: 0
+	Length: 133894
+[2026-12-06 07:48:31] DEBUG: Inner: 6460 covered: 6218 total: 12442
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 25
+	With 27 reads
+	Start read: +2fb7a49a-9dd0-4ca3-bb18-71f84e4fbbd7
+	At position: 22
+	leftTip: 0 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 3
+	Avg overlap len: 5968
+	Min overlap len: 2066
+	Inner reads: 0
+	Length: 178004
+[2026-12-06 07:48:31] DEBUG: Inner: 6786 covered: 6514 total: 12442
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 26
+	With 21 reads
+	Start read: +15ea934c-fba6-4970-aa5e-fd65eb0d1733
+	At position: 9
+	leftTip: 1 rightTip: 1
+	Suspicious: 3
+	Short ext: 2
+	Mean extensions: 2
+	Avg overlap len: 4821
+	Min overlap len: 1173
+	Inner reads: 0
+	Length: 117931
+[2026-12-06 07:48:31] DEBUG: Inner: 6998 covered: 6720 total: 12442
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 27
+	With 9 reads
+	Start read: +ca41c7fc-118a-4d52-9509-238bb925d7fd
+	At position: 6
+	leftTip: 1 rightTip: 1
+	Suspicious: 3
+	Short ext: 2
+	Mean extensions: 3
+	Avg overlap len: 4897
+	Min overlap len: 1051
+	Inner reads: 0
+	Length: 54752
+[2026-12-06 07:48:31] DEBUG: Inner: 7080 covered: 6798 total: 12442
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 28
+	With 27 reads
+	Start read: +eaf04e92-3390-4859-912e-d7bed64ee563
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 11
+	Short ext: 6
+	Mean extensions: 2
+	Avg overlap len: 4229
+	Min overlap len: 1070
+	Inner reads: 0
+	Length: 132890
+[2026-12-06 07:48:31] DEBUG: Inner: 7316 covered: 7022 total: 12442
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 29
+	With 9 reads
+	Start read: +1fa7cb21-0b71-408c-a5df-422ef6c597ba
+	At position: 4
+	leftTip: 1 rightTip: 1
+	Suspicious: 4
+	Short ext: 2
+	Mean extensions: 2
+	Avg overlap len: 4912
+	Min overlap len: 1259
+	Inner reads: 0
+	Length: 69722
+[2026-12-06 07:48:31] DEBUG: Inner: 7422 covered: 7122 total: 12442
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 30
+	With 26 reads
+	Start read: +3aa2c328-b866-4c8e-bff7-3c7a3f860ffc
+	At position: 24
+	leftTip: 1 rightTip: 1
+	Suspicious: 6
+	Short ext: 3
+	Mean extensions: 2
+	Avg overlap len: 4776
+	Min overlap len: 1305
+	Inner reads: 0
+	Length: 179321
+[2026-12-06 07:48:31] DEBUG: Inner: 7698 covered: 7382 total: 12442
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 31
+	With 3 reads
+	Start read: +2dd1d627-c230-4770-a04f-f05cc01ba166
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 2291
+	Min overlap len: 2289
+	Inner reads: 0
+	Length: 10740
+[2026-12-06 07:48:31] DEBUG: Inner: 7718 covered: 7402 total: 12442
+[2026-12-06 07:48:31] DEBUG: Assembled disjointig 32
+	With 6 reads
+	Start read: +9c42ddca-73cf-4a2c-bd0b-e57597b12058
+	At position: 2
+	leftTip: 1 rightTip: 0
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 14
+	Avg overlap len: 19074
+	Min overlap len: 2395
+	Inner reads: 0
+	Length: 80562
+[2026-12-06 07:48:31] DEBUG: Inner: 7926 covered: 7604 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 33
+	With 23 reads
+	Start read: +3a7d4c2e-6282-4104-9efb-1c4ec4dca04a
+	At position: 20
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 3
+	Avg overlap len: 6751
+	Min overlap len: 3256
+	Inner reads: 0
+	Length: 150387
+[2026-12-06 07:48:32] DEBUG: Inner: 8224 covered: 7890 total: 12442
+[2026-12-06 07:48:32] DEBUG: Discarded disjointig with 25 reads and 23 inner overlaps
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 34
+	With 4 reads
+	Start read: +fe223c4e-b1e2-4a2d-a899-7cce55623da0
+	At position: 3
+	leftTip: 1 rightTip: 1
+	Suspicious: 3
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 2018
+	Min overlap len: 1932
+	Inner reads: 0
+	Length: 21699
+[2026-12-06 07:48:32] DEBUG: Inner: 8250 covered: 7920 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 35
+	With 19 reads
+	Start read: +0d114995-fb4c-4ffb-b029-bf0352b87718
+	At position: 6
+	leftTip: 1 rightTip: 0
+	Suspicious: 3
+	Short ext: 1
+	Mean extensions: 2
+	Avg overlap len: 6590
+	Min overlap len: 1932
+	Inner reads: 0
+	Length: 110201
+[2026-12-06 07:48:32] DEBUG: Inner: 8428 covered: 8084 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 36
+	With 3 reads
+	Start read: +1e917ec0-8af7-4db5-a622-2df0c00ed819
+	At position: 3
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 3220
+	Min overlap len: 1857
+	Inner reads: 0
+	Length: 12794
+[2026-12-06 07:48:32] DEBUG: Inner: 8446 covered: 8100 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 37
+	With 7 reads
+	Start read: +d774f365-a5cc-4b56-948d-1ccfc6bad9b2
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 4
+	Short ext: 1
+	Mean extensions: 2
+	Avg overlap len: 3122
+	Min overlap len: 1292
+	Inner reads: 0
+	Length: 27938
+[2026-12-06 07:48:32] DEBUG: Inner: 8492 covered: 8144 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 38
+	With 19 reads
+	Start read: +24cf48fc-4df2-47a8-95b2-1cd1675f8111
+	At position: 13
+	leftTip: 1 rightTip: 1
+	Suspicious: 4
+	Short ext: 3
+	Mean extensions: 2
+	Avg overlap len: 4817
+	Min overlap len: 1150
+	Inner reads: 0
+	Length: 132428
+[2026-12-06 07:48:32] DEBUG: Inner: 8728 covered: 8362 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 39
+	With 12 reads
+	Start read: +1f20bd7c-ec6f-4ded-9699-1265cefeab13
+	At position: 11
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 2
+	Avg overlap len: 4878
+	Min overlap len: 1381
+	Inner reads: 0
+	Length: 72409
+[2026-12-06 07:48:32] DEBUG: Inner: 8864 covered: 8478 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 40
+	With 21 reads
+	Start read: +943e7a7d-baa7-4309-90cf-f7c7a8a67fde
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 1
+	Mean extensions: 2
+	Avg overlap len: 4704
+	Min overlap len: 1192
+	Inner reads: 0
+	Length: 98107
+[2026-12-06 07:48:32] DEBUG: Inner: 9036 covered: 8640 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 41
+	With 10 reads
+	Start read: +c0a3ad8f-748e-49ea-a23f-716d4f51f569
+	At position: 9
+	leftTip: 1 rightTip: 0
+	Suspicious: 3
+	Short ext: 2
+	Mean extensions: 2
+	Avg overlap len: 3002
+	Min overlap len: 1184
+	Inner reads: 1
+	Length: 50149
+[2026-12-06 07:48:32] DEBUG: Inner: 9112 covered: 8720 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 42
+	With 5 reads
+	Start read: +1e723dae-85cb-4412-968a-2d35a4f7a118
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 4665
+	Min overlap len: 1127
+	Inner reads: 0
+	Length: 27108
+[2026-12-06 07:48:32] DEBUG: Inner: 9148 covered: 8752 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 43
+	With 5 reads
+	Start read: +9f142d2b-83fb-4534-804c-89887a6a5273
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 2
+	Avg overlap len: 3787
+	Min overlap len: 2253
+	Inner reads: 0
+	Length: 18356
+[2026-12-06 07:48:32] DEBUG: Inner: 9178 covered: 8778 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 44
+	With 8 reads
+	Start read: +a2788e3d-95d5-4025-af7b-b696c9971cca
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 3
+	Avg overlap len: 7274
+	Min overlap len: 2166
+	Inner reads: 0
+	Length: 31874
+[2026-12-06 07:48:32] DEBUG: Inner: 9242 covered: 8834 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 45
+	With 5 reads
+	Start read: +02f07feb-1af7-4a6f-b049-d1b8707e519d
+	At position: 3
+	leftTip: 0 rightTip: 1
+	Suspicious: 1
+	Short ext: 1
+	Mean extensions: 2
+	Avg overlap len: 5658
+	Min overlap len: 1443
+	Inner reads: 0
+	Length: 28738
+[2026-12-06 07:48:32] DEBUG: Inner: 9282 covered: 8866 total: 12442
+[2026-12-06 07:48:32] DEBUG: Discarded disjointig with 3 reads and 1 inner overlaps
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 46
+	With 3 reads
+	Start read: +9070ba5d-bc19-42ab-82d4-ac24d83afa17
+	At position: 3
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 10366
+	Min overlap len: 2203
+	Inner reads: 0
+	Length: 18049
+[2026-12-06 07:48:32] DEBUG: Inner: 9290 covered: 8876 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 47
+	With 4 reads
+	Start read: +8fbedc79-9509-4c19-a701-f754462c953d
+	At position: 4
+	leftTip: 0 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 5
+	Avg overlap len: 8082
+	Min overlap len: 5434
+	Inner reads: 0
+	Length: 22962
+[2026-12-06 07:48:32] DEBUG: Inner: 9322 covered: 8910 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 48
+	With 9 reads
+	Start read: +dae08278-3257-466e-b6a7-75ee560b1bda
+	At position: 5
+	leftTip: 1 rightTip: 1
+	Suspicious: 6
+	Short ext: 5
+	Mean extensions: 1
+	Avg overlap len: 1825
+	Min overlap len: 1057
+	Inner reads: 0
+	Length: 35399
+[2026-12-06 07:48:32] DEBUG: Inner: 9362 covered: 8950 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 49
+	With 10 reads
+	Start read: +d246b055-a5c3-4a06-aab6-538c5898da63
+	At position: 5
+	leftTip: 1 rightTip: 1
+	Suspicious: 4
+	Short ext: 2
+	Mean extensions: 3
+	Avg overlap len: 4853
+	Min overlap len: 1112
+	Inner reads: 0
+	Length: 59098
+[2026-12-06 07:48:32] DEBUG: Inner: 9470 covered: 9058 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 50
+	With 2 reads
+	Start read: +f54e5d7b-7bca-4d90-b767-60a4cd7ca34c
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 4476
+	Min overlap len: 4476
+	Inner reads: 0
+	Length: 9542
+[2026-12-06 07:48:32] DEBUG: Inner: 9480 covered: 9068 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 51
+	With 19 reads
+	Start read: +69ae7888-6a79-4f7f-9512-052309720ad0
+	At position: 4
+	leftTip: 1 rightTip: 0
+	Suspicious: 3
+	Short ext: 2
+	Mean extensions: 2
+	Avg overlap len: 4847
+	Min overlap len: 1052
+	Inner reads: 0
+	Length: 119934
+[2026-12-06 07:48:32] DEBUG: Inner: 9686 covered: 9260 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 52
+	With 1 reads
+	Start read: +42246e28-50d2-45b4-90c4-fe1b3fd88b54
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 10860
+[2026-12-06 07:48:32] DEBUG: Inner: 9690 covered: 9264 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 53
+	With 23 reads
+	Start read: +1b7a793b-ea16-4f4e-84ed-003a1a82a155
+	At position: 13
+	leftTip: 1 rightTip: 1
+	Suspicious: 4
+	Short ext: 1
+	Mean extensions: 2
+	Avg overlap len: 5544
+	Min overlap len: 1811
+	Inner reads: 0
+	Length: 140009
+[2026-12-06 07:48:32] DEBUG: Inner: 9966 covered: 9520 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 54
+	With 1 reads
+	Start read: +20b06034-1f61-4a31-9e06-6cd755f40ba3
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 2745
+[2026-12-06 07:48:32] DEBUG: Inner: 9974 covered: 9530 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 55
+	With 2 reads
+	Start read: +fb822dbe-1ee8-4d90-9d3d-99b5cbadd34c
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 1
+	Mean extensions: 0
+	Avg overlap len: 1060
+	Min overlap len: 1060
+	Inner reads: 0
+	Length: 13906
+[2026-12-06 07:48:32] DEBUG: Inner: 9982 covered: 9540 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 56
+	With 6 reads
+	Start read: +89075d06-29eb-4054-9fcd-47d12fbc7a8c
+	At position: 5
+	leftTip: 1 rightTip: 0
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 2
+	Avg overlap len: 3284
+	Min overlap len: 2056
+	Inner reads: 0
+	Length: 36226
+[2026-12-06 07:48:32] DEBUG: Inner: 10018 covered: 9574 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 57
+	With 10 reads
+	Start read: +a2b9af8e-a04a-41ef-a058-bc3ea28d3623
+	At position: 4
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 2
+	Avg overlap len: 5750
+	Min overlap len: 3009
+	Inner reads: 0
+	Length: 55437
+[2026-12-06 07:48:32] DEBUG: Inner: 10098 covered: 9654 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 58
+	With 3 reads
+	Start read: +94219b16-e0cf-4224-83c8-da2bf1bb0985
+	At position: 3
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 4671
+	Min overlap len: 3269
+	Inner reads: 0
+	Length: 22021
+[2026-12-06 07:48:32] DEBUG: Inner: 10106 covered: 9662 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 59
+	With 1 reads
+	Start read: +95afe55e-137d-44e2-91a5-a953456121c8
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 7188
+[2026-12-06 07:48:32] DEBUG: Inner: 10110 covered: 9668 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 60
+	With 2 reads
+	Start read: +bc7f4cc3-b2c8-4203-8fa7-81d3880b37a9
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 3339
+	Min overlap len: 3339
+	Inner reads: 0
+	Length: 19040
+[2026-12-06 07:48:32] DEBUG: Inner: 10130 covered: 9686 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 61
+	With 2 reads
+	Start read: +f9ae7fd7-57d9-46ae-8d83-399e8d48eb32
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 2839
+	Min overlap len: 2839
+	Inner reads: 0
+	Length: 6470
+[2026-12-06 07:48:32] DEBUG: Inner: 10136 covered: 9690 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 62
+	With 18 reads
+	Start read: +54e85c99-3fff-44e1-918f-a43e3029ae7a
+	At position: 8
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 3
+	Avg overlap len: 6329
+	Min overlap len: 1251
+	Inner reads: 0
+	Length: 98221
+[2026-12-06 07:48:32] DEBUG: Inner: 10304 covered: 9854 total: 12442
+[2026-12-06 07:48:32] DEBUG: Discarded disjointig with 16 reads and 14 inner overlaps
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 63
+	With 2 reads
+	Start read: +0a23a62b-e991-4261-a521-3971c8ecb561
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 1
+	Mean extensions: 0
+	Avg overlap len: 1316
+	Min overlap len: 1316
+	Inner reads: 0
+	Length: 5543
+[2026-12-06 07:48:32] DEBUG: Inner: 10310 covered: 9870 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 64
+	With 5 reads
+	Start read: +b3c1f3e5-f54f-4acd-956c-5fa03ce76b48
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 4
+	Short ext: 1
+	Mean extensions: 2
+	Avg overlap len: 5645
+	Min overlap len: 1910
+	Inner reads: 0
+	Length: 16408
+[2026-12-06 07:48:32] DEBUG: Inner: 10328 covered: 9890 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 65
+	With 7 reads
+	Start read: +593f99f9-0ad2-48ad-9a1a-4c4b0efb702a
+	At position: 5
+	leftTip: 1 rightTip: 1
+	Suspicious: 3
+	Short ext: 1
+	Mean extensions: 2
+	Avg overlap len: 4310
+	Min overlap len: 1849
+	Inner reads: 0
+	Length: 41522
+[2026-12-06 07:48:32] DEBUG: Inner: 10382 covered: 9936 total: 12442
+[2026-12-06 07:48:32] DEBUG: Discarded disjointig with 8 reads and 6 inner overlaps
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 66
+	With 9 reads
+	Start read: +413f89a6-8f26-47d6-9465-577dd861e7c7
+	At position: 4
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 2
+	Avg overlap len: 4324
+	Min overlap len: 1639
+	Inner reads: 0
+	Length: 44919
+[2026-12-06 07:48:32] DEBUG: Inner: 10468 covered: 10020 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 67
+	With 6 reads
+	Start read: +e944d23c-d628-4584-9dec-1862d03516ba
+	At position: 4
+	leftTip: 1 rightTip: 1
+	Suspicious: 3
+	Short ext: 2
+	Mean extensions: 1
+	Avg overlap len: 2536
+	Min overlap len: 1620
+	Inner reads: 0
+	Length: 32047
+[2026-12-06 07:48:32] DEBUG: Inner: 10508 covered: 10058 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 68
+	With 10 reads
+	Start read: +70a3103c-a1f0-4224-bf50-30290b8faac3
+	At position: 9
+	leftTip: 0 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 2
+	Avg overlap len: 4881
+	Min overlap len: 2243
+	Inner reads: 0
+	Length: 47430
+[2026-12-06 07:48:32] DEBUG: Inner: 10582 covered: 10128 total: 12442
+[2026-12-06 07:48:32] DEBUG: Discarded disjointig with 9 reads and 7 inner overlaps
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 69
+	With 2 reads
+	Start read: +5e038f90-00f5-46bb-8bcc-e0d6fd006f87
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 3579
+	Min overlap len: 3579
+	Inner reads: 0
+	Length: 6626
+[2026-12-06 07:48:32] DEBUG: Inner: 10590 covered: 10138 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 70
+	With 6 reads
+	Start read: +db7f6da3-41d5-409c-9405-fcf2a748f228
+	At position: 6
+	leftTip: 0 rightTip: 1
+	Suspicious: 1
+	Short ext: 1
+	Mean extensions: 4
+	Avg overlap len: 6215
+	Min overlap len: 1717
+	Inner reads: 0
+	Length: 31393
+[2026-12-06 07:48:32] DEBUG: Inner: 10640 covered: 10186 total: 12442
+[2026-12-06 07:48:32] DEBUG: Discarded disjointig with 5 reads and 3 inner overlaps
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 71
+	With 8 reads
+	Start read: +5466a8b9-3389-48c5-b6d1-ad37ec4bdd71
+	At position: 4
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 2
+	Avg overlap len: 4031
+	Min overlap len: 2064
+	Inner reads: 0
+	Length: 51976
+[2026-12-06 07:48:32] DEBUG: Inner: 10748 covered: 10288 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 72
+	With 3 reads
+	Start read: +782ee63c-1d1d-4fdf-8a07-e44138b1c61d
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 3377
+	Min overlap len: 2847
+	Inner reads: 0
+	Length: 17577
+[2026-12-06 07:48:32] DEBUG: Inner: 10774 covered: 10314 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 73
+	With 2 reads
+	Start read: +03a2f996-8ed9-4c82-9ed9-0f97572f5363
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 3802
+	Min overlap len: 3802
+	Inner reads: 0
+	Length: 6899
+[2026-12-06 07:48:32] DEBUG: Inner: 10780 covered: 10318 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 74
+	With 2 reads
+	Start read: +de203ab2-c538-4137-b29f-d90c10482a17
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 2445
+	Min overlap len: 2445
+	Inner reads: 0
+	Length: 8260
+[2026-12-06 07:48:32] DEBUG: Inner: 10786 covered: 10336 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 75
+	With 3 reads
+	Start read: +2c840950-0e76-4970-ab34-86b00a3afc30
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 3179
+	Min overlap len: 1175
+	Inner reads: 0
+	Length: 9913
+[2026-12-06 07:48:32] DEBUG: Inner: 10794 covered: 10344 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 76
+	With 5 reads
+	Start read: +4506444c-347f-4beb-a3da-b6b1f88b6e3f
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 2
+	Mean extensions: 3
+	Avg overlap len: 2850
+	Min overlap len: 1709
+	Inner reads: 0
+	Length: 13681
+[2026-12-06 07:48:32] DEBUG: Inner: 10832 covered: 10380 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 77
+	With 5 reads
+	Start read: +726d77f5-0e94-4c68-962b-ffd229cbe3d4
+	At position: 3
+	leftTip: 1 rightTip: 1
+	Suspicious: 3
+	Short ext: 2
+	Mean extensions: 1
+	Avg overlap len: 4292
+	Min overlap len: 1556
+	Inner reads: 0
+	Length: 29494
+[2026-12-06 07:48:32] DEBUG: Inner: 10862 covered: 10416 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 78
+	With 3 reads
+	Start read: +f43431a4-ea27-47ec-a605-ee04d20faa8d
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 4957
+	Min overlap len: 2317
+	Inner reads: 0
+	Length: 13423
+[2026-12-06 07:48:32] DEBUG: Inner: 10888 covered: 10448 total: 12442
+[2026-12-06 07:48:32] DEBUG: Discarded disjointig with 6 reads and 2 inner overlaps
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 79
+	With 4 reads
+	Start read: +832ec768-5a66-4b1a-a25a-97007a6413fd
+	At position: 1
+	leftTip: 1 rightTip: 0
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 2
+	Avg overlap len: 5255
+	Min overlap len: 3046
+	Inner reads: 0
+	Length: 34549
+[2026-12-06 07:48:32] DEBUG: Inner: 10910 covered: 10466 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 80
+	With 1 reads
+	Start read: +eb1a8657-03ff-4b31-bb67-51207e9f0437
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 8024
+[2026-12-06 07:48:32] DEBUG: Inner: 10920 covered: 10480 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 81
+	With 1 reads
+	Start read: +3960fac6-0d98-4706-9621-44efc19d1450
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 2819
+[2026-12-06 07:48:32] DEBUG: Inner: 10926 covered: 10484 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 82
+	With 3 reads
+	Start read: +d942197c-b730-415f-b892-93f3dc63b64f
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 2
+	Avg overlap len: 7503
+	Min overlap len: 3036
+	Inner reads: 0
+	Length: 15618
+[2026-12-06 07:48:32] DEBUG: Inner: 10938 covered: 10494 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 83
+	With 3 reads
+	Start read: +868d3ae4-5331-4b83-8da1-4816418be3e4
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 4904
+	Min overlap len: 3632
+	Inner reads: 0
+	Length: 10538
+[2026-12-06 07:48:32] DEBUG: Inner: 10946 covered: 10504 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 84
+	With 6 reads
+	Start read: +7af63013-f416-4700-b934-b8e0ab27aea6
+	At position: 4
+	leftTip: 0 rightTip: 0
+	Suspicious: 2
+	Short ext: 2
+	Mean extensions: 2
+	Avg overlap len: 5138
+	Min overlap len: 1159
+	Inner reads: 0
+	Length: 39182
+[2026-12-06 07:48:32] DEBUG: Inner: 10970 covered: 10518 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 85
+	With 5 reads
+	Start read: +748bfa59-495c-41a3-aaa5-efdaab55cb34
+	At position: 5
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 5876
+	Min overlap len: 1064
+	Inner reads: 0
+	Length: 29882
+[2026-12-06 07:48:32] DEBUG: Inner: 11006 covered: 10560 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 86
+	With 1 reads
+	Start read: +13343d72-ebd5-4a4a-afba-11183a92386b
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 5098
+[2026-12-06 07:48:32] DEBUG: Inner: 11010 covered: 10564 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 87
+	With 7 reads
+	Start read: +b3085485-1a83-4c6d-885d-f7dd98d4b87e
+	At position: 6
+	leftTip: 1 rightTip: 1
+	Suspicious: 4
+	Short ext: 2
+	Mean extensions: 2
+	Avg overlap len: 2980
+	Min overlap len: 1333
+	Inner reads: 0
+	Length: 34915
+[2026-12-06 07:48:32] DEBUG: Inner: 11048 covered: 10608 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 88
+	With 4 reads
+	Start read: +5383ba7f-a56e-4855-921c-6e69121ed4a7
+	At position: 4
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 4605
+	Min overlap len: 3852
+	Inner reads: 0
+	Length: 43508
+[2026-12-06 07:48:32] DEBUG: Inner: 11062 covered: 10620 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 89
+	With 3 reads
+	Start read: +69825f01-f253-49b0-8854-b092cc194e27
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 3958
+	Min overlap len: 2800
+	Inner reads: 0
+	Length: 9123
+[2026-12-06 07:48:32] DEBUG: Inner: 11068 covered: 10626 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 90
+	With 2 reads
+	Start read: +dd66afa8-3510-400a-8a6a-1862c4d00665
+	At position: 1
+	leftTip: 1 rightTip: 0
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 3835
+	Min overlap len: 3835
+	Inner reads: 0
+	Length: 15525
+[2026-12-06 07:48:32] DEBUG: Inner: 11068 covered: 10630 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 91
+	With 10 reads
+	Start read: +3536b00a-b5ba-4288-a5bd-ffa0b96e06cb
+	At position: 8
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 2944
+	Min overlap len: 2099
+	Inner reads: 0
+	Length: 30798
+[2026-12-06 07:48:32] DEBUG: Inner: 11118 covered: 10682 total: 12442
+[2026-12-06 07:48:32] DEBUG: Assembled disjointig 92
+	With 4 reads
+	Start read: +5e005ae3-e2ef-42e1-81bd-df755a3a25dc
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 3
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 3145
+	Min overlap len: 2264
+	Inner reads: 0
+	Length: 14052
+[2026-12-06 07:48:32] DEBUG: Inner: 11134 covered: 10696 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 93
+	With 2 reads
+	Start read: +7646d2bd-13f4-4707-88b5-8c0368056330
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 6245
+	Min overlap len: 6245
+	Inner reads: 0
+	Length: 10004
+[2026-12-06 07:48:33] DEBUG: Inner: 11140 covered: 10700 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 94
+	With 4 reads
+	Start read: +de45f131-68db-4439-bc08-b6fa49467a11
+	At position: 4
+	leftTip: 0 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 2
+	Avg overlap len: 3573
+	Min overlap len: 2994
+	Inner reads: 0
+	Length: 12982
+[2026-12-06 07:48:33] DEBUG: Inner: 11154 covered: 10710 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 95
+	With 3 reads
+	Start read: +80a477c7-4d97-4091-bc25-b53112d16993
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 9304
+	Min overlap len: 3002
+	Inner reads: 0
+	Length: 19084
+[2026-12-06 07:48:33] DEBUG: Inner: 11168 covered: 10728 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 96
+	With 2 reads
+	Start read: +0d9c8cea-eca0-40c2-86ab-7f973324ac68
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 4093
+	Min overlap len: 4093
+	Inner reads: 0
+	Length: 13342
+[2026-12-06 07:48:33] DEBUG: Inner: 11176 covered: 10738 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 97
+	With 4 reads
+	Start read: +fb023bf4-e81f-47b6-8d43-7b9b4d65136a
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 5417
+	Min overlap len: 2471
+	Inner reads: 0
+	Length: 17626
+[2026-12-06 07:48:33] DEBUG: Inner: 11188 covered: 10760 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 98
+	With 2 reads
+	Start read: +297f7902-3de3-4e1f-ab5c-f5ef9089baa7
+	At position: 2
+	leftTip: 0 rightTip: 1
+	Suspicious: 1
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 1383
+	Min overlap len: 1383
+	Inner reads: 0
+	Length: 9477
+[2026-12-06 07:48:33] DEBUG: Inner: 11194 covered: 10774 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 99
+	With 1 reads
+	Start read: +e00b8707-8601-4df1-9043-1acdbbcfb76c
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 8432
+[2026-12-06 07:48:33] DEBUG: Inner: 11200 covered: 10778 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 100
+	With 6 reads
+	Start read: +520063d0-029c-4fa6-9991-eaf229fb9311
+	At position: 3
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 2489
+	Min overlap len: 1689
+	Inner reads: 0
+	Length: 19618
+[2026-12-06 07:48:33] DEBUG: Inner: 11218 covered: 10798 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 101
+	With 4 reads
+	Start read: +c4712db7-577f-41e6-b24a-705cb0b3abf7
+	At position: 2
+	leftTip: 1 rightTip: 0
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 2315
+	Min overlap len: 2191
+	Inner reads: 0
+	Length: 9661
+[2026-12-06 07:48:33] DEBUG: Inner: 11232 covered: 10806 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 102
+	With 2 reads
+	Start read: +d94e7260-1433-4fd7-a12d-5b9d89226696
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 2357
+	Min overlap len: 2357
+	Inner reads: 0
+	Length: 5364
+[2026-12-06 07:48:33] DEBUG: Inner: 11236 covered: 10816 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 103
+	With 5 reads
+	Start read: +7dc59618-9826-4733-8fc1-70a4d9342df5
+	At position: 4
+	leftTip: 1 rightTip: 1
+	Suspicious: 4
+	Short ext: 3
+	Mean extensions: 1
+	Avg overlap len: 1468
+	Min overlap len: 1170
+	Inner reads: 0
+	Length: 11037
+[2026-12-06 07:48:33] DEBUG: Inner: 11254 covered: 10830 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 104
+	With 3 reads
+	Start read: +fd89955f-ee50-44f9-a67c-e8725ce5dba8
+	At position: 3
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 5344
+	Min overlap len: 1695
+	Inner reads: 0
+	Length: 11922
+[2026-12-06 07:48:33] DEBUG: Inner: 11280 covered: 10852 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 105
+	With 3 reads
+	Start read: +97ea18e5-9e91-4afa-b449-f087b1515797
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 6711
+	Min overlap len: 2192
+	Inner reads: 0
+	Length: 18383
+[2026-12-06 07:48:33] DEBUG: Inner: 11286 covered: 10856 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 106
+	With 1 reads
+	Start read: +e7e75800-19d7-42a9-a7bf-bff0e72a07df
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 2638
+[2026-12-06 07:48:33] DEBUG: Inner: 11290 covered: 10856 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 107
+	With 2 reads
+	Start read: +f43e3a5a-e549-466c-84f1-78702c2e82c0
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 3418
+	Min overlap len: 3418
+	Inner reads: 0
+	Length: 6340
+[2026-12-06 07:48:33] DEBUG: Inner: 11296 covered: 10866 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 108
+	With 3 reads
+	Start read: +52a441ba-d277-4aa2-b62b-f6f5f844657e
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 7111
+	Min overlap len: 2688
+	Inner reads: 0
+	Length: 12458
+[2026-12-06 07:48:33] DEBUG: Inner: 11308 covered: 10878 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 109
+	With 1 reads
+	Start read: +a1068574-4f02-41cc-9ffd-6a16b6fb68c5
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 2884
+[2026-12-06 07:48:33] DEBUG: Inner: 11314 covered: 10882 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 110
+	With 2 reads
+	Start read: +6b9dc4fb-a9e3-4cab-b80c-89ddf86faf80
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 3545
+	Min overlap len: 3545
+	Inner reads: 0
+	Length: 10934
+[2026-12-06 07:48:33] DEBUG: Inner: 11324 covered: 10890 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 111
+	With 2 reads
+	Start read: +274a20f7-b2c0-4858-8595-4bc176a10b69
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 4234
+	Min overlap len: 4234
+	Inner reads: 0
+	Length: 8921
+[2026-12-06 07:48:33] DEBUG: Inner: 11330 covered: 10901 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 112
+	With 2 reads
+	Start read: +c2a6c911-1359-4914-8363-1d041e22fab8
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 3859
+	Min overlap len: 3859
+	Inner reads: 0
+	Length: 13434
+[2026-12-06 07:48:33] DEBUG: Inner: 11336 covered: 10908 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 113
+	With 1 reads
+	Start read: +2baffe92-5d9f-4e36-b386-1a99e570c0f1
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 3711
+[2026-12-06 07:48:33] DEBUG: Inner: 11340 covered: 10956 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 114
+	With 4 reads
+	Start read: +f2cf2e44-0add-445a-9472-f02eb8026fce
+	At position: 4
+	leftTip: 0 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 3603
+	Min overlap len: 2178
+	Inner reads: 0
+	Length: 15711
+[2026-12-06 07:48:33] DEBUG: Inner: 11346 covered: 10960 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 115
+	With 3 reads
+	Start read: +68f26b72-80c7-4dea-b824-b9004049367a
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 5213
+	Min overlap len: 1089
+	Inner reads: 0
+	Length: 13542
+[2026-12-06 07:48:33] DEBUG: Inner: 11352 covered: 10974 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 116
+	With 2 reads
+	Start read: +0154046c-6a26-478e-8b07-8d5c92e6e938
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 2362
+	Min overlap len: 2362
+	Inner reads: 0
+	Length: 4589
+[2026-12-06 07:48:33] DEBUG: Inner: 11358 covered: 10974 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 117
+	With 3 reads
+	Start read: +25a5763b-cf01-45b5-8dcf-06b806f21a6d
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 2997
+	Min overlap len: 1352
+	Inner reads: 0
+	Length: 12170
+[2026-12-06 07:48:33] DEBUG: Inner: 11366 covered: 10988 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 118
+	With 2 reads
+	Start read: +1cda3420-72fe-43b8-87d9-09a08b0e91fe
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 7790
+	Min overlap len: 7790
+	Inner reads: 0
+	Length: 26679
+[2026-12-06 07:48:33] DEBUG: Inner: 11374 covered: 10996 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 119
+	With 4 reads
+	Start read: +677f7f80-32c5-4c02-8bf3-5cbac61a9b4b
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 2816
+	Min overlap len: 1610
+	Inner reads: 0
+	Length: 14155
+[2026-12-06 07:48:33] DEBUG: Inner: 11394 covered: 11014 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 120
+	With 1 reads
+	Start read: +c9faa2b7-0ca1-41ba-86d7-8e5ad0dc8565
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 4067
+[2026-12-06 07:48:33] DEBUG: Inner: 11398 covered: 11020 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 121
+	With 3 reads
+	Start read: +3ff77e6c-2219-49d7-9e89-5cbdca8750b7
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 2892
+	Min overlap len: 2770
+	Inner reads: 0
+	Length: 14299
+[2026-12-06 07:48:33] DEBUG: Inner: 11406 covered: 11034 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 122
+	With 2 reads
+	Start read: +50032753-c436-4b05-848d-79abba6083e4
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 2206
+	Min overlap len: 2206
+	Inner reads: 0
+	Length: 5664
+[2026-12-06 07:48:33] DEBUG: Inner: 11414 covered: 11054 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 123
+	With 4 reads
+	Start read: +863be089-8077-4036-a6db-4cd469a8e79c
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 2712
+	Min overlap len: 1232
+	Inner reads: 0
+	Length: 29796
+[2026-12-06 07:48:33] DEBUG: Inner: 11426 covered: 11070 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 124
+	With 1 reads
+	Start read: +9dcfd72e-8666-4416-a941-0d6008344045
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 3070
+[2026-12-06 07:48:33] DEBUG: Inner: 11430 covered: 11086 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 125
+	With 2 reads
+	Start read: +c8b6bd39-1c82-45e7-932d-db7a3f70749e
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 2966
+	Min overlap len: 2966
+	Inner reads: 0
+	Length: 6638
+[2026-12-06 07:48:33] DEBUG: Inner: 11434 covered: 11092 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 126
+	With 1 reads
+	Start read: +a180706f-aba7-4361-baf8-da302746d74e
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 5899
+[2026-12-06 07:48:33] DEBUG: Inner: 11438 covered: 11102 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 127
+	With 2 reads
+	Start read: +f7d0e260-c635-4932-bbd2-197d7c97fabb
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 2182
+	Min overlap len: 2182
+	Inner reads: 0
+	Length: 7273
+[2026-12-06 07:48:33] DEBUG: Inner: 11444 covered: 11110 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 128
+	With 4 reads
+	Start read: +55dc2617-36e3-4f26-b0dd-897397df443b
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 3
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 3292
+	Min overlap len: 1371
+	Inner reads: 0
+	Length: 19099
+[2026-12-06 07:48:33] DEBUG: Inner: 11456 covered: 11120 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 129
+	With 1 reads
+	Start read: +f24c5ab6-29ea-41e6-8889-589e8b4807d8
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 2339
+[2026-12-06 07:48:33] DEBUG: Inner: 11460 covered: 11126 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 130
+	With 3 reads
+	Start read: +2fb17974-9800-4b43-85dd-14e3051425f2
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 3947
+	Min overlap len: 1912
+	Inner reads: 0
+	Length: 11393
+[2026-12-06 07:48:33] DEBUG: Inner: 11468 covered: 11132 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 131
+	With 2 reads
+	Start read: +7733dfce-c7a4-47a4-9108-4f53b7f861be
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 3121
+	Min overlap len: 3121
+	Inner reads: 0
+	Length: 7568
+[2026-12-06 07:48:33] DEBUG: Inner: 11476 covered: 11142 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 132
+	With 2 reads
+	Start read: +e4b643c7-d71a-4bb0-9a2e-a2375afae842
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 5013
+	Min overlap len: 5013
+	Inner reads: 0
+	Length: 7305
+[2026-12-06 07:48:33] DEBUG: Inner: 11482 covered: 11154 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 133
+	With 2 reads
+	Start read: +6f947ea7-d37d-4d17-93b4-b83ec48d4621
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 2841
+	Min overlap len: 2841
+	Inner reads: 0
+	Length: 7797
+[2026-12-06 07:48:33] DEBUG: Inner: 11488 covered: 11168 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 134
+	With 2 reads
+	Start read: +4c3282df-48f0-4cc1-bd28-7e132cd43059
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 3724
+	Min overlap len: 3724
+	Inner reads: 0
+	Length: 6467
+[2026-12-06 07:48:33] DEBUG: Inner: 11494 covered: 11174 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 135
+	With 1 reads
+	Start read: +cd3fdac9-c9a0-4e20-bb6d-721726f48764
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 3455
+[2026-12-06 07:48:33] DEBUG: Inner: 11500 covered: 11186 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 136
+	With 3 reads
+	Start read: +c0c2a9b6-8dba-4521-b428-893eb51e0dbb
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 2711
+	Min overlap len: 1861
+	Inner reads: 0
+	Length: 15781
+[2026-12-06 07:48:33] DEBUG: Inner: 11508 covered: 11200 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 137
+	With 1 reads
+	Start read: +3f650182-fa09-4a42-988f-c1b224501918
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 2325
+[2026-12-06 07:48:33] DEBUG: Inner: 11512 covered: 11208 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 138
+	With 2 reads
+	Start read: +f7cfdae6-559a-491c-9731-54bd72d08b4b
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 2705
+	Min overlap len: 2705
+	Inner reads: 0
+	Length: 8671
+[2026-12-06 07:48:33] DEBUG: Inner: 11516 covered: 11214 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 139
+	With 2 reads
+	Start read: +7106dc25-b307-48a1-b793-1d5e414260b7
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 11343
+	Min overlap len: 11343
+	Inner reads: 0
+	Length: 22996
+[2026-12-06 07:48:33] DEBUG: Inner: 11522 covered: 11224 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 140
+	With 1 reads
+	Start read: +274e0b8e-1167-41dd-8556-9fd962da6f18
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 2338
+[2026-12-06 07:48:33] DEBUG: Inner: 11526 covered: 11226 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 141
+	With 2 reads
+	Start read: +760df60e-efa0-4bb6-a0c3-ae3fafa2a278
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 3017
+	Min overlap len: 3017
+	Inner reads: 0
+	Length: 9098
+[2026-12-06 07:48:33] DEBUG: Inner: 11530 covered: 11230 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 142
+	With 1 reads
+	Start read: +587046aa-e7e5-4089-be10-76d978a2257c
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 6780
+[2026-12-06 07:48:33] DEBUG: Inner: 11534 covered: 11246 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 143
+	With 2 reads
+	Start read: +6a01588b-39f3-43d7-8cae-4046e70bcf1a
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 3974
+	Min overlap len: 3974
+	Inner reads: 0
+	Length: 9229
+[2026-12-06 07:48:33] DEBUG: Inner: 11540 covered: 11254 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 144
+	With 2 reads
+	Start read: +8aa1f919-bf7b-4a3c-8ba5-99fb5e241568
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 3696
+	Min overlap len: 3696
+	Inner reads: 0
+	Length: 6286
+[2026-12-06 07:48:33] DEBUG: Inner: 11544 covered: 11256 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 145
+	With 2 reads
+	Start read: +098d5130-5e50-409b-a788-e88d6c37c6d3
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 2040
+	Min overlap len: 2040
+	Inner reads: 0
+	Length: 12208
+[2026-12-06 07:48:33] DEBUG: Inner: 11550 covered: 11260 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 146
+	With 3 reads
+	Start read: +5e81c9cd-4ef5-4e92-bbc5-4c5833f73786
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 9547
+	Min overlap len: 8565
+	Inner reads: 0
+	Length: 13391
+[2026-12-06 07:48:33] DEBUG: Inner: 11558 covered: 11268 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 147
+	With 3 reads
+	Start read: +2bcdbf34-676f-4934-ba20-77765fc4383c
+	At position: 3
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 7065
+	Min overlap len: 1824
+	Inner reads: 0
+	Length: 19154
+[2026-12-06 07:48:33] DEBUG: Inner: 11568 covered: 11278 total: 12442
+[2026-12-06 07:48:33] DEBUG: Discarded disjointig with 4 reads and 2 inner overlaps
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 148
+	With 3 reads
+	Start read: +630cbfc3-1ee3-4767-bcd2-4fe4b4089dac
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 5279
+	Min overlap len: 1589
+	Inner reads: 0
+	Length: 17651
+[2026-12-06 07:48:33] DEBUG: Inner: 11576 covered: 11296 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 149
+	With 2 reads
+	Start read: +5203cf23-91bb-47e9-8ee4-1759ff71da7f
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 2697
+	Min overlap len: 2697
+	Inner reads: 0
+	Length: 7791
+[2026-12-06 07:48:33] DEBUG: Inner: 11580 covered: 11300 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 150
+	With 2 reads
+	Start read: +a0520835-5dc8-4980-918d-3ec7a8ade703
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 3233
+	Min overlap len: 3233
+	Inner reads: 0
+	Length: 5270
+[2026-12-06 07:48:33] DEBUG: Inner: 11588 covered: 11314 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 151
+	With 3 reads
+	Start read: +9f251d8e-31b1-4f32-b501-9a8daa818442
+	At position: 2
+	leftTip: 0 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 2000
+	Min overlap len: 1889
+	Inner reads: 0
+	Length: 7154
+[2026-12-06 07:48:33] DEBUG: Inner: 11592 covered: 11328 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 152
+	With 1 reads
+	Start read: +d2f122f8-28b4-46a8-915e-2eeb3cf6126c
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 2377
+[2026-12-06 07:48:33] DEBUG: Inner: 11596 covered: 11332 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 153
+	With 1 reads
+	Start read: +c06c063a-c259-40c6-a283-91a553a51e64
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 3912
+[2026-12-06 07:48:33] DEBUG: Inner: 11600 covered: 11336 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 154
+	With 1 reads
+	Start read: +38998f41-9214-42a8-a7ff-dd1fbaee9a12
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 2508
+[2026-12-06 07:48:33] DEBUG: Inner: 11604 covered: 11352 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 155
+	With 2 reads
+	Start read: +bab82827-de13-4b34-87e1-6fc70eee11fe
+	At position: 1
+	leftTip: 1 rightTip: 0
+	Suspicious: 1
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 1791
+	Min overlap len: 1791
+	Inner reads: 0
+	Length: 7441
+[2026-12-06 07:48:33] DEBUG: Inner: 11608 covered: 11358 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 156
+	With 3 reads
+	Start read: +2bc342ba-64a7-47b1-b35f-a5b9cebfdaf0
+	At position: 1
+	leftTip: 1 rightTip: 0
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 2
+	Avg overlap len: 5927
+	Min overlap len: 2210
+	Inner reads: 0
+	Length: 25674
+[2026-12-06 07:48:33] DEBUG: Inner: 11620 covered: 11368 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 157
+	With 2 reads
+	Start read: +7fb695d5-bd85-4b87-a48c-fa7a2f0e1a21
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 4602
+	Min overlap len: 4602
+	Inner reads: 0
+	Length: 9684
+[2026-12-06 07:48:33] DEBUG: Inner: 11630 covered: 11376 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 158
+	With 2 reads
+	Start read: +5c2abb40-1de7-4707-87b6-b0dc13674594
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 2191
+	Min overlap len: 2191
+	Inner reads: 0
+	Length: 5403
+[2026-12-06 07:48:33] DEBUG: Inner: 11634 covered: 11382 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 159
+	With 2 reads
+	Start read: +ffd28da4-8779-44b5-aa91-da68d4e45e70
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 2829
+	Min overlap len: 2829
+	Inner reads: 0
+	Length: 4916
+[2026-12-06 07:48:33] DEBUG: Inner: 11638 covered: 11388 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 160
+	With 4 reads
+	Start read: +6aee7bfa-63ae-4180-9a6d-0ad235a1a931
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 3
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 3315
+	Min overlap len: 1192
+	Inner reads: 0
+	Length: 19169
+[2026-12-06 07:48:33] DEBUG: Inner: 11646 covered: 11392 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 161
+	With 5 reads
+	Start read: +df5bcb77-2309-4e0b-b40b-84f65b4b4cfe
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 4
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 4625
+	Min overlap len: 1530
+	Inner reads: 0
+	Length: 34001
+[2026-12-06 07:48:33] DEBUG: Inner: 11660 covered: 11404 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 162
+	With 2 reads
+	Start read: +bc79328f-4708-4a28-b4ee-62258af7f07b
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 2840
+	Min overlap len: 2840
+	Inner reads: 0
+	Length: 4939
+[2026-12-06 07:48:33] DEBUG: Inner: 11664 covered: 11410 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 163
+	With 2 reads
+	Start read: +1bd9c613-5e33-40d3-b042-91dedfded22f
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 1
+	Mean extensions: 0
+	Avg overlap len: 1200
+	Min overlap len: 1200
+	Inner reads: 0
+	Length: 6312
+[2026-12-06 07:48:33] DEBUG: Inner: 11670 covered: 11418 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 164
+	With 2 reads
+	Start read: +a04a57d6-e48f-4ab3-a413-da445b985780
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 4352
+	Min overlap len: 4352
+	Inner reads: 0
+	Length: 7106
+[2026-12-06 07:48:33] DEBUG: Inner: 11674 covered: 11422 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 165
+	With 2 reads
+	Start read: +5f57b1b4-c34b-455e-af53-2730f59b3b4b
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 3172
+	Min overlap len: 3172
+	Inner reads: 0
+	Length: 5644
+[2026-12-06 07:48:33] DEBUG: Inner: 11678 covered: 11440 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 166
+	With 4 reads
+	Start read: +9f901a59-5866-45af-9050-d0cda2934f3b
+	At position: 3
+	leftTip: 1 rightTip: 1
+	Suspicious: 3
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 2919
+	Min overlap len: 1040
+	Inner reads: 0
+	Length: 18223
+[2026-12-06 07:48:33] DEBUG: Inner: 11690 covered: 11448 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 167
+	With 1 reads
+	Start read: +2c0fa97e-fdef-4328-9be6-8ef7ddfa5f4a
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 2497
+[2026-12-06 07:48:33] DEBUG: Inner: 11694 covered: 11456 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 168
+	With 2 reads
+	Start read: +59ccefe4-1f7f-4b8a-8ebb-fe10baa33e14
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 3606
+	Min overlap len: 3606
+	Inner reads: 0
+	Length: 5268
+[2026-12-06 07:48:33] DEBUG: Inner: 11700 covered: 11460 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 169
+	With 1 reads
+	Start read: +570b7fbf-3fba-4abc-a404-b1207f921cd9
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 7247
+[2026-12-06 07:48:33] DEBUG: Inner: 11704 covered: 11490 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 170
+	With 4 reads
+	Start read: +d76652f1-9c69-4faf-ad3b-00baae853d1d
+	At position: 3
+	leftTip: 0 rightTip: 1
+	Suspicious: 3
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 2392
+	Min overlap len: 1434
+	Inner reads: 0
+	Length: 13212
+[2026-12-06 07:48:33] DEBUG: Inner: 11712 covered: 11530 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 171
+	With 2 reads
+	Start read: +4e6c923b-0950-4f55-9a9e-e4316719a7f9
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 3441
+	Min overlap len: 3441
+	Inner reads: 0
+	Length: 7910
+[2026-12-06 07:48:33] DEBUG: Inner: 11716 covered: 11534 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 172
+	With 2 reads
+	Start read: +5bb174b3-30d2-4012-aa16-b2f9878f6817
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 3604
+	Min overlap len: 3604
+	Inner reads: 0
+	Length: 5336
+[2026-12-06 07:48:33] DEBUG: Inner: 11720 covered: 11536 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 173
+	With 1 reads
+	Start read: +56570d52-2a9a-4d11-9502-d6bd3506cacd
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 2587
+[2026-12-06 07:48:33] DEBUG: Inner: 11724 covered: 11564 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 174
+	With 1 reads
+	Start read: +6c9e34eb-896b-4c5d-8097-4e51c376b4a8
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 3073
+[2026-12-06 07:48:33] DEBUG: Inner: 11724 covered: 11566 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 175
+	With 1 reads
+	Start read: +b9e2e846-00d3-4d88-ba6e-a5f9cc42f49f
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 3405
+[2026-12-06 07:48:33] DEBUG: Inner: 11728 covered: 11594 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 176
+	With 2 reads
+	Start read: +07c23297-4ec0-4335-9b6c-10ed5e92a9b4
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 4801
+	Min overlap len: 4801
+	Inner reads: 0
+	Length: 9256
+[2026-12-06 07:48:33] DEBUG: Inner: 11732 covered: 11602 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 177
+	With 3 reads
+	Start read: +f12c86b9-6544-4ceb-aca6-dc1cc756bfaf
+	At position: 3
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 3905
+	Min overlap len: 3493
+	Inner reads: 0
+	Length: 8688
+[2026-12-06 07:48:33] DEBUG: Inner: 11738 covered: 11616 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 178
+	With 3 reads
+	Start read: +283ede77-90a8-4967-b233-503b7e27fbe0
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 0
+	Mean extensions: 1
+	Avg overlap len: 3835
+	Min overlap len: 3692
+	Inner reads: 0
+	Length: 12227
+[2026-12-06 07:48:33] DEBUG: Inner: 11744 covered: 11628 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 179
+	With 2 reads
+	Start read: +27a30731-35da-418d-b774-390ae384aff6
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 2760
+	Min overlap len: 2760
+	Inner reads: 0
+	Length: 7514
+[2026-12-06 07:48:33] DEBUG: Inner: 11748 covered: 11638 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 180
+	With 1 reads
+	Start read: +a312cce1-163b-4a7e-9c46-b42edc8a7458
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 8201
+[2026-12-06 07:48:33] DEBUG: Inner: 11750 covered: 11640 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 181
+	With 3 reads
+	Start read: +86f8637c-e7e2-4cde-bd25-c43b961f44d4
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 2
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 4954
+	Min overlap len: 1267
+	Inner reads: 0
+	Length: 16937
+[2026-12-06 07:48:33] DEBUG: Inner: 11758 covered: 11652 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 182
+	With 2 reads
+	Start read: +15d03bab-afdb-42b1-9842-e32fec9546ab
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 1
+	Mean extensions: 0
+	Avg overlap len: 1843
+	Min overlap len: 1843
+	Inner reads: 0
+	Length: 5214
+[2026-12-06 07:48:33] DEBUG: Inner: 11762 covered: 11664 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 183
+	With 2 reads
+	Start read: +403ce86e-960f-4e79-8bbc-813d75bb6dc8
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 2425
+	Min overlap len: 2425
+	Inner reads: 0
+	Length: 6521
+[2026-12-06 07:48:33] DEBUG: Inner: 11766 covered: 11672 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 184
+	With 5 reads
+	Start read: +afdd0e42-dadc-4387-888e-e4bb16db3101
+	At position: 3
+	leftTip: 1 rightTip: 0
+	Suspicious: 4
+	Short ext: 1
+	Mean extensions: 1
+	Avg overlap len: 3282
+	Min overlap len: 1968
+	Inner reads: 0
+	Length: 36483
+[2026-12-06 07:48:33] DEBUG: Inner: 11776 covered: 11692 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 185
+	With 1 reads
+	Start read: +0e507769-e90e-45f3-9f65-060cf4cf2746
+	At position: 1
+	leftTip: 1 rightTip: 1
+	Suspicious: 0
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 0
+	Min overlap len: 0
+	Inner reads: 0
+	Length: 5151
+[2026-12-06 07:48:33] DEBUG: Inner: 11778 covered: 11696 total: 12442
+[2026-12-06 07:48:33] DEBUG: Assembled disjointig 186
+	With 2 reads
+	Start read: +d8e82208-2124-4d8a-8471-ad8d363413ca
+	At position: 2
+	leftTip: 1 rightTip: 1
+	Suspicious: 1
+	Short ext: 0
+	Mean extensions: 0
+	Avg overlap len: 3014
+	Min overlap len: 3014
+	Inner reads: 0
+	Length: 11594
+[2026-12-06 07:48:33] DEBUG: Inner: 11782 covered: 11734 total: 12442
+[2026-12-06 07:48:33] INFO: Assembled 186 disjointigs
+[2026-12-06 07:48:33] INFO: Generating sequence
+[2026-12-06 07:48:34] DEBUG: Building positional index
+[2026-12-06 07:48:34] DEBUG: Total sequence: 6364291 bp
+[2026-12-06 07:48:36] DEBUG: Mean k-mer frequency: 1.0236
+[2026-12-06 07:48:36] DEBUG: Repetitive k-mer frequency: 102
+[2026-12-06 07:48:36] DEBUG: Filtered 1197 repetitive k-mers (0.000188174)
+[2026-12-06 07:48:37] DEBUG: Sorting k-mer index
+[2026-12-06 07:48:37] DEBUG: Selected k-mers: 6214448
+[2026-12-06 07:48:37] DEBUG: K-mer index size: 6359932
+[2026-12-06 07:48:37] DEBUG: Mean k-mer frequency: 1.02341
+[2026-12-06 07:48:37] DEBUG: Minimizer rate: 1.00069
+[2026-12-06 07:48:37] INFO: Filtering contained disjointigs
+[2026-12-06 07:48:39] DEBUG: Computing transitive closure for overlaps
+[2026-12-06 07:48:39] DEBUG: Found 188 overlaps
+[2026-12-06 07:48:39] DEBUG: Left 80 overlaps after filtering
+[2026-12-06 07:48:39] INFO: Contained seqs: 2
+[2026-12-06 07:48:39] DEBUG: Writing FASTA
+[2026-12-06 07:48:39] DEBUG: Peak RAM usage: 8 Gb
+-----------End assembly log------------
+[2026-12-06 07:48:39] root: DEBUG: Disjointigs length: 6346232, N50: 98162
+[2026-12-06 07:48:39] root: INFO: >>>STAGE: consensus
+[2026-12-06 07:48:39] root: INFO: Running Minimap2
+[2026-12-06 07:48:47] root: INFO: Computing consensus
+[2026-12-06 07:49:03] root: INFO: Alignment error rate: 0.157727
+[2026-12-06 07:49:03] root: INFO: >>>STAGE: repeat
+[2026-12-06 07:49:03] root: INFO: Building and resolving repeat graph
+[2026-12-06 07:49:03] root: DEBUG: -----Begin repeat analyser log------
+[2026-12-06 07:49:03] root: DEBUG: Running: flye-modules repeat --disjointigs /home/jd168902/mb5370-workshops/flye_genome/amtp4/10-consensus/consensus.fasta --reads /home/jd168902/mb5370-workshops/flye_genome/amtp4.fastq --out-dir /home/jd168902/mb5370-workshops/flye_genome/amtp4/20-repeat --config /opt/Flye-2.9.6/flye/config/bin_cfg/asm_raw_reads.cfg --log /home/jd168902/mb5370-workshops/flye_genome/amtp4/flye.log --threads 4 --min-ovlp 2000
+[2026-12-06 07:49:03] DEBUG: Build date: Oct 25 2026 06:37:21
+[2026-12-06 07:49:03] DEBUG: Total RAM: 31 Gb
+[2026-12-06 07:49:03] DEBUG: Available RAM: 29 Gb
+[2026-12-06 07:49:03] DEBUG: Total CPUs: 16
+[2026-12-06 07:49:03] DEBUG: Loading /opt/Flye-2.9.6/flye/config/bin_cfg/asm_raw_reads.cfg
+[2026-12-06 07:49:03] DEBUG: Loading /opt/Flye-2.9.6/flye/config/bin_cfg/asm_defaults.cfg
+[2026-12-06 07:49:03] DEBUG: 	big_genome_threshold=29000000
+[2026-12-06 07:49:03] DEBUG: 	meta_read_filter_kmer_freq=100
+[2026-12-06 07:49:03] DEBUG: 	chain_large_gap_penalty=2
+[2026-12-06 07:49:03] DEBUG: 	chain_small_gap_penalty=0.5
+[2026-12-06 07:49:03] DEBUG: 	chain_gap_jump_threshold=100
+[2026-12-06 07:49:03] DEBUG: 	max_jump_gap=500
+[2026-12-06 07:49:03] DEBUG: 	max_coverage_drop_rate=5
+[2026-12-06 07:49:03] DEBUG: 	max_extensions_drop_rate=5
+[2026-12-06 07:49:03] DEBUG: 	chimera_window=100
+[2026-12-06 07:49:03] DEBUG: 	chimera_overhang=1000
+[2026-12-06 07:49:03] DEBUG: 	min_reads_in_disjointig=4
+[2026-12-06 07:49:03] DEBUG: 	max_inner_reads=10
+[2026-12-06 07:49:03] DEBUG: 	max_inner_fraction=0.25
+[2026-12-06 07:49:03] DEBUG: 	aggressive_dup_filter=1
+[2026-12-06 07:49:03] DEBUG: 	max_separation=500
+[2026-12-06 07:49:03] DEBUG: 	unique_edge_length=50000
+[2026-12-06 07:49:03] DEBUG: 	min_repeat_res_support=0.51
+[2026-12-06 07:49:03] DEBUG: 	out_paths_ratio=5
+[2026-12-06 07:49:03] DEBUG: 	graph_cov_drop_rate=5
+[2026-12-06 07:49:03] DEBUG: 	coverage_estimate_window=100
+[2026-12-06 07:49:03] DEBUG: 	max_bubble_length=50000
+[2026-12-06 07:49:03] DEBUG: 	loop_coverage_rate=1.5
+[2026-12-06 07:49:03] DEBUG: 	repeat_edge_cov_mult=1.75
+[2026-12-06 07:49:03] DEBUG: 	weak_detach_rate=5
+[2026-12-06 07:49:03] DEBUG: 	tip_coverage_rate=2
+[2026-12-06 07:49:03] DEBUG: 	tip_length_rate=2
+[2026-12-06 07:49:03] DEBUG: 	output_gfa_before_rr=1
+[2026-12-06 07:49:03] DEBUG: 	remove_alt_edges=0
+[2026-12-06 07:49:03] DEBUG: 	low_cutoff_warning=1
+[2026-12-06 07:49:03] DEBUG: 	kmer_size=17
+[2026-12-06 07:49:03] DEBUG: 	use_minimizers=0
+[2026-12-06 07:49:03] DEBUG: 	reads_base_alignment=0
+[2026-12-06 07:49:03] DEBUG: 	meta_read_top_kmer_rate=0.40
+[2026-12-06 07:49:03] DEBUG: 	maximum_jump=1500
+[2026-12-06 07:49:03] DEBUG: 	maximum_overhang=1500
+[2026-12-06 07:49:03] DEBUG: 	repeat_kmer_rate=100
+[2026-12-06 07:49:03] DEBUG: 	assemble_ovlp_divergence=0.10
+[2026-12-06 07:49:03] DEBUG: 	assemble_divergence_relative=1
+[2026-12-06 07:49:03] DEBUG: 	repeat_graph_ovlp_divergence=0.08
+[2026-12-06 07:49:03] DEBUG: 	read_align_ovlp_divergence=0.25
+[2026-12-06 07:49:03] DEBUG: 	hpc_scoring_on=0
+[2026-12-06 07:49:03] DEBUG: 	add_unassembled_reads=0
+[2026-12-06 07:49:03] DEBUG: 	extend_contigs_with_repeats=0
+[2026-12-06 07:49:03] DEBUG: 	min_read_cov_cutoff=3
+[2026-12-06 07:49:03] DEBUG: 	short_tip_length=20000
+[2026-12-06 07:49:03] DEBUG: 	long_tip_length=100000
+[2026-12-06 07:49:03] DEBUG: Running with k-mer size: 17
+[2026-12-06 07:49:03] DEBUG: Selected minimum overlap 2000
+[2026-12-06 07:49:03] DEBUG: Metagenome mode: N
+[2026-12-06 07:49:03] INFO: Parsing disjointigs
+[2026-12-06 07:49:03] DEBUG: Building positional index
+[2026-12-06 07:49:03] DEBUG: Total sequence: 6340270 bp
+[2026-12-06 07:49:03] INFO: Building repeat graph
+[2026-12-06 07:49:05] DEBUG: Mean k-mer frequency: 1.02218
+[2026-12-06 07:49:05] DEBUG: Repetitive k-mer frequency: 102
+[2026-12-06 07:49:05] DEBUG: Filtered 1087 repetitive k-mers (0.000171528)
+[2026-12-06 07:49:06] DEBUG: Sorting k-mer index
+[2026-12-06 07:49:06] DEBUG: Selected k-mers: 6199619
+[2026-12-06 07:49:06] DEBUG: K-mer index size: 6336055
+[2026-12-06 07:49:06] DEBUG: Mean k-mer frequency: 1.02201
+[2026-12-06 07:49:06] DEBUG: Minimizer rate: 1.00067
+[2026-12-06 07:49:09] DEBUG: Computing transitive closure for overlaps
+[2026-12-06 07:49:09] DEBUG: Found 290 overlaps
+[2026-12-06 07:49:09] DEBUG: Left 124 overlaps after filtering
+[2026-12-06 07:49:09] INFO: Median overlap divergence: 0.121981
+[2026-12-06 07:49:09] DEBUG: Sequence divergence distribution: 
+
+    |                |    *                                                                              
+    |                |    *                                                                              
+    |                |    *                                                                              
+    |                |    *                                                                              
+    |                |    *                                                                              
+    |                |    *          *                                                                   
+    |                |    *          *                                                                   
+    |                |    *          *                                                                   
+    |                |*  ** **       *                                                                   
+    |                |*  ** **       *                                                                   
+    |                |*  ** **       *                                                                   
+    |                **  ** *** *    **                                                                  
+    |                **  ** *** *    **                                                                  
+    |                **  ** *** *    **                                                                  
+    |     *          **  *********  ***    *        *       *                                            
+    |     *          **  *********  ***    *        *       *                                            
+    |     *          **  *********  ***    *        *       *                                            
+    |     *          **  *********  ***    *        *       *                                            
+    |     *          **  *********  ***    *        *       *                                            
+    |     *          **  *********  ***    *        *       *                                            
+    ----------------------------------------------------------------------------------------------------
+    0%        5%        10%       15%       20%       25%       30%       35%       40%       45%       
+
+    Q25 = 0.11, Q50 = 0.12, Q75 = 0.16
+
+[2026-12-06 07:49:09] DEBUG: Computing gluepoints
+[2026-12-06 07:49:09] DEBUG: Added 2 gluepoint projections
+[2026-12-06 07:49:09] DEBUG: Added 0 gluepoint projections
+[2026-12-06 07:49:09] DEBUG: Created 866 gluepoints
+[2026-12-06 07:49:09] DEBUG: Artificial loops removed: 9 left, 9 right, 0 both
+[2026-12-06 07:49:09] DEBUG: Initializing edges
+[2026-12-06 07:49:09] DEBUG: Edges length checksum: 41817716791
+[2026-12-06 07:49:09] DEBUG: Filtered 0 singleton segments
+[2026-12-06 07:49:09] DEBUG: Removed 0 simple and 0 double chimeric junctions
+[2026-12-06 07:49:09] DEBUG: Collapsed 8 edges
+[2026-12-06 07:49:09] DEBUG: *	1	+disjointig_1	0	167163	167163	
+[2026-12-06 07:49:09] DEBUG: *	211	+disjointig_10	16543	75648	59105	
+[2026-12-06 07:49:09] DEBUG: *	5	+disjointig_100	0	19513	19513	
+[2026-12-06 07:49:09] DEBUG: *	6	+disjointig_101	0	9750	9750	
+[2026-12-06 07:49:09] DEBUG: *	7	+disjointig_102	0	5349	5349	
+[2026-12-06 07:49:09] DEBUG: *	8	+disjointig_103	0	11024	11024	
+[2026-12-06 07:49:09] DEBUG: *	9	+disjointig_104	0	11987	11987	
+[2026-12-06 07:49:09] DEBUG: *	10	+disjointig_105	0	18366	18366	
+[2026-12-06 07:49:09] DEBUG: *	11	+disjointig_106	0	2603	2603	
+[2026-12-06 07:49:09] DEBUG: *	12	+disjointig_107	0	6344	6344	
+[2026-12-06 07:49:09] DEBUG: *	13	+disjointig_108	0	12899	12899	
+[2026-12-06 07:49:09] DEBUG: *	14	+disjointig_109	0	2865	2865	
+[2026-12-06 07:49:09] DEBUG: *	15	+disjointig_11	0	48007	48007	
+[2026-12-06 07:49:09] DEBUG: *	16	+disjointig_110	0	10940	10940	
+[2026-12-06 07:49:09] DEBUG: *	17	+disjointig_111	0	8853	8853	
+[2026-12-06 07:49:09] DEBUG: *	18	+disjointig_112	0	13266	13266	
+[2026-12-06 07:49:09] DEBUG: *	19	+disjointig_113	0	3755	3755	
+[2026-12-06 07:49:09] DEBUG: *	20	+disjointig_114	0	15716	15716	
+[2026-12-06 07:49:09] DEBUG: *	21	+disjointig_115	0	13568	13568	
+[2026-12-06 07:49:09] DEBUG: *	22	+disjointig_116	0	4678	4678	
+[2026-12-06 07:49:09] DEBUG: *	23	+disjointig_117	0	12174	12174	
+[2026-12-06 07:49:09] DEBUG: *	24	+disjointig_118	0	26624	26624	
+[2026-12-06 07:49:09] DEBUG: *	25	+disjointig_119	0	14178	14178	
+[2026-12-06 07:49:09] DEBUG: *	26	+disjointig_12	0	22299	22299	
+[2026-12-06 07:49:09] DEBUG: *	27	+disjointig_120	0	4017	4017	
+[2026-12-06 07:49:09] DEBUG: *	28	+disjointig_121	0	14252	14252	
+[2026-12-06 07:49:09] DEBUG: *	29	+disjointig_122	0	5633	5633	
+[2026-12-06 07:49:09] DEBUG: *	30	+disjointig_123	0	29749	29749	
+[2026-12-06 07:49:09] DEBUG: *	31	+disjointig_124	0	3081	3081	
+[2026-12-06 07:49:09] DEBUG: *	32	+disjointig_125	0	6624	6624	
+[2026-12-06 07:49:09] DEBUG: *	33	+disjointig_126	0	5675	5675	
+[2026-12-06 07:49:09] DEBUG: *	34	+disjointig_127	0	7258	7258	
+[2026-12-06 07:49:09] DEBUG: *	35	+disjointig_128	0	19053	19053	
+[2026-12-06 07:49:09] DEBUG: *	36	+disjointig_129	0	2358	2358	
+[2026-12-06 07:49:09] DEBUG: *	37	+disjointig_13	0	12369	12369	
+[2026-12-06 07:49:09] DEBUG: *	38	+disjointig_130	0	11412	11412	
+[2026-12-06 07:49:09] DEBUG: *	39	+disjointig_131	0	7688	7688	
+[2026-12-06 07:49:09] DEBUG: *	40	+disjointig_132	0	7146	7146	
+[2026-12-06 07:49:09] DEBUG: *	41	+disjointig_133	0	7786	7786	
+[2026-12-06 07:49:09] DEBUG: *	42	+disjointig_134	0	6466	6466	
+[2026-12-06 07:49:09] DEBUG: *	43	+disjointig_135	0	3503	3503	
+[2026-12-06 07:49:09] DEBUG: *	44	+disjointig_136	0	15676	15676	
+[2026-12-06 07:49:09] DEBUG: *	45	+disjointig_137	0	2299	2299	
+[2026-12-06 07:49:09] DEBUG: *	46	+disjointig_138	0	8689	8689	
+[2026-12-06 07:49:09] DEBUG: *	47	+disjointig_139	0	23040	23040	
+[2026-12-06 07:49:09] DEBUG:  	49	+disjointig_14	2	1644	1642	
+[2026-12-06 07:49:09] DEBUG:  	55	+disjointig_14	1644	4965	3321	
+[2026-12-06 07:49:09] DEBUG:  	49	+disjointig_14	4965	7087	2122	
+[2026-12-06 07:49:09] DEBUG:  	55	+disjointig_14	7087	9907	2820	
+[2026-12-06 07:49:09] DEBUG: *	48	+disjointig_14	9907	10496	589	
+[2026-12-06 07:49:09] DEBUG: *	50	+disjointig_14	10496	31736	21240	
+[2026-12-06 07:49:09] DEBUG: *	63	+disjointig_140	0	2389	2389	
+[2026-12-06 07:49:09] DEBUG: *	64	+disjointig_141	0	9115	9115	
+[2026-12-06 07:49:09] DEBUG: *	65	+disjointig_142	0	6704	6704	
+[2026-12-06 07:49:09] DEBUG: *	66	+disjointig_143	0	9166	9166	
+[2026-12-06 07:49:09] DEBUG: *	67	+disjointig_144	0	6284	6284	
+[2026-12-06 07:49:09] DEBUG: *	68	+disjointig_145	0	12012	12012	
+[2026-12-06 07:49:09] DEBUG: *	69	+disjointig_146	0	13242	13242	
+[2026-12-06 07:49:09] DEBUG: *	70	+disjointig_147	0	19089	19089	
+[2026-12-06 07:49:09] DEBUG: *	71	+disjointig_148	0	15064	15064	
+[2026-12-06 07:49:09] DEBUG: *	72	+disjointig_149	0	7774	7774	
+[2026-12-06 07:49:09] DEBUG: *	73	+disjointig_15	0	118912	118912	
+[2026-12-06 07:49:09] DEBUG: *	74	+disjointig_150	0	5290	5290	
+[2026-12-06 07:49:09] DEBUG: *	75	+disjointig_151	0	7112	7112	
+[2026-12-06 07:49:09] DEBUG: *	76	+disjointig_152	0	2403	2403	
+[2026-12-06 07:49:09] DEBUG: *	77	+disjointig_153	0	3930	3930	
+[2026-12-06 07:49:09] DEBUG: *	78	+disjointig_154	0	2520	2520	
+[2026-12-06 07:49:09] DEBUG: *	79	+disjointig_155	0	7377	7377	
+[2026-12-06 07:49:09] DEBUG: *	213	+disjointig_156	0	23533	23533	
+[2026-12-06 07:49:09] DEBUG: *	82	+disjointig_156	23533	25596	2063	
+[2026-12-06 07:49:09] DEBUG: *	84	+disjointig_157	0	9649	9649	
+[2026-12-06 07:49:09] DEBUG: *	85	+disjointig_158	0	5435	5435	
+[2026-12-06 07:49:09] DEBUG: *	86	+disjointig_159	0	4944	4944	
+[2026-12-06 07:49:09] DEBUG: *	87	+disjointig_16	0	27071	27071	
+[2026-12-06 07:49:09] DEBUG: *	88	+disjointig_160	0	19163	19163	
+[2026-12-06 07:49:09] DEBUG: *	89	+disjointig_161	0	34204	34204	
+[2026-12-06 07:49:09] DEBUG: *	90	+disjointig_162	0	4931	4931	
+[2026-12-06 07:49:09] DEBUG: *	91	+disjointig_163	0	6301	6301	
+[2026-12-06 07:49:09] DEBUG: *	92	+disjointig_164	0	7140	7140	
+[2026-12-06 07:49:09] DEBUG: *	93	+disjointig_165	0	5641	5641	
+[2026-12-06 07:49:09] DEBUG: *	94	+disjointig_166	0	18157	18157	
+[2026-12-06 07:49:09] DEBUG: *	95	+disjointig_167	0	2494	2494	
+[2026-12-06 07:49:09] DEBUG: *	96	+disjointig_168	0	5255	5255	
+[2026-12-06 07:49:09] DEBUG: *	97	+disjointig_169	0	7412	7412	
+[2026-12-06 07:49:09] DEBUG: *	98	+disjointig_17	0	112527	112527	
+[2026-12-06 07:49:09] DEBUG: *	99	+disjointig_170	0	13103	13103	
+[2026-12-06 07:49:09] DEBUG: *	100	+disjointig_171	0	7949	7949	
+[2026-12-06 07:49:09] DEBUG: *	101	+disjointig_172	0	5340	5340	
+[2026-12-06 07:49:09] DEBUG: *	102	+disjointig_174	0	3063	3063	
+[2026-12-06 07:49:09] DEBUG: *	103	+disjointig_175	0	3436	3436	
+[2026-12-06 07:49:09] DEBUG: *	104	+disjointig_176	0	9214	9214	
+[2026-12-06 07:49:09] DEBUG: *	105	+disjointig_177	0	8641	8641	
+[2026-12-06 07:49:09] DEBUG: *	106	+disjointig_178	0	12180	12180	
+[2026-12-06 07:49:09] DEBUG: *	107	+disjointig_179	0	7522	7522	
+[2026-12-06 07:49:09] DEBUG: *	108	+disjointig_18	0	44740	44740	
+[2026-12-06 07:49:09] DEBUG: *	109	+disjointig_180	0	8184	8184	
+[2026-12-06 07:49:09] DEBUG: *	110	+disjointig_181	0	16867	16867	
+[2026-12-06 07:49:09] DEBUG: *	111	+disjointig_182	0	5229	5229	
+[2026-12-06 07:49:09] DEBUG: *	112	+disjointig_183	0	6440	6440	
+[2026-12-06 07:49:09] DEBUG: *	113	+disjointig_184	0	36455	36455	
+[2026-12-06 07:49:09] DEBUG: *	114	+disjointig_185	0	5061	5061	
+[2026-12-06 07:49:09] DEBUG: *	115	+disjointig_186	0	11569	11569	
+[2026-12-06 07:49:09] DEBUG: *	116	+disjointig_19	0	8868	8868	
+[2026-12-06 07:49:09] DEBUG: *	117	+disjointig_2	0	173142	173142	
+[2026-12-06 07:49:09] DEBUG: *	118	+disjointig_20	0	116389	116389	
+[2026-12-06 07:49:09] DEBUG: *	119	+disjointig_21	0	37903	37903	
+[2026-12-06 07:49:09] DEBUG: *	120	+disjointig_22	0	60822	60822	
+[2026-12-06 07:49:09] DEBUG: *	121	+disjointig_23	0	70348	70348	
+[2026-12-06 07:49:09] DEBUG: *	122	+disjointig_24	0	135032	135032	
+[2026-12-06 07:49:09] DEBUG:  	-55	+disjointig_25	723	3548	2825	
+[2026-12-06 07:49:09] DEBUG:  	-49	+disjointig_25	3548	5508	1960	
+[2026-12-06 07:49:09] DEBUG: *	-212	+disjointig_25	5508	99120	93612	
+[2026-12-06 07:49:09] DEBUG:  	-55	+disjointig_25	99120	102418	3298	
+[2026-12-06 07:49:09] DEBUG:  	-49	+disjointig_25	102418	104136	1718	
+[2026-12-06 07:49:09] DEBUG: *	61	+disjointig_25	104136	177936	73800	
+[2026-12-06 07:49:09] DEBUG: *	124	+disjointig_26	0	117838	117838	
+[2026-12-06 07:49:09] DEBUG: *	125	+disjointig_27	0	54906	54906	
+[2026-12-06 07:49:09] DEBUG: *	126	+disjointig_28	0	132828	132828	
+[2026-12-06 07:49:09] DEBUG: *	214	+disjointig_29	0	62007	62007	
+[2026-12-06 07:49:09] DEBUG: *	129	+disjointig_29	62007	69743	7736	
+[2026-12-06 07:49:09] DEBUG: *	131	+disjointig_3	0	149568	149568	
+[2026-12-06 07:49:09] DEBUG: *	132	+disjointig_30	0	179326	179326	
+[2026-12-06 07:49:09] DEBUG: *	133	+disjointig_31	0	10966	10966	
+[2026-12-06 07:49:09] DEBUG:  	134	+disjointig_32	0	80577	80577	
+[2026-12-06 07:49:09] DEBUG: *	135	+disjointig_33	0	150222	150222	
+[2026-12-06 07:49:09] DEBUG: *	136	+disjointig_34	0	21582	21582	
+[2026-12-06 07:49:09] DEBUG: *	137	+disjointig_35	0	100771	100771	
+[2026-12-06 07:49:09] DEBUG:  	138	+disjointig_35	100771	103397	2626	
+[2026-12-06 07:49:09] DEBUG: *	140	+disjointig_35	103397	110092	6695	
+[2026-12-06 07:49:09] DEBUG: *	142	+disjointig_36	0	12905	12905	
+[2026-12-06 07:49:09] DEBUG: *	143	+disjointig_37	0	27895	27895	
+[2026-12-06 07:49:09] DEBUG: *	-57	+disjointig_38	0	47325	47325	
+[2026-12-06 07:49:09] DEBUG:  	55	+disjointig_38	47325	50630	3305	
+[2026-12-06 07:49:09] DEBUG: *	52	+disjointig_38	50630	132455	81825	
+[2026-12-06 07:49:09] DEBUG: *	144	+disjointig_39	0	72295	72295	
+[2026-12-06 07:49:09] DEBUG: *	145	+disjointig_4	0	53897	53897	
+[2026-12-06 07:49:09] DEBUG: *	146	+disjointig_40	0	97842	97842	
+[2026-12-06 07:49:09] DEBUG: *	147	+disjointig_41	0	49970	49970	
+[2026-12-06 07:49:09] DEBUG: *	148	+disjointig_42	0	27124	27124	
+[2026-12-06 07:49:09] DEBUG: *	149	+disjointig_43	0	18254	18254	
+[2026-12-06 07:49:09] DEBUG: *	150	+disjointig_44	0	31886	31886	
+[2026-12-06 07:49:09] DEBUG: *	-58	+disjointig_45	0	3232	3232	
+[2026-12-06 07:49:09] DEBUG:  	55	+disjointig_45	3232	6582	3350	
+[2026-12-06 07:49:09] DEBUG: *	53	+disjointig_45	6582	28765	22183	
+[2026-12-06 07:49:09] DEBUG: *	151	+disjointig_46	0	17979	17979	
+[2026-12-06 07:49:09] DEBUG: *	130	+disjointig_47	4135	23112	18977	
+[2026-12-06 07:49:09] DEBUG: *	152	+disjointig_48	0	35252	35252	
+[2026-12-06 07:49:09] DEBUG: *	153	+disjointig_49	0	59068	59068	
+[2026-12-06 07:49:09] DEBUG: *	154	+disjointig_5	0	96536	96536	
+[2026-12-06 07:49:09] DEBUG: *	155	+disjointig_50	0	9631	9631	
+[2026-12-06 07:49:09] DEBUG: *	156	+disjointig_51	0	120484	120484	
+[2026-12-06 07:49:09] DEBUG: *	157	+disjointig_52	0	10944	10944	
+[2026-12-06 07:49:09] DEBUG: *	158	+disjointig_53	0	139905	139905	
+[2026-12-06 07:49:09] DEBUG: *	159	+disjointig_54	0	2742	2742	
+[2026-12-06 07:49:09] DEBUG: *	160	+disjointig_55	0	13937	13937	
+[2026-12-06 07:49:09] DEBUG: *	215	+disjointig_56	0	10596	10596	
+[2026-12-06 07:49:09] DEBUG: *	164	+disjointig_56	10596	32883	22287	
+[2026-12-06 07:49:09] DEBUG: *	165	+disjointig_57	0	55430	55430	
+[2026-12-06 07:49:09] DEBUG: *	166	+disjointig_58	0	21955	21955	
+[2026-12-06 07:49:09] DEBUG: *	167	+disjointig_59	0	7192	7192	
+[2026-12-06 07:49:09] DEBUG: *	168	+disjointig_6	0	177575	177575	
+[2026-12-06 07:49:09] DEBUG: *	169	+disjointig_60	0	18968	18968	
+[2026-12-06 07:49:09] DEBUG: *	170	+disjointig_61	0	6423	6423	
+[2026-12-06 07:49:09] DEBUG: *	171	+disjointig_62	0	98229	98229	
+[2026-12-06 07:49:09] DEBUG: *	172	+disjointig_63	0	5485	5485	
+[2026-12-06 07:49:09] DEBUG: *	173	+disjointig_64	0	16320	16320	
+[2026-12-06 07:49:09] DEBUG: *	174	+disjointig_65	0	41406	41406	
+[2026-12-06 07:49:09] DEBUG: *	175	+disjointig_66	0	45050	45050	
+[2026-12-06 07:49:09] DEBUG: *	176	+disjointig_67	0	32017	32017	
+[2026-12-06 07:49:09] DEBUG: *	178	+disjointig_68	3648	23223	19575	
+[2026-12-06 07:49:09] DEBUG: *	-216	+disjointig_68	23223	47694	24471	
+[2026-12-06 07:49:09] DEBUG: *	180	+disjointig_69	0	6556	6556	
+[2026-12-06 07:49:09] DEBUG: *	-54	+disjointig_7	0	19966	19966	
+[2026-12-06 07:49:09] DEBUG:  	-55	+disjointig_7	19966	23322	3356	
+[2026-12-06 07:49:09] DEBUG:  	-49	+disjointig_7	23322	25300	1978	
+[2026-12-06 07:49:09] DEBUG: *	-56	+disjointig_7	25300	302659	277359	
+[2026-12-06 07:49:09] DEBUG:  	-49	+disjointig_7	302659	304065	1406	
+[2026-12-06 07:49:09] DEBUG: *	62	+disjointig_7	304065	388882	84817	
+[2026-12-06 07:49:09] DEBUG: *	181	+disjointig_70	0	31113	31113	
+[2026-12-06 07:49:09] DEBUG: *	182	+disjointig_71	0	52101	52101	
+[2026-12-06 07:49:09] DEBUG: *	183	+disjointig_72	0	17560	17560	
+[2026-12-06 07:49:09] DEBUG: *	184	+disjointig_73	0	6916	6916	
+[2026-12-06 07:49:09] DEBUG: *	185	+disjointig_74	0	8327	8327	
+[2026-12-06 07:49:09] DEBUG: *	186	+disjointig_75	0	9945	9945	
+[2026-12-06 07:49:09] DEBUG: *	83	+disjointig_76	8280	13587	5307	
+[2026-12-06 07:49:09] DEBUG: *	187	+disjointig_77	0	27566	27566	
+[2026-12-06 07:49:09] DEBUG: *	188	+disjointig_78	0	13379	13379	
+[2026-12-06 07:49:09] DEBUG: *	-59	+disjointig_79	0	21921	21921	
+[2026-12-06 07:49:09] DEBUG:  	55	+disjointig_79	21921	24661	2740	
+[2026-12-06 07:49:09] DEBUG: *	189	+disjointig_8	0	146297	146297	
+[2026-12-06 07:49:09] DEBUG:  	190	+disjointig_8	146297	152321	6024	
+[2026-12-06 07:49:09] DEBUG: *	191	+disjointig_8	152321	154877	2556	
+[2026-12-06 07:49:09] DEBUG: *	192	+disjointig_80	0	7897	7897	
+[2026-12-06 07:49:09] DEBUG: *	193	+disjointig_81	0	2787	2787	
+[2026-12-06 07:49:09] DEBUG: *	194	+disjointig_82	0	15538	15538	
+[2026-12-06 07:49:09] DEBUG: *	195	+disjointig_83	0	10528	10528	
+[2026-12-06 07:49:09] DEBUG: *	-210	+disjointig_84	811	39031	38220	
+[2026-12-06 07:49:09] DEBUG: *	196	+disjointig_85	0	29759	29759	
+[2026-12-06 07:49:09] DEBUG: *	197	+disjointig_86	0	5177	5177	
+[2026-12-06 07:49:09] DEBUG: *	198	+disjointig_87	0	34973	34973	
+[2026-12-06 07:49:09] DEBUG: *	199	+disjointig_88	0	43600	43600	
+[2026-12-06 07:49:09] DEBUG: *	200	+disjointig_89	0	8992	8992	
+[2026-12-06 07:49:09] DEBUG: *	-139	+disjointig_9	0	4173	4173	
+[2026-12-06 07:49:09] DEBUG:  	138	+disjointig_9	4173	6812	2639	
+[2026-12-06 07:49:09] DEBUG: *	141	+disjointig_9	6812	167712	160900	
+[2026-12-06 07:49:09] DEBUG: *	201	+disjointig_91	0	30727	30727	
+[2026-12-06 07:49:09] DEBUG: *	202	+disjointig_92	0	13982	13982	
+[2026-12-06 07:49:09] DEBUG: *	203	+disjointig_93	0	9932	9932	
+[2026-12-06 07:49:09] DEBUG: *	204	+disjointig_94	0	13047	13047	
+[2026-12-06 07:49:09] DEBUG: *	205	+disjointig_95	0	19033	19033	
+[2026-12-06 07:49:09] DEBUG: *	206	+disjointig_96	0	13289	13289	
+[2026-12-06 07:49:09] DEBUG: *	207	+disjointig_97	0	17596	17596	
+[2026-12-06 07:49:09] DEBUG: *	208	+disjointig_98	0	9447	9447	
+[2026-12-06 07:49:09] DEBUG: *	209	+disjointig_99	0	8406	8406	
+[2026-12-06 07:49:09] DEBUG: Total edges: 216
+[2026-12-06 07:49:09] INFO: Parsing reads
+[2026-12-06 07:49:09] DEBUG: Building positional index
+[2026-12-06 07:49:09] DEBUG: Total sequence: 42405410 bp
+[2026-12-06 07:49:09] DEBUG: Building positional index
+[2026-12-06 07:49:09] DEBUG: Total sequence: 6292749 bp
+[2026-12-06 07:49:09] INFO: Aligning reads to the graph
+[2026-12-06 07:49:11] DEBUG: Mean k-mer frequency: 1.01908
+[2026-12-06 07:49:11] DEBUG: Repetitive k-mer frequency: 101
+[2026-12-06 07:49:11] DEBUG: Filtered 1087 repetitive k-mers (0.000172839)
+[2026-12-06 07:49:12] DEBUG: Sorting k-mer index
+[2026-12-06 07:49:12] DEBUG: Selected k-mers: 6171329
+[2026-12-06 07:49:12] DEBUG: K-mer index size: 6287990
+[2026-12-06 07:49:12] DEBUG: Mean k-mer frequency: 1.0189
+[2026-12-06 07:49:12] DEBUG: Minimizer rate: 1.00076
+[2026-12-06 07:49:21] DEBUG: Total reads : 6221
+[2026-12-06 07:49:21] DEBUG: Read with aligned parts : 5687
+[2026-12-06 07:49:21] DEBUG: Aligned in one piece : 5669
+[2026-12-06 07:49:21] INFO: Aligned read sequence: 34199239 / 37328040 (0.916181)
+[2026-12-06 07:49:21] INFO: Median overlap divergence: 0.0578838
+[2026-12-06 07:49:21] DEBUG: Sequence divergence distribution: 
+
+    |         **                                       |                                                 
+    |         **                                       |                                                 
+    |         **                                       |                                                 
+    |         ***                                      |                                                 
+    |         ***                                      |                                                 
+    |         ***                                      |                                                 
+    |         ****                                     |                                                 
+    |         ****                                     |                                                 
+    |        ******                                    |                                                 
+    |        ******                                    |                                                 
+    |        ******                                    |                                                 
+    |        *******                                   |                                                 
+    |        *******                                   |                                                 
+    |        ********                                  |                                                 
+    |        *********                                 |                                                 
+    |        *********                                 |                                                 
+    |       ***********                                |                                                 
+    |       *************                              |                                                 
+    |      ****************                            |                                                 
+    | *****************************   *      * *   *   |                                                 
+    ----------------------------------------------------------------------------------------------------
+    0%        5%        10%       15%       20%       25%       30%       35%       40%       45%       
+
+    Q25 = 0.049, Q50 = 0.058, Q75 = 0.071
+
+[2026-12-06 07:49:21] INFO: Mean edge coverage: 5
+[2026-12-06 07:49:21] DEBUG: 1	len:167163	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -1	len:167163	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 5	len:19513	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -5	len:19513	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 6	len:9750	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -6	len:9750	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 7	len:5349	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -7	len:5349	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 8	len:11024	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -8	len:11024	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 9	len:11987	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -9	len:11987	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 10	len:18366	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -10	len:18366	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 11	len:2603	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -11	len:2603	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 12	len:6344	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -12	len:6344	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 13	len:12899	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: -13	len:12899	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: 14	len:2865	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -14	len:2865	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 15	len:48007	cov:103	mult:20.6
+[2026-12-06 07:49:21] DEBUG: -15	len:48007	cov:103	mult:20.6
+[2026-12-06 07:49:21] DEBUG: 16	len:10940	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -16	len:10940	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 17	len:8853	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -17	len:8853	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 18	len:13266	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -18	len:13266	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 19	len:3755	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -19	len:3755	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 20	len:15716	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -20	len:15716	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 21	len:13568	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -21	len:13568	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 22	len:4678	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -22	len:4678	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 23	len:12174	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -23	len:12174	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 24	len:26624	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -24	len:26624	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 25	len:14178	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: -25	len:14178	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: 26	len:22299	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: -26	len:22299	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: 27	len:4017	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -27	len:4017	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 28	len:14252	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -28	len:14252	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 29	len:5633	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -29	len:5633	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 30	len:29749	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -30	len:29749	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 31	len:3081	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -31	len:3081	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 32	len:6624	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -32	len:6624	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 33	len:5675	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -33	len:5675	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 34	len:7258	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -34	len:7258	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 35	len:19053	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -35	len:19053	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 36	len:2358	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -36	len:2358	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 37	len:12369	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -37	len:12369	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 38	len:11412	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -38	len:11412	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 39	len:7688	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -39	len:7688	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 40	len:7146	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -40	len:7146	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 41	len:7786	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -41	len:7786	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 42	len:6466	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -42	len:6466	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 43	len:3503	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -43	len:3503	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 44	len:15676	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -44	len:15676	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 45	len:2299	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -45	len:2299	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 46	len:8689	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -46	len:8689	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 47	len:23040	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -47	len:23040	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 48	len:589	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -48	len:589	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 49	len:1804	cov:39	mult:7.8
+[2026-12-06 07:49:21] DEBUG: -49	len:1804	cov:39	mult:7.8
+[2026-12-06 07:49:21] DEBUG: 50	len:21240	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -50	len:21240	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 52	len:81825	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -52	len:81825	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 53	len:22183	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -53	len:22183	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 54	len:19966	cov:7	mult:1.4
+[2026-12-06 07:49:21] DEBUG: -54	len:19966	cov:7	mult:1.4
+[2026-12-06 07:49:21] DEBUG: 55	len:3126	cov:44	mult:8.8
+[2026-12-06 07:49:21] DEBUG: -55	len:3126	cov:44	mult:8.8
+[2026-12-06 07:49:21] DEBUG: 56	len:277359	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: -56	len:277359	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: 57	len:47325	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: -57	len:47325	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: 58	len:3232	cov:0	mult:0
+[2026-12-06 07:49:21] DEBUG: -58	len:3232	cov:0	mult:0
+[2026-12-06 07:49:21] DEBUG: 59	len:21921	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -59	len:21921	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 61	len:73800	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: -61	len:73800	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: 62	len:84817	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -62	len:84817	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 63	len:2389	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -63	len:2389	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 64	len:9115	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -64	len:9115	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 65	len:6704	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -65	len:6704	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 66	len:9166	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -66	len:9166	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 67	len:6284	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -67	len:6284	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 68	len:12012	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -68	len:12012	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 69	len:13242	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -69	len:13242	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 70	len:19089	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -70	len:19089	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 71	len:15064	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -71	len:15064	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 72	len:7774	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -72	len:7774	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 73	len:118912	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: -73	len:118912	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: 74	len:5290	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -74	len:5290	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 75	len:7112	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -75	len:7112	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 76	len:2403	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -76	len:2403	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 77	len:3930	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -77	len:3930	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 78	len:2520	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -78	len:2520	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 79	len:7377	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -79	len:7377	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 82	len:2063	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -82	len:2063	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 83	len:5307	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -83	len:5307	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 84	len:9649	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -84	len:9649	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 85	len:5435	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -85	len:5435	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 86	len:4944	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -86	len:4944	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 87	len:27071	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: -87	len:27071	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: 88	len:19163	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -88	len:19163	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 89	len:34204	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -89	len:34204	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 90	len:4931	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -90	len:4931	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 91	len:6301	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -91	len:6301	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 92	len:7140	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -92	len:7140	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 93	len:5641	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -93	len:5641	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 94	len:18157	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -94	len:18157	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 95	len:2494	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -95	len:2494	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 96	len:5255	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -96	len:5255	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 97	len:7412	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -97	len:7412	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 98	len:112527	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: -98	len:112527	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: 99	len:13103	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -99	len:13103	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 100	len:7949	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -100	len:7949	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 101	len:5340	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -101	len:5340	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 102	len:3063	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -102	len:3063	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 103	len:3436	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -103	len:3436	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 104	len:9214	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -104	len:9214	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 105	len:8641	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -105	len:8641	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 106	len:12180	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -106	len:12180	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 107	len:7522	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -107	len:7522	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 108	len:44740	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -108	len:44740	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 109	len:8184	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -109	len:8184	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 110	len:16867	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -110	len:16867	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 111	len:5229	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -111	len:5229	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 112	len:6440	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -112	len:6440	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 113	len:36455	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -113	len:36455	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 114	len:5061	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -114	len:5061	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 115	len:11569	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -115	len:11569	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 116	len:8868	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -116	len:8868	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 117	len:173142	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -117	len:173142	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 118	len:116389	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: -118	len:116389	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: 119	len:37903	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -119	len:37903	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 120	len:60822	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: -120	len:60822	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: 121	len:70348	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: -121	len:70348	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: 122	len:135032	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -122	len:135032	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 124	len:117838	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -124	len:117838	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 125	len:54906	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -125	len:54906	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 126	len:132828	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: -126	len:132828	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: 129	len:7736	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -129	len:7736	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 130	len:18977	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: -130	len:18977	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: 131	len:149568	cov:7	mult:1.4
+[2026-12-06 07:49:21] DEBUG: -131	len:149568	cov:7	mult:1.4
+[2026-12-06 07:49:21] DEBUG: 132	len:179326	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -132	len:179326	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 133	len:10966	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -133	len:10966	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 134	len:40288	cov:22	mult:4.4
+[2026-12-06 07:49:21] DEBUG: -134	len:40288	cov:22	mult:4.4
+[2026-12-06 07:49:21] DEBUG: 135	len:150222	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: -135	len:150222	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: 136	len:21582	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -136	len:21582	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 137	len:100771	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -137	len:100771	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 138	len:2632	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: -138	len:2632	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: 139	len:4173	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -139	len:4173	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 140	len:6695	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -140	len:6695	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 141	len:160900	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -141	len:160900	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 142	len:12905	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -142	len:12905	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 143	len:27895	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: -143	len:27895	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: 144	len:72295	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: -144	len:72295	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: 145	len:53897	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: -145	len:53897	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: 146	len:97842	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -146	len:97842	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 147	len:49970	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -147	len:49970	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 148	len:27124	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -148	len:27124	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 149	len:18254	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -149	len:18254	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 150	len:31886	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: -150	len:31886	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: 151	len:17979	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -151	len:17979	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 152	len:35252	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -152	len:35252	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 153	len:59068	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -153	len:59068	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 154	len:96536	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: -154	len:96536	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: 155	len:9631	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -155	len:9631	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 156	len:120484	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -156	len:120484	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 157	len:10944	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -157	len:10944	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 158	len:139905	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -158	len:139905	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 159	len:2742	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -159	len:2742	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 160	len:13937	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -160	len:13937	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 164	len:22287	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -164	len:22287	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 165	len:55430	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -165	len:55430	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 166	len:21955	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -166	len:21955	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 167	len:7192	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -167	len:7192	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 168	len:177575	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: -168	len:177575	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: 169	len:18968	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -169	len:18968	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 170	len:6423	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -170	len:6423	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 171	len:98229	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: -171	len:98229	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: 172	len:5485	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -172	len:5485	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 173	len:16320	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -173	len:16320	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 174	len:41406	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -174	len:41406	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 175	len:45050	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -175	len:45050	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 176	len:32017	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -176	len:32017	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 178	len:19575	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -178	len:19575	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 180	len:6556	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -180	len:6556	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 181	len:31113	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: -181	len:31113	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: 182	len:52101	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -182	len:52101	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 183	len:17560	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -183	len:17560	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 184	len:6916	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -184	len:6916	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 185	len:8327	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -185	len:8327	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 186	len:9945	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -186	len:9945	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 187	len:27566	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -187	len:27566	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 188	len:13379	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -188	len:13379	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 189	len:146297	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -189	len:146297	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 190	len:3012	cov:10	mult:2
+[2026-12-06 07:49:21] DEBUG: -190	len:3012	cov:10	mult:2
+[2026-12-06 07:49:21] DEBUG: 191	len:2556	cov:0	mult:0
+[2026-12-06 07:49:21] DEBUG: -191	len:2556	cov:0	mult:0
+[2026-12-06 07:49:21] DEBUG: 192	len:7897	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -192	len:7897	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 193	len:2787	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: -193	len:2787	cov:1	mult:0.2
+[2026-12-06 07:49:21] DEBUG: 194	len:15538	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -194	len:15538	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 195	len:10528	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -195	len:10528	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 196	len:29759	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: -196	len:29759	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: 197	len:5177	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -197	len:5177	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 198	len:34973	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -198	len:34973	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 199	len:43600	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -199	len:43600	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 200	len:8992	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -200	len:8992	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 201	len:30727	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: -201	len:30727	cov:4	mult:0.8
+[2026-12-06 07:49:21] DEBUG: 202	len:13982	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -202	len:13982	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 203	len:9932	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -203	len:9932	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 204	len:13047	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -204	len:13047	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 205	len:19033	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -205	len:19033	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 206	len:13289	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -206	len:13289	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 207	len:17596	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -207	len:17596	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 208	len:9447	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: -208	len:9447	cov:2	mult:0.4
+[2026-12-06 07:49:21] DEBUG: 209	len:8406	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: -209	len:8406	cov:3	mult:0.6
+[2026-12-06 07:49:21] DEBUG: 210	len:38220	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: -210	len:38220	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: 211	len:59105	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -211	len:59105	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 212	len:93612	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: -212	len:93612	cov:6	mult:1.2
+[2026-12-06 07:49:21] DEBUG: 213	len:23533	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -213	len:23533	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 214	len:62007	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -214	len:62007	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 215	len:10596	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: -215	len:10596	cov:5	mult:1
+[2026-12-06 07:49:21] DEBUG: 216	len:24471	cov:8	mult:1.6
+[2026-12-06 07:49:21] DEBUG: -216	len:24471	cov:8	mult:1.6
+[2026-12-06 07:49:21] DEBUG: Unique coverage threshold 8
+[2026-12-06 07:49:21] INFO: Simplifying the graph
+[2026-12-06 07:49:21] DEBUG: Read coverage cutoff: 3
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Removed 111 paths with low coverage
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Masked 0 heterozygous loops
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Masked 0 simple bubbles
+[2026-12-06 07:49:21] DEBUG: Finding repeats
+[2026-12-06 07:49:21] DEBUG: Read coverage cutoff: 3
+[2026-12-06 07:49:21] DEBUG: Low-coverage: 164 1
+[2026-12-06 07:49:21] DEBUG: Low-coverage: 178 2
+[2026-12-06 07:49:21] DEBUG: High-cov: 15	48007	103
+[2026-12-06 07:49:21] DEBUG: Short-loop: 48
+[2026-12-06 07:49:21] DEBUG: High-cov: 49	1804	39
+[2026-12-06 07:49:21] DEBUG: High-cov: 55	3126	44
+[2026-12-06 07:49:21] DEBUG: High-cov: 134	40288	22
+[2026-12-06 07:49:21] DEBUG: High-cov: 190	3012	10
+[2026-12-06 07:49:21] DEBUG: Short-loop: 190
+[2026-12-06 07:49:21] DEBUG: Repeat detection iteration 1
+[2026-12-06 07:49:21] DEBUG: Writing Dot
+[2026-12-06 07:49:21] DEBUG: Writing FASTA
+[2026-12-06 07:49:21] DEBUG: Writing Gfa
+[2026-12-06 07:49:21] DEBUG: [SIMPL] == Iteration 1 ==
+[2026-12-06 07:49:21] DEBUG: Splitting nodes
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Split 0 nodes
+[2026-12-06 07:49:21] DEBUG: Tip 54 len:19966 cov:7
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Clipped 1 short and 0 long tips
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Masked 0 heterozygous loops
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Masked 0 simple bubbles
+[2026-12-06 07:49:21] DEBUG: Finding repeats
+[2026-12-06 07:49:21] DEBUG: Read coverage cutoff: 3
+[2026-12-06 07:49:21] DEBUG: Low-coverage: 164 1
+[2026-12-06 07:49:21] DEBUG: Low-coverage: 178 2
+[2026-12-06 07:49:21] DEBUG: High-cov: 15	48007	103
+[2026-12-06 07:49:21] DEBUG: Short-loop: 48
+[2026-12-06 07:49:21] DEBUG: High-cov: 49	1804	39
+[2026-12-06 07:49:21] DEBUG: High-cov: 55	3126	44
+[2026-12-06 07:49:21] DEBUG: High-cov: 134	40288	22
+[2026-12-06 07:49:21] DEBUG: High-cov: 190	3012	10
+[2026-12-06 07:49:21] DEBUG: Short-loop: 190
+[2026-12-06 07:49:21] DEBUG: Repeat detection iteration 1
+[2026-12-06 07:49:21] DEBUG: Total unique edges: 82
+[2026-12-06 07:49:21] DEBUG: 	Connection -59	212	3	0.857143
+[2026-12-06 07:49:21] DEBUG: 	Connection -56	62	1	1
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Resolved repeats: 2
+[2026-12-06 07:49:21] DEBUG: RR links: 10
+[2026-12-06 07:49:21] DEBUG: Unresolved: 0
+[2026-12-06 07:49:21] DEBUG: Removed 0 simple and 0 double chimeric junctions
+[2026-12-06 07:49:21] DEBUG: [SIMPL] == Iteration 2 ==
+[2026-12-06 07:49:21] DEBUG: Splitting nodes
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Split 0 nodes
+[2026-12-06 07:49:21] DEBUG: Tip 57 len:47325 cov:4
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Clipped 0 short and 1 long tips
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Masked 0 heterozygous loops
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Masked 0 simple bubbles
+[2026-12-06 07:49:21] DEBUG: Finding repeats
+[2026-12-06 07:49:21] DEBUG: Read coverage cutoff: 3
+[2026-12-06 07:49:21] DEBUG: Low-coverage: 164 1
+[2026-12-06 07:49:21] DEBUG: Low-coverage: 178 2
+[2026-12-06 07:49:21] DEBUG: High-cov: 15	48007	103
+[2026-12-06 07:49:21] DEBUG: Short-loop: 48
+[2026-12-06 07:49:21] DEBUG: High-cov: 49 -> 55	4930	42
+[2026-12-06 07:49:21] DEBUG: Short-loop: 49 -> 55
+[2026-12-06 07:49:21] DEBUG: High-cov: 134	40288	22
+[2026-12-06 07:49:21] DEBUG: High-cov: 190	3012	10
+[2026-12-06 07:49:21] DEBUG: Short-loop: 190
+[2026-12-06 07:49:21] DEBUG: Repeat detection iteration 1
+[2026-12-06 07:49:21] DEBUG: Total unique edges: 84
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Resolved repeats: 0
+[2026-12-06 07:49:21] DEBUG: RR links: 0
+[2026-12-06 07:49:21] DEBUG: Unresolved: 0
+[2026-12-06 07:49:21] DEBUG: Removed 0 simple and 0 double chimeric junctions
+[2026-12-06 07:49:21] DEBUG: [SIMPL] == Iteration 3 ==
+[2026-12-06 07:49:21] DEBUG: Splitting nodes
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Split 0 nodes
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Clipped 0 short and 0 long tips
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Masked 0 heterozygous loops
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Masked 0 simple bubbles
+[2026-12-06 07:49:21] DEBUG: Finding repeats
+[2026-12-06 07:49:21] DEBUG: Read coverage cutoff: 3
+[2026-12-06 07:49:21] DEBUG: Low-coverage: 164 1
+[2026-12-06 07:49:21] DEBUG: Low-coverage: 178 2
+[2026-12-06 07:49:21] DEBUG: High-cov: 15	48007	103
+[2026-12-06 07:49:21] DEBUG: Short-loop: 48
+[2026-12-06 07:49:21] DEBUG: High-cov: 49 -> 55	4930	42
+[2026-12-06 07:49:21] DEBUG: Short-loop: 49 -> 55
+[2026-12-06 07:49:21] DEBUG: High-cov: 134	40288	22
+[2026-12-06 07:49:21] DEBUG: High-cov: 190	3012	10
+[2026-12-06 07:49:21] DEBUG: Short-loop: 190
+[2026-12-06 07:49:21] DEBUG: Repeat detection iteration 1
+[2026-12-06 07:49:21] DEBUG: Total unique edges: 84
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Resolved repeats: 0
+[2026-12-06 07:49:21] DEBUG: RR links: 0
+[2026-12-06 07:49:21] DEBUG: Unresolved: 0
+[2026-12-06 07:49:21] DEBUG: Removed 0 simple and 0 double chimeric junctions
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Collapsed 0 haplotypes
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Resolved 0 simple repeats
+[2026-12-06 07:49:21] DEBUG: Read coverage cutoff: 3
+[2026-12-06 07:49:21] DEBUG: [SIMPL] Removed 0 paths with low coverage
+[2026-12-06 07:49:21] DEBUG: Finding repeats
+[2026-12-06 07:49:21] DEBUG: Read coverage cutoff: 3
+[2026-12-06 07:49:21] DEBUG: Low-coverage: 164 1
+[2026-12-06 07:49:21] DEBUG: Low-coverage: 178 2
+[2026-12-06 07:49:21] DEBUG: High-cov: 15	48007	103
+[2026-12-06 07:49:21] DEBUG: Short-loop: 48
+[2026-12-06 07:49:21] DEBUG: High-cov: 49 -> 55	4930	42
+[2026-12-06 07:49:21] DEBUG: Short-loop: 49 -> 55
+[2026-12-06 07:49:21] DEBUG: High-cov: 134	40288	22
+[2026-12-06 07:49:21] DEBUG: High-cov: 190	3012	10
+[2026-12-06 07:49:21] DEBUG: Short-loop: 190
+[2026-12-06 07:49:21] DEBUG: Repeat detection iteration 1
+[2026-12-06 07:49:21] DEBUG: Writing Dot
+[2026-12-06 07:49:21] DEBUG: Writing FASTA
+[2026-12-06 07:49:21] DEBUG: Peak RAM usage: 0 Gb
+-----------End assembly log------------
+[2026-12-06 07:49:21] root: INFO: >>>STAGE: contigger
+[2026-12-06 07:49:21] root: INFO: Generating contigs
+[2026-12-06 07:49:21] root: DEBUG: -----Begin contigger analyser log------
+[2026-12-06 07:49:21] root: DEBUG: Running: flye-modules contigger --graph-edges /home/jd168902/mb5370-workshops/flye_genome/amtp4/20-repeat/repeat_graph_edges.fasta --reads /home/jd168902/mb5370-workshops/flye_genome/amtp4.fastq --out-dir /home/jd168902/mb5370-workshops/flye_genome/amtp4/30-contigger --config /opt/Flye-2.9.6/flye/config/bin_cfg/asm_raw_reads.cfg --repeat-graph /home/jd168902/mb5370-workshops/flye_genome/amtp4/20-repeat/repeat_graph_dump --graph-aln /home/jd168902/mb5370-workshops/flye_genome/amtp4/20-repeat/read_alignment_dump --log /home/jd168902/mb5370-workshops/flye_genome/amtp4/flye.log --threads 4 --min-ovlp 2000
+[2026-12-06 07:49:21] DEBUG: Build date: Oct 25 2026 06:37:36
+[2026-12-06 07:49:21] DEBUG: Total RAM: 31 Gb
+[2026-12-06 07:49:21] DEBUG: Available RAM: 29 Gb
+[2026-12-06 07:49:21] DEBUG: Total CPUs: 16
+[2026-12-06 07:49:21] DEBUG: Loading /opt/Flye-2.9.6/flye/config/bin_cfg/asm_raw_reads.cfg
+[2026-12-06 07:49:21] DEBUG: Loading /opt/Flye-2.9.6/flye/config/bin_cfg/asm_defaults.cfg
+[2026-12-06 07:49:21] DEBUG: 	big_genome_threshold=29000000
+[2026-12-06 07:49:21] DEBUG: 	meta_read_filter_kmer_freq=100
+[2026-12-06 07:49:21] DEBUG: 	chain_large_gap_penalty=2
+[2026-12-06 07:49:21] DEBUG: 	chain_small_gap_penalty=0.5
+[2026-12-06 07:49:21] DEBUG: 	chain_gap_jump_threshold=100
+[2026-12-06 07:49:21] DEBUG: 	max_jump_gap=500
+[2026-12-06 07:49:21] DEBUG: 	max_coverage_drop_rate=5
+[2026-12-06 07:49:21] DEBUG: 	max_extensions_drop_rate=5
+[2026-12-06 07:49:21] DEBUG: 	chimera_window=100
+[2026-12-06 07:49:21] DEBUG: 	chimera_overhang=1000
+[2026-12-06 07:49:21] DEBUG: 	min_reads_in_disjointig=4
+[2026-12-06 07:49:21] DEBUG: 	max_inner_reads=10
+[2026-12-06 07:49:21] DEBUG: 	max_inner_fraction=0.25
+[2026-12-06 07:49:21] DEBUG: 	aggressive_dup_filter=1
+[2026-12-06 07:49:21] DEBUG: 	max_separation=500
+[2026-12-06 07:49:21] DEBUG: 	unique_edge_length=50000
+[2026-12-06 07:49:21] DEBUG: 	min_repeat_res_support=0.51
+[2026-12-06 07:49:21] DEBUG: 	out_paths_ratio=5
+[2026-12-06 07:49:21] DEBUG: 	graph_cov_drop_rate=5
+[2026-12-06 07:49:21] DEBUG: 	coverage_estimate_window=100
+[2026-12-06 07:49:21] DEBUG: 	max_bubble_length=50000
+[2026-12-06 07:49:21] DEBUG: 	loop_coverage_rate=1.5
+[2026-12-06 07:49:21] DEBUG: 	repeat_edge_cov_mult=1.75
+[2026-12-06 07:49:21] DEBUG: 	weak_detach_rate=5
+[2026-12-06 07:49:21] DEBUG: 	tip_coverage_rate=2
+[2026-12-06 07:49:21] DEBUG: 	tip_length_rate=2
+[2026-12-06 07:49:21] DEBUG: 	output_gfa_before_rr=1
+[2026-12-06 07:49:21] DEBUG: 	remove_alt_edges=0
+[2026-12-06 07:49:21] DEBUG: 	low_cutoff_warning=1
+[2026-12-06 07:49:21] DEBUG: 	kmer_size=17
+[2026-12-06 07:49:21] DEBUG: 	use_minimizers=0
+[2026-12-06 07:49:21] DEBUG: 	reads_base_alignment=0
+[2026-12-06 07:49:21] DEBUG: 	meta_read_top_kmer_rate=0.40
+[2026-12-06 07:49:21] DEBUG: 	maximum_jump=1500
+[2026-12-06 07:49:21] DEBUG: 	maximum_overhang=1500
+[2026-12-06 07:49:21] DEBUG: 	repeat_kmer_rate=100
+[2026-12-06 07:49:21] DEBUG: 	assemble_ovlp_divergence=0.10
+[2026-12-06 07:49:21] DEBUG: 	assemble_divergence_relative=1
+[2026-12-06 07:49:21] DEBUG: 	repeat_graph_ovlp_divergence=0.08
+[2026-12-06 07:49:21] DEBUG: 	read_align_ovlp_divergence=0.25
+[2026-12-06 07:49:21] DEBUG: 	hpc_scoring_on=0
+[2026-12-06 07:49:21] DEBUG: 	add_unassembled_reads=0
+[2026-12-06 07:49:21] DEBUG: 	extend_contigs_with_repeats=0
+[2026-12-06 07:49:21] DEBUG: 	min_read_cov_cutoff=3
+[2026-12-06 07:49:21] DEBUG: 	short_tip_length=20000
+[2026-12-06 07:49:21] DEBUG: 	long_tip_length=100000
+[2026-12-06 07:49:21] DEBUG: Running with k-mer size: 17
+[2026-12-06 07:49:21] DEBUG: Selected minimum overlap 2000
+[2026-12-06 07:49:21] INFO: Reading sequences
+[2026-12-06 07:49:21] DEBUG: Building positional index
+[2026-12-06 07:49:21] DEBUG: Total sequence: 42405410 bp
+[2026-12-06 07:49:21] DEBUG: Flipped 0
+[2026-12-06 07:49:21] DEBUG: UPath 1: 1
+[2026-12-06 07:49:21] DEBUG: UPath 2: 5
+[2026-12-06 07:49:21] DEBUG: UPath 3: 9
+[2026-12-06 07:49:21] DEBUG: UPath 4: 13
+[2026-12-06 07:49:21] DEBUG: UPath 5: 15
+[2026-12-06 07:49:21] DEBUG: UPath 6: 25
+[2026-12-06 07:49:21] DEBUG: UPath 7: 26
+[2026-12-06 07:49:21] DEBUG: UPath 8: 37
+[2026-12-06 07:49:21] DEBUG: UPath 9: 39
+[2026-12-06 07:49:21] DEBUG: UPath 10: 48
+[2026-12-06 07:49:21] DEBUG: UPath 11: 49 -> 55
+[2026-12-06 07:49:21] DEBUG: UPath 12: 50
+[2026-12-06 07:49:21] DEBUG: UPath 13: 52
+[2026-12-06 07:49:21] DEBUG: UPath 14: 53
+[2026-12-06 07:49:21] DEBUG: UPath 15: 54
+[2026-12-06 07:49:21] DEBUG: UPath 16: -62 -> -218 -> 56
+[2026-12-06 07:49:21] DEBUG: UPath 17: 57
+[2026-12-06 07:49:21] DEBUG: UPath 18: -212 -> -217 -> 59
+[2026-12-06 07:49:21] DEBUG: UPath 19: 61
+[2026-12-06 07:49:21] DEBUG: UPath 20: 69
+[2026-12-06 07:49:21] DEBUG: UPath 21: 73
+[2026-12-06 07:49:21] DEBUG: UPath 22: 74
+[2026-12-06 07:49:21] DEBUG: UPath 23: 213 -> 83
+[2026-12-06 07:49:21] DEBUG: UPath 24: 87
+[2026-12-06 07:49:21] DEBUG: UPath 25: 98
+[2026-12-06 07:49:21] DEBUG: UPath 26: 108
+[2026-12-06 07:49:21] DEBUG: UPath 27: 117
+[2026-12-06 07:49:21] DEBUG: UPath 28: 118
+[2026-12-06 07:49:21] DEBUG: UPath 29: 119
+[2026-12-06 07:49:21] DEBUG: UPath 30: 120
+[2026-12-06 07:49:21] DEBUG: UPath 31: 121
+[2026-12-06 07:49:21] DEBUG: UPath 32: 122
+[2026-12-06 07:49:21] DEBUG: UPath 33: 124
+[2026-12-06 07:49:21] DEBUG: UPath 34: 125
+[2026-12-06 07:49:21] DEBUG: UPath 35: 126
+[2026-12-06 07:49:21] DEBUG: UPath 36: 214 -> 130
+[2026-12-06 07:49:21] DEBUG: UPath 37: 131
+[2026-12-06 07:49:21] DEBUG: UPath 38: 132
+[2026-12-06 07:49:21] DEBUG: UPath 39: 133
+[2026-12-06 07:49:21] DEBUG: UPath 40: 134
+[2026-12-06 07:49:21] DEBUG: UPath 41: 135
+[2026-12-06 07:49:21] DEBUG: UPath 42: 137 -> 138 -> 141
+[2026-12-06 07:49:21] DEBUG: UPath 43: 143
+[2026-12-06 07:49:21] DEBUG: UPath 44: 144
+[2026-12-06 07:49:21] DEBUG: UPath 45: 145
+[2026-12-06 07:49:21] DEBUG: UPath 46: 146
+[2026-12-06 07:49:21] DEBUG: UPath 47: 147
+[2026-12-06 07:49:21] DEBUG: UPath 48: 148
+[2026-12-06 07:49:21] DEBUG: UPath 49: 149
+[2026-12-06 07:49:21] DEBUG: UPath 50: 150
+[2026-12-06 07:49:21] DEBUG: UPath 51: 152
+[2026-12-06 07:49:21] DEBUG: UPath 52: 153
+[2026-12-06 07:49:21] DEBUG: UPath 53: 154
+[2026-12-06 07:49:21] DEBUG: UPath 54: 156
+[2026-12-06 07:49:21] DEBUG: UPath 55: 158
+[2026-12-06 07:49:21] DEBUG: UPath 56: 159
+[2026-12-06 07:49:21] DEBUG: UPath 57: 164
+[2026-12-06 07:49:21] DEBUG: UPath 58: 165
+[2026-12-06 07:49:21] DEBUG: UPath 59: 167
+[2026-12-06 07:49:21] DEBUG: UPath 60: 168
+[2026-12-06 07:49:21] DEBUG: UPath 61: 171
+[2026-12-06 07:49:21] DEBUG: UPath 62: 173
+[2026-12-06 07:49:21] DEBUG: UPath 63: 174
+[2026-12-06 07:49:21] DEBUG: UPath 64: 175
+[2026-12-06 07:49:21] DEBUG: UPath 65: 176
+[2026-12-06 07:49:21] DEBUG: UPath 66: 178
+[2026-12-06 07:49:21] DEBUG: UPath 67: 181
+[2026-12-06 07:49:21] DEBUG: UPath 68: 182
+[2026-12-06 07:49:21] DEBUG: UPath 69: 183
+[2026-12-06 07:49:21] DEBUG: UPath 70: 187
+[2026-12-06 07:49:21] DEBUG: UPath 71: 189
+[2026-12-06 07:49:21] DEBUG: UPath 72: 190
+[2026-12-06 07:49:21] DEBUG: UPath 73: 192
+[2026-12-06 07:49:21] DEBUG: UPath 74: 196
+[2026-12-06 07:49:21] DEBUG: UPath 75: 198
+[2026-12-06 07:49:21] DEBUG: UPath 76: 201
+[2026-12-06 07:49:21] DEBUG: UPath 77: 205
+[2026-12-06 07:49:21] DEBUG: UPath 78: 207
+[2026-12-06 07:49:21] DEBUG: UPath 79: 209
+[2026-12-06 07:49:21] DEBUG: UPath 80: 210 -> 211
+[2026-12-06 07:49:21] DEBUG: UPath 81: 215
+[2026-12-06 07:49:21] DEBUG: UPath 82: 216
+[2026-12-06 07:49:21] DEBUG: Final graph contains 82 egdes
+[2026-12-06 07:49:21] DEBUG: Extending contigs into repeats
+[2026-12-06 07:49:21] DEBUG: Covered 3 repetitive contigs
+[2026-12-06 07:49:21] INFO: Generated 79 contigs
+[2026-12-06 07:49:21] DEBUG: Writing FASTA
+[2026-12-06 07:49:21] DEBUG: Generating scaffold connections
+[2026-12-06 07:49:21] INFO: Added 0 scaffold connections
+[2026-12-06 07:49:21] DEBUG: Writing Dot
+[2026-12-06 07:49:21] DEBUG: Writing FASTA
+[2026-12-06 07:49:22] DEBUG: Writing Gfa
+[2026-12-06 07:49:22] DEBUG: Peak RAM usage: 0 Gb
+-----------End assembly log------------
+[2026-12-06 07:49:22] root: INFO: >>>STAGE: polishing
+[2026-12-06 07:49:22] root: INFO: Polishing genome (1/1)
+[2026-12-06 07:49:22] root: INFO: Running minimap2
+[2026-12-06 07:49:28] root: INFO: Separating alignment into bubbles
+[2026-12-06 07:49:43] root: DEBUG: Generated 243564 bubbles
+[2026-12-06 07:49:43] root: DEBUG: Split 12 long bubbles
+[2026-12-06 07:49:43] root: DEBUG: Skipped 13 empty bubbles
+[2026-12-06 07:49:43] root: DEBUG: Skipped 0 bubbles with long branches
+[2026-12-06 07:49:43] root: INFO: Alignment error rate: 0.106388
+[2026-12-06 07:49:43] root: INFO: Correcting bubbles
+[2026-12-06 07:50:32] root: DEBUG: Mean contig coverage: 7, selected threshold: 3
+[2026-12-06 07:50:32] root: DEBUG: Filtered 2 contigs of total length 37864
+[2026-12-06 07:50:32] root: DEBUG: Generating polished GFA
+[2026-12-06 07:50:35] root: DEBUG: 2 sequences remained unpolished
+[2026-12-06 07:50:35] root: INFO: >>>STAGE: finalize
+[2026-12-06 07:50:36] root: DEBUG: ---Output dir contents:----
+[2026-12-06 07:50:36] root: DEBUG: amtp4/
+[2026-12-06 07:50:36] root: DEBUG:     136.0 K     flye.log
+[2026-12-06 07:50:36] root: DEBUG:     4.0 M       assembly_graph.gfa
+[2026-12-06 07:50:36] root: DEBUG:     22.0 K      assembly_graph.gv
+[2026-12-06 07:50:36] root: DEBUG:     5.0 M       assembly.fasta
+[2026-12-06 07:50:36] root: DEBUG:     92.0 B      params.json
+[2026-12-06 07:50:36] root: DEBUG:     30-contigger/
+[2026-12-06 07:50:36] root: DEBUG:         2.0 K       contigs.fasta.fai
+[2026-12-06 07:50:36] root: DEBUG:         22.0 K      graph_final.gv
+[2026-12-06 07:50:36] root: DEBUG:         0.0 B       scaffolds_links.txt
+[2026-12-06 07:50:36] root: DEBUG:         4.0 M       graph_final.fasta
+[2026-12-06 07:50:36] root: DEBUG:         4.0 M       graph_final.gfa
+[2026-12-06 07:50:36] root: DEBUG:         2.0 K       contigs_stats.txt
+[2026-12-06 07:50:36] root: DEBUG:         4.0 M       contigs.fasta
+[2026-12-06 07:50:36] root: DEBUG:     20-repeat/
+[2026-12-06 07:50:36] root: DEBUG:         6.0 M       repeat_graph_edges.fasta
+[2026-12-06 07:50:36] root: DEBUG:         1.0 M       read_alignment_dump
+[2026-12-06 07:50:36] root: DEBUG:         24.0 K      graph_after_rr.gv
+[2026-12-06 07:50:36] root: DEBUG:         4.0 M       graph_before_rr.fasta
+[2026-12-06 07:50:36] root: DEBUG:         19.0 K      repeat_graph_dump
+[2026-12-06 07:50:36] root: DEBUG:         4.0 M       graph_before_rr.gfa
+[2026-12-06 07:50:36] root: DEBUG:         23.0 K      graph_before_rr.gv
+[2026-12-06 07:50:36] root: DEBUG:     00-assembly/
+[2026-12-06 07:50:36] root: DEBUG:         6.0 M       draft_assembly.fasta
+[2026-12-06 07:50:36] root: DEBUG:         6.0 K       draft_assembly.fasta.fai
+[2026-12-06 07:50:36] root: DEBUG:     10-consensus/
+[2026-12-06 07:50:36] root: DEBUG:         6.0 M       consensus.fasta
+[2026-12-06 07:50:36] root: DEBUG:         5.0 K       minimap.bam.csi
+[2026-12-06 07:50:36] root: DEBUG:         949.0 B     minimap.stderr
+[2026-12-06 07:50:36] root: DEBUG:     40-polishing/
+[2026-12-06 07:50:36] root: DEBUG:         2.0 K       filtered_contigs.fasta.fai
+[2026-12-06 07:50:36] root: DEBUG:         5.0 M       filtered_contigs.fasta
+[2026-12-06 07:50:36] root: DEBUG:         4.0 M       polished_edges.gfa
+[2026-12-06 07:50:36] root: DEBUG:         1.0 K       filtered_stats.txt
+[2026-12-06 07:50:36] root: DEBUG:         1.0 K       edges_aln.bam.csi
+[2026-12-06 07:50:36] root: DEBUG:         1.0 M       base_coverage.bed.gz
+[2026-12-06 07:50:36] root: DEBUG:         1.0 K       contigs_stats.txt
+[2026-12-06 07:50:36] root: DEBUG:         3.0 K       minimap_1.bam.csi
+[2026-12-06 07:50:36] root: DEBUG:         907.0 B     minimap.stderr
+[2026-12-06 07:50:36] root: DEBUG: --------------------------
+[2026-12-06 07:50:36] root: INFO: Assembly statistics:
+
+	Total length:	5164428
+	Fragments:	77
+	Fragments N50:	119681
+	Largest frg:	368927
+	Scaffolds:	0
+	Mean coverage:	7
+
+[2026-12-06 07:50:36] root: INFO: Final assembly: /home/jd168902/mb5370-workshops/flye_genome/amtp4/assembly.fasta

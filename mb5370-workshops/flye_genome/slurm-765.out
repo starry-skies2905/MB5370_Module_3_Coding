@@ -1,0 +1,69 @@
+Starting flye in /home/jd168902/mb5370-workshops/flye_genome at Sun 06 Dec 2026 07:46:28 UTC
+[2026-12-06 07:46:28] INFO: Starting Flye 2.9.6-b1802
+[2026-12-06 07:46:28] INFO: >>>STAGE: configure
+[2026-12-06 07:46:28] INFO: Configuring run
+[2026-12-06 07:46:29] INFO: Total read length: 42405410
+[2026-12-06 07:46:29] INFO: Input genome size: 5000000
+[2026-12-06 07:46:29] INFO: Estimated coverage: 8
+[2026-12-06 07:46:29] INFO: Reads N50/N90: 6484 / 1767
+[2026-12-06 07:46:29] INFO: Minimum overlap set to 2000
+[2026-12-06 07:46:29] INFO: >>>STAGE: assembly
+[2026-12-06 07:46:29] INFO: Assembling disjointigs
+[2026-12-06 07:46:29] INFO: Reading sequences
+[2026-12-06 07:46:45] INFO: Counting k-mers:
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 
+[2026-12-06 07:47:56] INFO: Filling index table (1/2)
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 
+[2026-12-06 07:48:07] INFO: Filling index table (2/2)
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 
+[2026-12-06 07:48:20] INFO: Extending reads
+[2026-12-06 07:48:28] INFO: Overlap-based coverage: 5
+[2026-12-06 07:48:28] INFO: Median overlap divergence: 0.104937
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 
+[2026-12-06 07:48:33] INFO: Assembled 186 disjointigs
+[2026-12-06 07:48:33] INFO: Generating sequence
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 
+[2026-12-06 07:48:37] INFO: Filtering contained disjointigs
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 
+[2026-12-06 07:48:39] INFO: Contained seqs: 2
+[2026-12-06 07:48:39] INFO: >>>STAGE: consensus
+[2026-12-06 07:48:39] INFO: Running Minimap2
+[2026-12-06 07:48:47] INFO: Computing consensus
+[2026-12-06 07:49:03] INFO: Alignment error rate: 0.157727
+[2026-12-06 07:49:03] INFO: >>>STAGE: repeat
+[2026-12-06 07:49:03] INFO: Building and resolving repeat graph
+[2026-12-06 07:49:03] INFO: Parsing disjointigs
+[2026-12-06 07:49:03] INFO: Building repeat graph
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 
+[2026-12-06 07:49:09] INFO: Median overlap divergence: 0.121981
+[2026-12-06 07:49:09] INFO: Parsing reads
+[2026-12-06 07:49:09] INFO: Aligning reads to the graph
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 
+[2026-12-06 07:49:21] INFO: Aligned read sequence: 34199239 / 37328040 (0.916181)
+[2026-12-06 07:49:21] INFO: Median overlap divergence: 0.0578838
+[2026-12-06 07:49:21] INFO: Mean edge coverage: 5
+[2026-12-06 07:49:21] INFO: Simplifying the graph
+[2026-12-06 07:49:21] INFO: >>>STAGE: contigger
+[2026-12-06 07:49:21] INFO: Generating contigs
+[2026-12-06 07:49:21] INFO: Reading sequences
+[2026-12-06 07:49:21] INFO: Generated 79 contigs
+[2026-12-06 07:49:21] INFO: Added 0 scaffold connections
+[2026-12-06 07:49:22] INFO: >>>STAGE: polishing
+[2026-12-06 07:49:22] INFO: Polishing genome (1/1)
+[2026-12-06 07:49:22] INFO: Running minimap2
+[2026-12-06 07:49:28] INFO: Separating alignment into bubbles
+[2026-12-06 07:49:43] INFO: Alignment error rate: 0.106388
+[2026-12-06 07:49:43] INFO: Correcting bubbles
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 
+[2026-12-06 07:50:35] INFO: >>>STAGE: finalize
+[2026-12-06 07:50:36] INFO: Assembly statistics:
+
+	Total length:	5164428
+	Fragments:	77
+	Fragments N50:	119681
+	Largest frg:	368927
+	Scaffolds:	0
+	Mean coverage:	7
+
+[2026-12-06 07:50:36] INFO: Final assembly: /home/jd168902/mb5370-workshops/flye_genome/amtp4/assembly.fasta
+Finished flye in /home/jd168902/mb5370-workshops/flye_genome at Sun 06 Dec 2026 07:50:36 UTC

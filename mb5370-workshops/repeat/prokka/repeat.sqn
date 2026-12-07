@@ -1,0 +1,362 @@
+Seq-entry ::= set {
+  class genbank ,
+  seq-set {
+    set {
+      class nuc-prot ,
+      descr {
+        source {
+          org {
+            taxname "Genus species" ,
+            orgname {
+              mod {
+                {
+                  subtype strain ,
+                  subname "strain" } } ,
+              gcode 11 } } } ,
+        comment "Annotated using prokka 1.14.6 from
+ https://github.com/tseemann/prokka" ,
+        user {
+          type
+            str "NcbiCleanup" ,
+          data {
+            {
+              label
+                str "method" ,
+              data
+                str "SeriousSeqEntryCleanup" } ,
+            {
+              label
+                str "version" ,
+              data
+                int 8 } ,
+            {
+              label
+                str "month" ,
+              data
+                int 12 } ,
+            {
+              label
+                str "day" ,
+              data
+                int 6 } ,
+            {
+              label
+                str "year" ,
+              data
+                int 2026 } } } ,
+        create-date
+          std {
+            year 2026 ,
+            month 12 ,
+            day 6 } } ,
+      seq-set {
+        seq {
+          id {
+            local
+              str "repeat_1" } ,
+          descr {
+            molinfo {
+              biomol genomic } } ,
+          inst {
+            repr raw ,
+            mol dna ,
+            length 5655 ,
+            seq-data
+              iupacna "TTAAAGCCTGGCGATGTCCTACTCTCACATGGGGAAGCCCCACACTACCATCGGC
+GCTAATTCGTTTCACTTCTGAGTTCGGCATGGAATCAGGTGGGTCCAAATCGCTATGGTCGCCAAGCAAATTCTTTAA
+TTCGGAAAACTGATTAAAAGTCTAAATACACATTCAAAGTTCTTGCTTTGAGTCCATCAAAACCCTTTGGGTGTTGTA
+TGGTTAAGCCTCACGGGCAATTAGTACAGGTTAGCTCAACGCCTCACAACGCTTACACACCCTGCCTATCAACGTTCT
+AGTCTCGAACAACCCTTTAGGACTCTCAAGGAGTCAGGGAAGACTCATCTCAGGGCTCGCTTCCCGCTTAGATGCTTT
+CAGCGGTTATCGATTCCGAACTTAGCTACCGGGCAATGCGTCTGGCGACACAACCCGAACACCAGAGGTTCGTCCACT
+CCGGTCCTCTCGTACTAGGAGCAGCCCCCTTCAATCTTCCAACGCCCACGGCGAGATAGGGACCGAACTGTCTCACGA
+CGTTCTAAACCCAGCTCGCGTACCACTTTAAATGGCGAACAGCCATACCCTTGGGACCGACTTCAGCCCGGGATGTGA
+TGAGCCGACATCGAGGTGCCAAACACCGCCGTCGATATGAACTCTTGGGCGGTATCAGCCTGTTATCCCCGGAGTACC
+TTTTATCCGTTGAGCGATGGCCCTTCCATACAGAACCACCGGATCACTATGACCTGCTTTCGCACCTGCTCGAATTGT
+CATTCTCGCAGTCAAGCGGGCTTATGCCATTGCACTAACCTCACGATGTCCAACCGTGATTAGCCCACCTTCGTGCTC
+CTCCGTTACTCTTTGGGAGGAGACCGCCCCAGTCAAACTACCCACCAGGCACTGTCCTCAACCCGGATAACGGGTCTA
+AGTTAGAACATCAACACTACAAGGGTGGTATTTCAAGGACGGCTCCACCGATACTGGCGTATCGGTTTCAAAGCCTCC
+CACCTATCCTACACATGTAGGGTCAATGTTCAGTGCCAAGCTGTAGTAAAGGTTCACGGGGTCTTTCCGTCTAGCCGC
+GGGTACACTGCATCTTCACAGCGATTTCAATTTCACTGAGTCTCGGGTGGAGACAGCGTGGCCATCATTACGCCATTC
+GTGCAGGTCGGAACTTACCCGACAAGGAATTTCGCTACCTTAGGACCGTTATAGTTACGGCCGCCGTTTACCAGGGCT
+TCGATCAAGAGCTTCGACTTACGTCTAACCCCATCAATTAACCTTCCGGCACCGGGCAGGCGTCACACCGTATACGTC
+ATCTTACGATTTTGCACAGTGCTGTGTTTTTAATAAACAGTTGCAGCCACCTGGTATCTGCGACTCTCAATAGCTCCA
+TCCGCAAGGGACTTCACCGTCAAGAGCGTACCTTCTCCCGAAGTTACGGTACCATTTTGCCTAGTTCCTTCACCCGAG
+TTCTCTCAAGCGCCTTGGTATTCTCTACCCGACCACCTGTGTCGGTTTGGGGTACGATTCCTTACAATCTGAAGCTTA
+GAGGCTTTTCTCGGAAGCATGGCATCAATGACTTCACTACCGTAGTAGCTCGACATCGTGTCTCAGCCTTAAAGAGAG
+CCGGATTTACCTAACTCTCAAGCCTACGCACTTGAACCTGGACAACCGTCGCCAGGCCCACCTAGCCTTCTCCGTCCC
+CCATCGCAATTGTAAGAAGTACGGGAATATTAACCCGTTTCCCATCGACTACGCCTTTCGGCCTCGCCTTAGGGTCGA
+CTTACCCTGCCCCGATTAACGTTGGACAGGAACCCTTGGTCTTCCGGCGAGGAGGTTTTTCACCCCTTTATCGTTACT
+CATGTCAGCATTCGCACTTCTGATACCTCCAGCAAGCTTTACAACTCACCTTCAACGGCTTACAGAACGCTCCCCTAC
+CCAATACAATAAATTGCATTGCCGCAGCTTCGGTTTATAGCTTAGCCCCGTTACATCTTCCGCGCAGGCCGACTCGAC
+TAGTGAGCTATTACGCTTTCTTTAAATGATGGCTGCTTCTAAGCCAACATCCTAGCTGTCTAAGCCTTCCCACATCGT
+TTCCCACTTAGCTATAATTTGGGACCTTAGCTGGCGGTCTGGGTTGTTTCCCTCTCCACGACGGACGTTAGCACCCGC
+CGTGTGTCTCCCGGATAGTACTTACTGGTATTCGGGTTTGCAAAGGGTTGGTAAGTCGGGATGACCCCTAGCCTTAAC
+AGTGCTCTACCCCCAGTAGTATTCGTCCGAGGCTCTACCTAAATAGATTTCGGGGAGAACCAGCTATCTCCAGGTTTG
+ATTGGCCTTTCACCCCTAGCCACAAGTCATCCGCTAATTTTTCAACATTAGTCGGTTCGGTCCTCCAGTTGATGTTAC
+TCAACCTTCAACCTGCCCATGGCTAGATCACCTGGTTTCGGGTCTATATCCAGCAACTCGACGCCCAGTTAAGACTCG
+ATTTCTCTACGGCTCCCCTAGATGGTTAACCTTGCTACTGAATATAAGTCGCTGACCCATTATACAAAAGGTACGCAG
+TCACACCACGAAGGTGCTCCTACTGCTTGTACGTACACGGTTTCAGGTTCTATTTCACTCCCCTCACAGGGGTTCTTT
+TCGCCTTTCCCTCACGGTACTGGTTCACTATCGGTCAGTCAGTAGTATTTAGCCTTGGAGGATGGTCCCCCATATTCA
+GACAGGATATCACGTGTCCCGCCCTACTCGATTTCACTGATGATGAGATGTCGGTTACAGGGCTATCACCCTGTATCG
+CGCCACTTTCCAGAGGCTTCACCTGTCTCATTAAAAGCTTAAGGGCTAGTCCAATTTCGCTCGCCGCTACTTTCGGAA
+TCTCGGTTGATTTCTTTTCCTCGGGGTACTTAGATGTTTCAGTTCCCCGGTTCGCCCTGTTAACCTATGTATTCAGTT
+AACAGTAATTGCTTATGCAATTGGGTTTCCCCATTCAGAAATCCCAGACTCAAATGGTTGTTACTACCTAATCTGGGC
+TTATCGCAAGTTACTACGTCTTTCATCGCCTCTGACTGCCAAGGCATCCACCGTGTACGCTTAGTCACTTAACCATAC
+AACCCCAAAGGGTCTTCTGTTTAAACAACCAAAGTTGTCTGCATTTTTATACATGTGCAGACACGATTTTGCCGGACT
+CAAATATTAAACATCACAAGGATGTTTCCAAGAACACTTGAATGTGTGTTGGTACCTAATTCATAGAATTAGGATTTG
+AGAACTTTAATTGAATAACAACGCATCTCAAAGAGATGGGGATTGTTGTTATTCGTCAGCTTTCCAAATTGTTAAAGA
+GCATGTTTCTTCACAAGGAAGTACATTTTCTAAAGACTTTCGGCGTCGAAAATTCCAACCACATACTCGTTACTGAAG
+TGGTTTGGAAATCCTAATCCAAAAATACTTAGAGAATGGTGGGCGATACCGGGCTCGAACCAGTGACCCCTGCTTGTA
+AGGCAGGTGCTCTCCCAACTGAGCTAATCGCCCACATAAGTTTTAATTCTTCGTGGAGAAGAATGGTGGGTCGTGCAG
+GATTCGAACCTGCGACCAATTGATTAAAAGTCAACTGCTCTACCAACTGAGCTAACGACCCAATGGTATCCCGTAGGG
+GAGTCGAACCCCTGTTACCGCCGTGAAAGGGCGGTGTCCTAAGCCTCTAGACGAACGGGACACTAAGTTGAACATCTT
+GGGGATGTTCTATCTCTTAAACTACATAAACCATCAATCTGTGTGAACACTCATCGCAATAATCATCGTATAAGGAGG
+TGATCCAGCCCCGGGTTCCCCTAGGGCTACCTTGTTACGACTTCACCCCAGTCATGAACCACAAAGTGGTGAGCGTCC
+TCCCGAAGGTTAAACTACCCACTTCTTTTGCAGCCCACTCCCATGGTGTGACGGGCGGTGTGTACAAGGCCCGGGAAC
+GTATTCACCGTGGCATTCTGATCCACGATTACTAGCGATTCCGACTTCACGGAGTCGAGTTGCAGACTCCGATCCGGA
+CTACGACGCACTTTTGGGATTCGCTCACTTTCGCAAGTTGGCCGCCCTCTGTATGCGCCATTGTAGCACGTGTGTAGC
+CCTACTCGTAAGGGCCATGATGACTTGACGTCGTCCCCACCTTCCTCCGGTTTATCACCTAAGCAGTCTCCTGGAGTT
+CCCACCATTACGTGCTGGCAAACAAGGATAAGGGTTGCGCTCGTTGCGGGACTTAACCCAACATTTCACAACACGAGC
+TGACGACAGCCATGCAGCACCTGTCTCAGAGTTCCCGAAGGCACCAATCCATCTCTGGAAAGTTCTCTGGATGTCAAG
+AGTAGGTAAGGTTCTTCGCGTTGCATCGAATTAAACCACATGCTCCACCGCTTGTGCGGGCCCCCGTCAATTCATTTG
+AGTTTTAATCTTGCGACCGTACTCCCCGGGCGGTCTACTTAACGCGTTAGCTCCGAAAGCCACGGCTCAAGGCCACAA
+CCTCCAAGTAGACATCGTTTACGGCGTGGACTACCAGGGTATCTAATCCTGTTTGCTCCCCACGCTTTCGCATCTGAG
+TGTCAGTATCTCGTCCAGGGGCCGCCTTCGCCACTCCAGTATTCCTTCAGATCTCTACGCATTTCACCGCTACACCTG
+AAATTCTACCCCTCTACAGTACTCTAGTCTGCCAGTTTCAAATGCAATTCCGAGGTTGAGCCCCGGGCTTTCACATCT
+GACTTAACAAACCACCTGCATGCGCTTTACGCCCAGTAATTCCGATTAACGCTCGCACCCTCCGTATTACCGCGGCTG
+CTGGCACGGAGTTAGCTAATGCTTCTTCTGCAGCTAACGTCAAATCCATACGCTATTAACGCATGAACCTTCCTCACT
+GCTGAAAGTACTTTACAACCCGAAGGCCTTCTTCATACACGCGGCATGGCTGCATCAGGCTTGCGCCCATTGTGCAAT
+ATTCCCCACTGCTGCCTCCCGTAGGAGTCTGGACCGTGTCTCCAGTTCCAGTGTGGCTGATCATCCTCTCAGACCAGC
+TAGGGATCGTCGCCTTGGTGAGCCCTTACCTCACCAACTAGCTAATCCCACCTGGGCATATCCTGACGCGAGAGGCCC
+GAAGGTCCCCTCTTTGAGCCGAAGCTATTATGCGGTATTAGCCATCGTTTCCAATGGTTATCCCCACATCAGGGCAAT
+TTCCCGGGCATTACTCACCCGTCCGCCGCTCGACGCCGTTAACGTCCCCGAAGGTTCAGTTAACTCGTTTCCGCTCGA
+CTTGCATGTGTTAGGCCTGCCGCCAGCGTTCAATCTGAGCCATGATCAAACTCTTCAATTTAAGATTTTGTTCGGCTC
+AATGAATACTGAACATTACATAAAGTAATGTTTGAATTGACTGTGCTGAGTCTTTCGACTCGTTGGTCACTTCGTATC
+ATTGAAACCTAATTTGAAACCGAAGTTTCTAATTGGATTATCATCAACGAGTGCCCACACAGATTGATAGGTTTATAT
+TGTTAAAGAGCTTTGCTTTCAGTGCTTTAGCACTTAAGCAGGACGCGTATAATACGCTATTGACTCAGTAAGTCAACA
+TAAAACTCTAAGAAAACTTAAAGATTTATGGTGACTTGTCTACAAAGTAGACAAAGTCGAAA" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 2 ,
+                    data
+                      rna {
+                        type rRNA ,
+                        ext
+                          name "5S ribosomal RNA" } ,
+                    location
+                      int {
+                        from 8 ,
+                        to 118 ,
+                        strand minus ,
+                        id
+                          local
+                            str "repeat_1" } ,
+                    xref {
+                      {
+                        data
+                          gene {
+                            locus-tag "IJNIMFGA_00001" } } } } ,
+                  {
+                    id
+                      local
+                        id 3 ,
+                    data
+                      rna {
+                        type rRNA ,
+                        ext
+                          name "23S ribosomal RNA" } ,
+                    location
+                      int {
+                        from 211 ,
+                        to 3090 ,
+                        strand minus ,
+                        id
+                          local
+                            str "repeat_1" } ,
+                    xref {
+                      {
+                        data
+                          gene {
+                            locus-tag "IJNIMFGA_00002" } } } } ,
+                  {
+                    id
+                      local
+                        id 4 ,
+                    data
+                      rna {
+                        type tRNA ,
+                        ext
+                          tRNA {
+                            aa
+                              ncbieaa 86 } } ,
+                    comment "tRNA-Val(tac)" ,
+                    location
+                      int {
+                        from 3445 ,
+                        to 3519 ,
+                        strand minus ,
+                        id
+                          local
+                            str "repeat_1" } ,
+                    qual {
+                      {
+                        qual "inference" ,
+                        val "COORDINATES: profile:Aragorn:001002" } } ,
+                    xref {
+                      {
+                        data
+                          gene {
+                            locus-tag "IJNIMFGA_00004" } } } } ,
+                  {
+                    id
+                      local
+                        id 5 ,
+                    data
+                      rna {
+                        type tRNA ,
+                        ext
+                          tRNA {
+                            aa
+                              ncbieaa 75 } } ,
+                    comment "tRNA-Lys(ttt)" ,
+                    location
+                      int {
+                        from 3550 ,
+                        to 3625 ,
+                        strand minus ,
+                        id
+                          local
+                            str "repeat_1" } ,
+                    qual {
+                      {
+                        qual "inference" ,
+                        val "COORDINATES: profile:Aragorn:001002" } } ,
+                    xref {
+                      {
+                        data
+                          gene {
+                            locus-tag "IJNIMFGA_00005" } } } } ,
+                  {
+                    id
+                      local
+                        id 6 ,
+                    data
+                      rna {
+                        type tRNA ,
+                        ext
+                          tRNA {
+                            aa
+                              ncbieaa 69 } } ,
+                    comment "tRNA-Glu(ttc)" ,
+                    location
+                      int {
+                        from 3628 ,
+                        to 3703 ,
+                        strand minus ,
+                        id
+                          local
+                            str "repeat_1" } ,
+                    qual {
+                      {
+                        qual "inference" ,
+                        val "COORDINATES: profile:Aragorn:001002" } } ,
+                    xref {
+                      {
+                        data
+                          gene {
+                            locus-tag "IJNIMFGA_00006" } } } } ,
+                  {
+                    id
+                      local
+                        id 7 ,
+                    data
+                      rna {
+                        type rRNA ,
+                        ext
+                          name "16S ribosomal RNA" } ,
+                    location
+                      int {
+                        from 3792 ,
+                        to 5338 ,
+                        strand minus ,
+                        id
+                          local
+                            str "repeat_1" } ,
+                    xref {
+                      {
+                        data
+                          gene {
+                            locus-tag "IJNIMFGA_00007" } } } } } } } } ,
+        seq {
+          id {
+            local
+              str "repeat_1_1" } ,
+          descr {
+            title "hypothetical protein IJNIMFGA_00003 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 45 ,
+            seq-data
+              ncbieaa "MGIVVIRQLSKLLKSMFLHKEVHFLKTFGVENSNHILVTEVVWKS" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 8 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 44 ,
+                        id
+                          local
+                            str "repeat_1_1" } } } } } } } ,
+      annot {
+        {
+          data
+            ftable {
+              {
+                id
+                  local
+                    id 1 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    local
+                      str "repeat_1_1" ,
+                location
+                  int {
+                    from 3288 ,
+                    to 3425 ,
+                    strand plus ,
+                    id
+                      local
+                        str "repeat_1" } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } ,
+                xref {
+                  {
+                    data
+                      gene {
+                        locus-tag "IJNIMFGA_00003" } } } } } } } } } }

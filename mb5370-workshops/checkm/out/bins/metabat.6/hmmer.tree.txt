@@ -1,0 +1,19 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+contig_14_87         -             99 Ribosomal_L10        PF00466.15   100    0.0064   13.4   0.1   1   1   4.6e-06     0.008   13.0   0.1     3    28    23    48    21    62 0.92 # 53557 # 53853 # 1 # ID=2_87;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.461
+contig_10_279        -             81 Ribosomal_L18p       PF00861.17   119    0.0093   13.1   0.1   1   1   6.5e-06     0.011   12.8   0.1    71   108    13    50     2    62 0.85 # 216461 # 216703 # -1 # ID=1_279;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.461
+contig_14_426        -            643 TIGR00344            TIGR00344    847   0.00016   16.7   0.1   1   1   1.3e-07   0.00022   16.2   0.1   555   676    72   200    51   255 0.76 # 264082 # 266010 # 1 # ID=2_426;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.444
+contig_17_60         -            692 TIGR00422            TIGR00422    863   6.7e-17   57.3   5.4   1   3   2.6e-12   4.6e-09   31.4   0.0    37    89    15    67     4    88 0.87 # 45247 # 47322 # -1 # ID=3_60;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.464
+contig_17_60         -            692 TIGR00422            TIGR00422    863   6.7e-17   57.3   5.4   2   3      0.01        18   -0.3   0.1   386   414   219   249   193   263 0.80 # 45247 # 47322 # -1 # ID=3_60;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.464
+contig_17_60         -            692 TIGR00422            TIGR00422    863   6.7e-17   57.3   5.4   3   3   5.9e-11     1e-07   27.0   0.4   511   703   323   521   273   637 0.69 # 45247 # 47322 # -1 # ID=3_60;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.464
+#
+# Program:         hmmsearch
+# Version:         3.3.2 (Nov 2020)
+# Pipeline mode:   SEARCH
+# Query file:      /tmp/6d7e184e-5705-4a33-922f-60b17a554e24
+# Target file:     out/bins/metabat.6/genes.faa
+# Option settings: hmmsearch --domtblout out/bins/metabat.6/hmmer.tree.txt --noali --notextw -E 0.1 --domE 0.1 --cpu 1 /tmp/6d7e184e-5705-4a33-922f-60b17a554e24 out/bins/metabat.6/genes.faa 
+# Current dir:     /home/jd168902/mb5370-workshops/checkm
+# Date:            Sun Dec  6 11:24:29 2026
+# [ok]

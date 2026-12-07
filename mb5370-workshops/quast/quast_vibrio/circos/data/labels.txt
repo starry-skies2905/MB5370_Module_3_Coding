@@ -1,0 +1,1 @@
+tig00000017	0	0	null	track0=assembly1,track1=assembly2,track2=ANY,track3=coverage

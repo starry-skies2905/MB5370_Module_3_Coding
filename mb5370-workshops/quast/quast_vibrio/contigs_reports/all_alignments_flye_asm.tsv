@@ -1,0 +1,4 @@
+S1	E1	S2	E2	Reference	Contig	IDY	Ambiguous	Best_group
+1673052	1677093	4044	1	tig00000017	contig_2	99.11		True
+CONTIG	contig_2	4044	correct
+CONTIG	contig_67	7026	unaligned
