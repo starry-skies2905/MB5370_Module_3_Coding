@@ -1,0 +1,556 @@
+---
+title: "Workshop 4: Investigating the Microbial Community of Coral Black Band Disease (BBD)"
+author: "Nur Imannina Binti Adam"
+date: "2026-11-04"
+output:
+  html_document:
+    toc: true
+    toc_depth: 3
+    number_sections: false
+    code_folding: show
+---
+
+# How to use these notes
+
+These notes combine the six workflow files into one document, from assembly to metabolic pathway interpretation. Each stage explains its purpose, commands, checks and recorded findings. Bash code is shown for reference with `eval=FALSE`: knitting this document displays the notes without executing commands or submitting jobs. Run the commands separately in the workshop computing environment when needed. Paths, software containers and Slurm resources refer to that teaching environment.
+
+For a job script, save the complete code block beginning with `#!/bin/bash` into the stated `.sh` file before using `sbatch`. Submission and output-file presence alone do not establish successful application completion; inspect the relevant logs too. The notes record existing evidence and do not represent a new execution of the workflow.
+
+# Workflow and data used
+
+The final analysis used the **supplied prepared assembly and prepared MetaBAT bins**. The local CheckM results were verified as identical to the supplied results. Earlier assembly/binning commands and the failed CheckM attempt are retained as reference and troubleshooting notes. They are not the source of the final prepared-data results. In particular, the exploratory `contig_119` and prepared `contig_328` are different sequences from different assembly contexts.
+
+| Step | Tool | Main task | Output used in the next stage |
+|---|---|---|---|
+| 1 | Flye | Assemble reads, or use the supplied assembly | Assembly FASTA and assembly information |
+| 2 | MetaBAT2 | Group contigs, or use the matching supplied bins | Bin FASTA files |
+| 3 | CheckM | Inspect quality and select bins | Quality results and `bbd_topbins.txt` |
+| 4 | GTDB-Tk | Assign taxonomy to selected bins | Taxonomic summary |
+| 5 | Prokka | Annotate selected bins | Per-bin annotation TSV files |
+| 6 | MinPath | Infer pathways from enzyme annotations | Per-bin reports and details files |
+
+Taxonomy and gene annotation use the same selected bins. MinPath uses the Prokka annotations; taxonomy supports interpretation of its results.
+
+# Step 1: Assembly
+
+## 1.1 Purpose and biological context
+
+Flye reconstructs longer sequences from overlapping Nanopore reads collected from a black band disease microbial community. Metagenome mode accommodates a mixture of genomes with uneven coverage. An assembly is a reconstruction, not proof that each microbial genome has been recovered completely.
+
+The guide describes BBD samples from *Acropora hyacinthus* at Orpheus Island, collected in 2023. This analysis uses the teaching subset rather than the full sequencing dataset.
+
+## 1.2 Prepared assembly used for the final analysis
+
+I continued the workshop using the supplied pre-assembled BBD dataset. The assembly procedure below documents how the workflow operates; it is not a claim that I generated the supplied assembly myself.
+
+The guide provides this symbolic-link command, run only when a local `bbd` entry does not already exist:
+
+```{bash, eval=FALSE}
+cd ~/bbd-metagenome/flye
+ln -s /pvol/data/mg/bbd/flye/bbd .
+```
+
+The link makes the prepared assembly available under `flye/bbd`. Existing own-run output must be backed up and moved aside before creating this link; do not delete or overwrite it blindly. Input provenance can be checked with:
+
+```{bash, eval=FALSE}
+readlink -f ~/bbd-metagenome/flye/bbd
+ls -lh ~/bbd-metagenome/flye/bbd/assembly.fasta
+```
+
+## 1.3 Assembly workflow reference / earlier attempt
+
+## 1.4 Prepare input
+
+Commands are run inside `flye/`. A symbolic link provides access to the reads without copying the large file.
+
+```{bash, eval=FALSE}
+cd ~/bbd-metagenome/flye
+ln -s /pvol/data/metagenome_assembly/bbd_0.1.fastq.gz .
+ls -lh bbd_0.1.fastq.gz
+```
+
+Do not recreate a link if it already exists. Inspect its destination first.
+
+## 1.5 Assembly job
+
+Save the following as `flye/run_flye_bbd.sh`. Resource settings follow the guide; `set -euo pipefail` is an added safeguard so a failed command does not lead to a misleading success message.
+
+```{bash, eval=FALSE}
+#!/bin/bash
+#SBATCH --time=720
+#SBATCH --cpus-per-task=12 --mem=20gb
+set -euo pipefail
+cd "$HOME/bbd-metagenome/flye"
+echo "Starting Flye at $(date)"
+flye --nano-hq bbd_0.1.fastq.gz --threads 12 --out-dir bbd --meta
+echo "Flye completed successfully at $(date)"
+```
+
+```{bash, eval=FALSE}
+cd ~/bbd-metagenome/flye
+sbatch run_flye_bbd.sh
+squeue -u "$USER"
+tail -n 40 bbd/flye.log
+ls -lh bbd/assembly.fasta bbd/assembly_graph.gfa bbd/assembly_info.txt
+```
+
+`--nano-hq` specifies high-quality Nanopore reads; `--meta` selects metagenome mode. Slurm runs the job with the requested resources. Submission is not completion, and a job leaving the queue does not prove success. Check the actual log and final files as well as Slurm accounting. Submit a job once rather than repeating it while it is queued.
+
+## 1.6 Earlier exploratory observation (not the final prepared dataset)
+
+The early assembly's longest contig was `contig_119`, with a length of **4,706,701 bp**, as shown by the length listing. Total assembly length, total contig count, circularity and a successful final job status were not supplied for this assembly, so they are not invented here.
+
+# Step 2: Binning
+
+## 2.1 Purpose
+
+MetaBAT2 groups contigs into candidate genome bins using sequence composition and supplied coverage information. A bin is a hypothesis about genome membership, not automatically a confirmed species. Genomes may be split between bins, unrelated sequences may be combined, and some contigs may remain unbinned.
+
+## 2.2 Prepared bins used for the final analysis
+
+I used the **prepared MetaBAT bins supplied with Workshop 4**, matched to the supplied prepared assembly. I did not treat these as bins generated by my earlier own-assembly run.
+
+The guide provides this link command, used only when a local `bins_bbd` entry does not already exist:
+
+```{bash, eval=FALSE}
+cd ~/bbd-metagenome/metabat
+ln -s /pvol/data/mg/bbd/metabat/bins_bbd .
+```
+
+Any existing own-run bins must be backed up and moved aside before creating the link. The final source and contents can be inspected with:
+
+```{bash, eval=FALSE}
+readlink -f ~/bbd-metagenome/metabat/bins_bbd
+ls ~/bbd-metagenome/metabat/bins_bbd/
+```
+
+## 2.3 Binning workflow reference / earlier attempt
+
+The following commands explain the binning workflow. They are not a claim that I generated the supplied prepared bins, and should not be rerun into the linked prepared output directory.
+
+## 2.4 Prepare depth information
+
+Commands are run inside `metabat/` after assembly finishes.
+
+```{bash, eval=FALSE}
+cd ~/bbd-metagenome/metabat
+awk 'BEGIN {OFS="\t"} !/^#/ {print $1,$3}' \
+  ../flye/bbd/assembly_info.txt > depths_bbd.txt
+head depths_bbd.txt
+```
+
+This extracts sequence names and coverage values from the assembly information. The header is excluded and output is tab-separated.
+
+## 2.5 Match sequence order and bin
+
+```{bash, eval=FALSE}
+awk '{print $1}' depths_bbd.txt | \
+  xargs samtools faidx ../flye/bbd/assembly.fasta > assembly_bbd_ordered.fasta
+metabat2 -i assembly_bbd_ordered.fasta -a depths_bbd.txt \
+  --cvExt -o bins_bbd/metabat --seed 5
+grep '^>' bins_bbd/metabat.*.fa
+```
+
+`samtools faidx` retrieves sequences in the depth table's order. MetaBAT2 receives that ordered FASTA and the matching coverage file. The fixed seed records a reproducibility setting. The header listing shows which contigs occur in each output bin.
+
+## 2.6 Longest contig in the prepared bins
+
+The prepared bin set already includes the separately retained `contig_328`. It does not need to be extracted again. The early own-assembly identifier `contig_119` is not an alternative name for this sequence.
+
+## 2.7 Available observation
+
+A later downstream selection list contained 14 identifiers: `contig_328` and 13 MetaBAT bins. This is a selected subset, not evidence of the total number of bins produced by the early MetaBAT run. The total number of prepared bins cannot be inferred from this selected list alone.
+
+# Step 3: Bin quality and selection
+
+## 3.1 Purpose
+
+CheckM assesses genome bins using lineage-specific marker genes. Completeness estimates the extent of expected marker recovery; contamination reflects excess marker copies. Strain heterogeneity describes similarity among duplicated markers and is not the proportion of all reads belonging to different strains. These are estimates whose reliability depends on marker lineage, genome biology and assembly quality.
+
+## 3.2 Confirmed results source
+
+I used the **prepared CheckM results supplied for Workshop 4**, corresponding to the prepared assembly and bins used for downstream analysis. I verified that my local `checkm_results_bbd.txt` was identical to the supplied file using `cmp`. My initial CheckM attempt failed because an input FASTA contained a header without sequence; the quality estimates reported here therefore come from the supplied results, rather than that failed run.
+
+```{bash, eval=FALSE}
+cd ~/bbd-metagenome/checkm
+cmp -s checkm_results_bbd.txt \
+  /pvol/data/mg/bbd/checkm/checkm_results_bbd.txt \
+  && echo "MATCH: using prepared CheckM results" \
+  || echo "Different file or a file is missing"
+```
+
+The Terminal returned **`MATCH: using prepared CheckM results`**, confirming that the two results files were byte-for-byte identical. A successful personal rerun was not required for the prepared-data workflow.
+
+## 3.3 Earlier input preparation and troubleshooting
+
+The following input checks document the earlier own-analysis attempt, not the generation of the supplied results.
+
+```{bash, eval=FALSE}
+cd ~/bbd-metagenome/checkm
+cp ../metabat/bins_bbd/*.fa bins_bbd/
+for file in bins_bbd/*.fa; do
+  bioawk -c fastx -v file="$file" \
+    'length($seq)==0 {print "EMPTY SEQUENCE:",file,$name}' "$file"
+done
+```
+
+A valid FASTA needs sequence as well as a header. A placeholder called `contig_XX.fa` contained only `>contig_XX`. This must be excluded from the inputs; do not treat it as a biological bin.
+
+## 3.4 Corrected job script (reference only)
+
+The following corrected script was proposed during troubleshooting. It is retained as a workflow reference, not as the source of the reported results or a claim of a successful personal rerun. Its separate output names preserve the original attempt. It does not need to be submitted to use the prepared results.
+
+```{bash, eval=FALSE}
+#!/bin/bash
+#SBATCH --time=60
+#SBATCH --cpus-per-task=6 --mem=40gb
+set -euo pipefail
+cd "$HOME/bbd-metagenome/checkm"
+apptainer run -B /pvol/:/pvol /pvol/data/sif/checkm.sif \
+  checkm lineage_wf bins_bbd out_own_assembly \
+  -t 6 -x fa -f checkm_results_own.txt
+echo "CheckM completed successfully at $(date)"
+```
+
+```{bash, eval=FALSE}
+sbatch run_checkm_bbd.sh
+squeue -u "$USER"
+```
+
+## 3.5 Troubleshooting result
+
+Job **772** was accepted and allocated to the high-memory partition. Its later `COMPLETED 0:0` status did not establish application success: the log showed CheckM terminating with `ZeroDivisionError` while validating nucleotide sequences. The header-only placeholder provided an explanation for this error. The original script continued to its final echo, masking the failure in the shell exit status.
+
+No completeness or contamination result is attributed to that failed job.
+
+## 3.6 Selection for downstream analysis
+
+I selected bins from the verified prepared `checkm_results_bbd.txt`, using the matching prepared bin set for downstream analysis.
+
+```{bash, eval=FALSE}
+head -n 20 checkm_results_bbd.txt
+awk '($13 ~ /^[0-9]+([.][0-9]+)?$/) && $13>15 {print $1}' \
+  checkm_results_bbd.txt > bbd_topbins.txt
+cat bbd_topbins.txt
+```
+
+The filter follows the guide's completeness threshold, assuming completeness is column 13 in this human-readable output. Inspect the header before using it. A threshold above 15% is a permissive teaching filter, not a high-quality genome standard. Contamination and other metrics still matter.
+
+The visible selected list contained **14 bins**: `contig_328`, `metabat.26`, `metabat.5`, `metabat.35`, `metabat.38`, `metabat.47`, `metabat.29`, `metabat.40`, `metabat.28`, `metabat.16`, `metabat.51`, `metabat.3`, `metabat.62` and `metabat.10`.
+
+A visible row for `contig_328` reported **97.62% completeness**, **1.64% contamination** and **14.29% strain heterogeneity**. These estimates belong to `contig_328` in the prepared dataset. They do not describe the early own-assembly contig `contig_119`.
+
+# Step 4: Taxonomic classification
+
+## 4.1 Purpose
+
+GTDB-Tk classifies candidate genomes against the Genome Taxonomy Database using genomic evidence. Taxonomic classification complements quality assessment but does not establish that a bin is complete, uncontaminated or metabolically active.
+
+## 4.2 Prepare selected genomes
+
+Use one consistent set of bins and its matching CheckM selection list. The following records the guide's copying step; an error must be resolved rather than ignored.
+
+```{bash, eval=FALSE}
+cd ~/bbd-metagenome/gtdbtk
+while IFS= read -r bin; do
+  cp "../metabat/bins_bbd/${bin}.fa" genomes/
+done < ../checkm/bbd_topbins.txt
+ls genomes/
+```
+
+An earlier screenshot showed a failed copy for `contig_328.fa` while sources were mixed. The final workflow uses the prepared assembly and bins, as confirmed by the user. Copy inputs from that prepared set consistently; do not substitute own-assembly contigs with similar identifiers. The screenshots do not establish whether the taxonomy summary itself was newly generated or supplied, so no personal classification-run success is asserted.
+
+## 4.3 Classification job
+
+Save as `gtdbtk/run_gtdbtk.sh` after validating the inputs. Resource and reference settings follow the teaching environment.
+
+```{bash, eval=FALSE}
+#!/bin/bash
+#SBATCH --time=120
+#SBATCH --cpus-per-task=2 --mem=56gb
+set -euo pipefail
+cd "$HOME/bbd-metagenome/gtdbtk"
+apptainer run \
+  -B /pvol:/pvol,/pvol/data/mg/gtdbtkdata/release207_v2/:/refdata \
+  /pvol/data/sif/gtdbtk.sif \
+  classify_wf -x fa --cpus 2 --genome_dir genomes \
+  --out_dir out --skip_ani_screen
+```
+
+```{bash, eval=FALSE}
+sbatch run_gtdbtk.sh
+# After successful completion:
+ls -lh out/gtdbtk.bac120.summary.tsv
+cp out/gtdbtk.bac120.summary.tsv .
+```
+
+## 4.4 Classification results visible in screenshots
+
+| Bin | Order | Family | Genus | Species assignment |
+|---|---|---|---|---|
+| contig_328 | Cytophagales | Bernardetiaceae | UBA2561 | UBA2561 sp002340355 |
+| metabat.28 | Desulfobacterales | Desulforegulaceae | Not assigned | Not assigned |
+| metabat.3 | Lachnospirales | Vallitaleaceae | Not assigned | Not assigned |
+| metabat.26 | Cyanobacteriales | Desertifilaceae | Roseofilum | Roseofilum reptotaenium_A |
+| metabat.40 | Campylobacterales | Arcobacteraceae | Halarcobacter | Not assigned |
+| metabat.62 | Campylobacterales | Sulfurospirillaceae | Sulfurospirillum_A | Not assigned |
+
+Taxon suffixes are retained exactly as reported by GTDB-Tk. Empty species ranks do not justify inventing species names. These six classifications are supported by the screenshots; classifications for the remaining selected bins were not supplied.
+
+## 4.5 Retrieve supporting rows
+
+```{bash, eval=FALSE}
+awk -F '\t' '$1=="metabat.26" || $1=="metabat.40" || $1=="metabat.62" \
+  {print $1 "\t" $2}' gtdbtk.bac120.summary.tsv
+```
+
+In the classification string, `o__` denotes order and `f__` denotes family. Use taxonomy from the same source-bin set as the functional reports.
+
+# Step 5: Gene annotation
+
+## 5.1 Purpose
+
+Prokka predicts genomic features and attaches putative functions using sequence-based comparisons. Its annotations connect assembled DNA with possible biological functions. A predicted gene or enzyme does not show that it is expressed or that the organism performs the corresponding process under the sampled conditions.
+
+## 5.2 Test one bin
+
+The screenshots show use of `metabat.5`. This identifier is appropriate only if it occurs in the selected list and its FASTA belongs to the same workflow.
+
+```{bash, eval=FALSE}
+cd ~/bbd-metagenome/prokka
+bin=metabat.5
+prokka --cpus 2 --outdir "$bin" --prefix "$bin" \
+  "../metabat/bins_bbd/${bin}.fa"
+ls metabat.5/
+head metabat.5/metabat.5.tsv
+```
+
+This direct command requires Prokka to be available in the current shell. If a new shell lacks the workshop aliases, use the container configuration supplied in the job script rather than assuming the program is installed globally.
+
+## 5.3 Annotate selected bins through Slurm
+
+Save as `prokka/run_prokka.sh`. This version skips only an annotation with an existing non-empty TSV. An existing incomplete output folder requires inspection before rerunning; it is not automatically overwritten.
+
+```{bash, eval=FALSE}
+#!/bin/bash
+#SBATCH --time=90
+#SBATCH --cpus-per-task=2 --mem=2gb
+set -euo pipefail
+cd "$HOME/bbd-metagenome/prokka"
+while IFS= read -r bin; do
+  if [ -s "${bin}/${bin}.tsv" ]; then
+    echo "Existing TSV; inspect and retain: $bin"
+    continue
+  fi
+  apptainer run -B /pvol/:/pvol /pvol/data/sif/prokka.sif \
+    prokka --cpus 2 --outdir "$bin" --prefix "$bin" \
+    "../metabat/bins_bbd/${bin}.fa"
+done < ../checkm/bbd_topbins.txt
+```
+
+```{bash, eval=FALSE}
+sbatch run_prokka.sh
+squeue -u "$USER"
+```
+
+## 5.4 Output and interpretation
+
+The TSV records locus identifiers and available annotations, including feature type, length, gene name, EC number, COG and product. A hypothetical protein is a prediction without a specific assigned function; it is not proof that the sequence is non-functional.
+
+The supplied screenshot displayed EC annotations including **2.7.2.4** and **3.4.21.92** in the single-bin output. Full gene counts and annotation percentages were not provided, so no totals are claimed.
+
+## 5.5 Completion checks and confirmed result
+
+After the earlier missing-output errors, I checked every bin listed in `bbd_topbins.txt` for a non-empty annotation TSV and the success message in its Prokka log.
+
+```{bash, eval=FALSE}
+cd ~/bbd-metagenome/prokka
+while IFS= read -r bin; do
+  if [ ! -s "$bin/$bin.tsv" ]; then
+    echo "MISSING OR EMPTY TSV: $bin"
+  elif grep -q "Annotation finished successfully" "$bin/$bin.log"; then
+    echo "SUCCESS: $bin"
+  else
+    echo "CHECK LOG: $bin"
+  fi
+done < ../checkm/bbd_topbins.txt
+```
+
+The check returned **SUCCESS for all 14 selected bins**: `contig_328`, `metabat.26`, `metabat.5`, `metabat.35`, `metabat.38`, `metabat.47`, `metabat.29`, `metabat.40`, `metabat.28`, `metabat.16`, `metabat.51`, `metabat.3`, `metabat.62` and `metabat.10`.
+
+Each selected bin therefore had a non-empty TSV and a Prokka log recording successful annotation. No missing or empty TSVs were reported. This verifies annotation completion for the selected set; it does not prove that every gene was correctly identified or establish biological activity.
+
+# Step 6: Metabolic pathway inference
+
+## 6.1 Purpose
+
+MinPath uses annotated enzyme evidence to infer a parsimonious set of metabolic pathways. Its output describes inferred genetic potential. It does not measure pathway expression, reaction rates, photosynthesis or sulfide production.
+
+## 6.2 Prepare enzyme inputs
+
+Commands are run inside `minpath/`. EC numbers are taken from column 5 of the Prokka TSV and paired with locus identifiers. The header and rows without an EC annotation are excluded.
+
+```{bash, eval=FALSE}
+cd ~/bbd-metagenome/minpath
+awk -F '\t' 'BEGIN {OFS="\t"} NR>1 && $5!="" {print $1,$5}' \
+  ../prokka/metabat.5/metabat.5.tsv > metabat.5.ec
+head metabat.5.ec
+wc -l metabat.5.ec
+```
+
+## 6.3 Single-bin inference
+
+```{bash, eval=FALSE}
+minpath -ec metabat.5.ec -report metabat.5.ec.report \
+  -details metabat.5.ec.details
+head metabat.5.ec.report
+```
+
+`minpath` must be available in the shell. A screenshot showed `command not found`; that attempt did not run. Another showed `KeyboardInterrupt` after Ctrl+C; that attempt was incomplete. The final pathway-search screenshots demonstrate that report files were subsequently available, but not a complete verified rerun history.
+
+## 6.4 All-bin preparation and inference
+
+Run only after all required Prokka outputs have been validated. These loops stop with a message if a required TSV is missing or an EC input is empty, instead of silently treating absent input as absence of a pathway.
+
+```{bash, eval=FALSE}
+while IFS= read -r bin; do
+  if [ ! -s "../prokka/${bin}/${bin}.tsv" ]; then
+    echo "Missing TSV: $bin"
+    break
+  fi
+  awk -F '\t' 'BEGIN {OFS="\t"} NR>1 && $5!="" {print $1,$5}' \
+    "../prokka/${bin}/${bin}.tsv" > "${bin}.ec"
+done < ../checkm/bbd_topbins.txt
+
+while IFS= read -r bin; do
+  if [ ! -s "${bin}.ec" ]; then
+    echo "Empty or missing EC input; inspect: $bin"
+    break
+  fi
+  minpath -ec "${bin}.ec" -report "${bin}.ec.report" \
+    -details "${bin}.ec.details" || break
+done < ../checkm/bbd_topbins.txt
+```
+
+## 6.5 Verification of output availability
+
+I checked every selected bin for a non-empty MinPath report and details file:
+
+```{bash, eval=FALSE}
+cd ~/bbd-metagenome/minpath
+while IFS= read -r bin; do
+  if [ -s "$bin.ec.report" ] && [ -s "$bin.ec.details" ]; then
+    echo "FILES PRESENT: $bin"
+  else
+    echo "MISSING OR EMPTY: $bin"
+  fi
+done < ../checkm/bbd_topbins.txt
+```
+
+The Terminal returned **FILES PRESENT for all 14 selected bins**: `contig_328`, `metabat.26`, `metabat.5`, `metabat.35`, `metabat.38`, `metabat.47`, `metabat.29`, `metabat.40`, `metabat.28`, `metabat.16`, `metabat.51`, `metabat.3`, `metabat.62` and `metabat.10`. No missing or empty report/details files were detected.
+
+This confirms output availability for the full selected set. It does not independently verify clean completion of every MinPath process: a previously interrupted run would still require confirmation that its replacement finished normally. The pathway answers below use the actual report rows displayed in the screenshots.
+
+## 6.6 Interpret report fields
+
+- `naive 1`: at least one associated gene family was detected.
+- `minpath 1`: retained in MinPath's parsimonious pathway set.
+- `minpath 0`: not retained; the evidence can be explained without retaining this pathway.
+- `fam0`: number of pathway families represented in this database.
+- `fam-found`: number of those families detected in the input annotations.
+
+Families are not necessarily individual unique genes. Equal `fam-found` and `fam0` supports apparent completeness of the represented families, not definitive biochemical completeness or activity.
+
+## 6.7 Question 4.1: Photosynthesis light reactions (PWY-101)
+
+```{bash, eval=FALSE}
+grep -H -E '^path[[:space:]]+PWY-101[[:space:]]' *.ec.report
+```
+
+### How many bins contain at least one associated gene?
+
+**Four report files** showed associated family evidence: `contig_328`, `metabat.26`, `metabat.28` and `metabat.3`.
+
+| Bin | Families found / listed | MinPath retained? |
+|---|---:|---|
+| contig_328 | 1 / 4 | No |
+| metabat.26 | 4 / 4 | Yes |
+| metabat.28 | 1 / 4 | No |
+| metabat.3 | 1 / 4 | Yes |
+
+These counts describe the displayed search results. Non-empty report and details files were subsequently verified for all 14 selected bins. An unreported pathway is not proof of biological absence, especially where genome recovery, annotations or run completion are uncertain.
+
+### Which bin has the complete pathway?
+
+**metabat.26** had all four listed pathway families detected. It provides the strongest evidence for an apparently complete represented pathway. This is not experimental evidence that photosynthesis was occurring.
+
+### Which bins have minpath 1?
+
+**metabat.26 and metabat.3** retained the pathway. Retention does not require every family to be detected: `metabat.3` had only one of four.
+
+### What is their taxonomy?
+
+The supplied GTDB-Tk row classifies **metabat.26** as *Roseofilum reptotaenium_A*, in order **Cyanobacteriales** and family **Desertifilaceae**. This is consistent with photosynthetic potential.
+
+The additional taxonomy output identifies the other three bins as follows:
+
+| Bin | Phylum | Order | Family | Genus | Species |
+|---|---|---|---|---|---|
+| contig_328 | Bacteroidota | Cytophagales | Bernardetiaceae | UBA2561 | UBA2561 sp002340355 |
+| metabat.28 | Desulfobacterota | Desulfobacterales | Desulforegulaceae | Not assigned | Not assigned |
+| metabat.3 | Firmicutes_A | Lachnospirales | Vallitaleaceae | Not assigned | Not assigned |
+
+Labels and suffixes are retained as reported by GTDB-Tk. Empty genus or species ranks are left unassigned. The single detected family in each of these three bins does not demonstrate photosynthesis: shared enzymes, incomplete annotation, bin contamination or other explanations would need investigation. In particular, `minpath 1` in `metabat.3` with only one of four families does not establish a complete photosynthetic system.
+
+The supporting rows were retrieved with:
+
+```{bash, eval=FALSE}
+cd ~/bbd-metagenome/gtdbtk
+awk -F '\t' '$1=="contig_328" || $1=="metabat.28" || $1=="metabat.3" \
+  {print $1 "\t" $2}' gtdbtk.bac120.summary.tsv
+```
+
+## 6.8 Question 4.2: Tetrathionate reduction (PWY-5360)
+
+```{bash, eval=FALSE}
+cd ~/bbd-metagenome/minpath
+grep -H -E '^path[[:space:]]+PWY-5360[[:space:]]' *.ec.report
+```
+
+### How many bins contain the pathway?
+
+**Two bins had partial associated evidence:** `metabat.40` and `metabat.62`. Both had `naive 1`, but neither had `minpath 1`. Thus the answer is **two with detected families and zero retained by MinPath**, rather than two confirmed complete pathways.
+
+| Bin | Families found / listed | MinPath | Order | Family | Genus |
+|---|---:|---:|---|---|---|
+| metabat.40 | 1 / 3 | 0 | Campylobacterales | Arcobacteraceae | Halarcobacter |
+| metabat.62 | 1 / 3 | 0 | Campylobacterales | Sulfurospirillaceae | Sulfurospirillum_A |
+
+### Are the orders and families the same?
+
+Both bins belong to **Campylobacterales**, but they belong to **different families**. Neither screenshot provides a species-level assignment for these bins.
+
+### How strong is the pathway evidence?
+
+Evidence for a complete pathway is **weak**: each bin has only one of three listed families and MinPath did not retain the pathway. These findings do not establish active sulfur reduction or sulfide production. Missing genes could reflect incomplete recovery or annotation, so limited detection is also insufficient to prove biological absence.
+
+The pathway label's reference to *Salmonella typhimurium* is a pathway database name, not the taxonomic identity of either bin.
+
+## 6.9 Ecological interpretation
+
+The clearest supplied functional evidence is for photosynthetic potential in `metabat.26`. The sulfur-pathway results are tentative and should not be presented as confirmation of a complete sulfide-producing pathway. These DNA-based predictions need independent evidence of expression or activity to establish processes occurring within the disease mat.
+
+# Final recorded outcomes
+
+- The selected prepared-data set contained **14 bins**; this is not the total number of bins in the source dataset.
+- Prepared `contig_328` had **97.62% completeness**, **1.64% contamination** and **14.29% strain heterogeneity** in the reported CheckM row.
+- All 14 selected bins had non-empty Prokka TSVs and logs containing the successful-annotation message.
+- All 14 selected bins had non-empty MinPath report and details files. File availability does not independently establish clean completion of every MinPath process.
+- `metabat.26`, classified as *Roseofilum reptotaenium_A*, had all **4/4** listed photosynthesis light-reaction families detected and the pathway retained by MinPath.
+- `metabat.40` and `metabat.62` each had **1/3** listed tetrathionate-reduction families detected; neither pathway was retained by MinPath.
+
+These results indicate inferred genetic potential. They do not demonstrate gene expression, active photosynthesis or sulfide production. Full assembly statistics, the complete CheckM table and complete annotation counts were not included in the six source notes and are not reconstructed here.
+
+# Source and record
+
+[Marine Genomics Workshop 4](https://mb5370.bioinformatics.guide/workshop4.html). Commands and observations are consolidated from the six supplied R Markdown notes (`01_assembly` through `06_metabolic_pathways`), with numbered headings, an overview and a final outcomes checklist added. Reported numerical findings and taxonomy were preserved from those notes; the original output files and screenshots were not reanalysed for this consolidation.

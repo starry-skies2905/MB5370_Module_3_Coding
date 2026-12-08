@@ -1,0 +1,88 @@
+---
+title: 'BBD Metagenome: Assembly'
+author: Nur Imannina Binti Adam
+date: '2026-11-04'
+output:
+  html_document:
+    toc: true
+    toc_depth: 3
+    theme: readable
+    self_contained: true
+  github_document:
+    html_preview: true
+---
+
+## Purpose and biological context
+
+Flye reconstructs longer sequences from overlapping Nanopore reads collected from a black band disease microbial community. Metagenome mode accommodates a mixture of genomes with uneven coverage. An assembly is a reconstruction, not proof that each microbial genome has been recovered completely.
+
+The guide describes BBD samples from *Acropora hyacinthus* at Orpheus Island, collected in 2023. This analysis uses the teaching subset rather than the full sequencing dataset.
+
+## Prepared assembly used for the final analysis
+
+I continued the workshop using the supplied pre-assembled BBD dataset. The assembly procedure below documents how the workflow operates; it is not a claim that I generated the supplied assembly myself.
+
+The guide provides this symbolic-link command, run only when a local `bbd` entry does not already exist:
+
+```{bash 01_assembly-1, eval=FALSE}
+cd ~/bbd-metagenome/flye
+ln -s /pvol/data/mg/bbd/flye/bbd .
+```
+
+The link makes the prepared assembly available under `flye/bbd`. Existing own-run output must be backed up and moved aside before creating this link; do not delete or overwrite it blindly. Input provenance can be checked with:
+
+```{bash 01_assembly-2, eval=FALSE}
+readlink -f ~/bbd-metagenome/flye/bbd
+ls -lh ~/bbd-metagenome/flye/bbd/assembly.fasta
+```
+
+## Assembly workflow reference / earlier attempt
+
+## Prepare input
+
+Commands are run inside `flye/`. A symbolic link provides access to the reads without copying the large file.
+
+```{bash 01_assembly-3, eval=FALSE}
+cd ~/bbd-metagenome/flye
+ln -s /pvol/data/metagenome_assembly/bbd_0.1.fastq.gz .
+ls -lh bbd_0.1.fastq.gz
+```
+
+Do not recreate a link if it already exists. Inspect its destination first.
+
+## Assembly job
+
+Save the following as `flye/run_flye_bbd.sh`. Resource settings follow the guide; `set -euo pipefail` is an added safeguard so a failed command does not lead to a misleading success message.
+
+```{bash 01_assembly-4, eval=FALSE}
+#!/bin/bash
+#SBATCH --time=720
+#SBATCH --cpus-per-task=12 --mem=20gb
+set -euo pipefail
+cd "$HOME/bbd-metagenome/flye"
+echo "Starting Flye at $(date)"
+flye --nano-hq bbd_0.1.fastq.gz --threads 12 --out-dir bbd --meta
+echo "Flye completed successfully at $(date)"
+```
+
+```{bash 01_assembly-5, eval=FALSE}
+cd ~/bbd-metagenome/flye
+sbatch run_flye_bbd.sh
+squeue -u "$USER"
+tail -n 40 bbd/flye.log
+ls -lh bbd/assembly.fasta bbd/assembly_graph.gfa bbd/assembly_info.txt
+```
+
+`--nano-hq` specifies high-quality Nanopore reads; `--meta` selects metagenome mode. Slurm runs the job with the requested resources. Submission is not completion, and a job leaving the queue does not prove success. Check the actual log and final files as well as Slurm accounting. Submit a job once rather than repeating it while it is queued.
+
+## Earlier exploratory observation (not the final prepared dataset)
+
+The early assembly's longest contig was `contig_119`, with a length of **4,706,701 bp**, as shown by the length listing. Total assembly length, total contig count, circularity and a successful final job status were not supplied for this assembly, so they are not invented here.
+
+## Data source declaration
+
+I used the **prepared assembly and prepared MetaBAT bins supplied for Workshop 4** for the final downstream analysis. My earlier own-assembly attempt was exploratory and was not the source of the prepared-data functional results. In particular, the early `contig_119` observation must not be substituted for `contig_328` from the prepared dataset: contig identifiers are specific to their source assembly.
+
+## Source
+
+[Marine Genomics Workshop 4](https://mb5370.bioinformatics.guide/workshop4.html). Commands follow the workshop workflow, with checks and explanatory comments added. Bash chunks are documentation only (`eval=FALSE`); knitting does not run jobs.

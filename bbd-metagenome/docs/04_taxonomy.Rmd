@@ -1,0 +1,85 @@
+---
+title: 'BBD Metagenome: Taxonomy'
+author: Nur Imannina Binti Adam
+date: '2026-11-04'
+output:
+  html_document:
+    toc: true
+    toc_depth: 3
+    theme: readable
+    self_contained: true
+  github_document:
+    html_preview: true
+---
+
+## Purpose
+
+GTDB-Tk classifies candidate genomes against the Genome Taxonomy Database using genomic evidence. Taxonomic classification complements quality assessment but does not establish that a bin is complete, uncontaminated or metabolically active.
+
+## Prepare selected genomes
+
+Use one consistent set of bins and its matching CheckM selection list. The following records the guide's copying step; an error must be resolved rather than ignored.
+
+```{bash 04_taxonomy-1, eval=FALSE}
+cd ~/bbd-metagenome/gtdbtk
+while IFS= read -r bin; do
+  cp "../metabat/bins_bbd/${bin}.fa" genomes/
+done < ../checkm/bbd_topbins.txt
+ls genomes/
+```
+
+An earlier screenshot showed a failed copy for `contig_328.fa` while sources were mixed. The final workflow uses the prepared assembly and bins, as recorded in these notes. Copy inputs from that prepared set consistently; do not substitute own-assembly contigs with similar identifiers. The screenshots do not establish whether the taxonomy summary itself was newly generated or supplied, so no personal classification-run success is asserted.
+
+## Classification job
+
+Save as `gtdbtk/run_gtdbtk.sh` after validating the inputs. Resource and reference settings follow the teaching environment.
+
+```{bash 04_taxonomy-2, eval=FALSE}
+#!/bin/bash
+#SBATCH --time=120
+#SBATCH --cpus-per-task=2 --mem=56gb
+set -euo pipefail
+cd "$HOME/bbd-metagenome/gtdbtk"
+apptainer run \
+  -B /pvol:/pvol,/pvol/data/mg/gtdbtkdata/release207_v2/:/refdata \
+  /pvol/data/sif/gtdbtk.sif \
+  classify_wf -x fa --cpus 2 --genome_dir genomes \
+  --out_dir out --skip_ani_screen
+```
+
+```{bash 04_taxonomy-3, eval=FALSE}
+sbatch run_gtdbtk.sh
+# After successful completion:
+ls -lh out/gtdbtk.bac120.summary.tsv
+cp out/gtdbtk.bac120.summary.tsv .
+```
+
+## Classification results visible in screenshots
+
+| Bin | Order | Family | Genus | Species assignment |
+|---|---|---|---|---|
+| contig_328 | Cytophagales | Bernardetiaceae | UBA2561 | UBA2561 sp002340355 |
+| metabat.28 | Desulfobacterales | Desulforegulaceae | Not assigned | Not assigned |
+| metabat.3 | Lachnospirales | Vallitaleaceae | Not assigned | Not assigned |
+| metabat.26 | Cyanobacteriales | Desertifilaceae | Roseofilum | Roseofilum reptotaenium_A |
+| metabat.40 | Campylobacterales | Arcobacteraceae | Halarcobacter | Not assigned |
+| metabat.62 | Campylobacterales | Sulfurospirillaceae | Sulfurospirillum_A | Not assigned |
+
+Taxon suffixes are retained exactly as reported by GTDB-Tk. Empty species ranks do not justify inventing species names. These six classifications are supported by the screenshots; classifications for the remaining selected bins were not supplied.
+
+## Retrieve supporting rows
+
+```{bash 04_taxonomy-4, eval=FALSE}
+awk -F '\t' '$1=="metabat.26" || $1=="metabat.40" || $1=="metabat.62" \
+  {print $1 "\t" $2}' gtdbtk.bac120.summary.tsv
+```
+
+In the classification string, `o__` denotes order and `f__` denotes family. Use taxonomy from the same source-bin set as the functional reports.
+
+## Data provenance
+
+The final analysis used the prepared assembly and prepared MetaBAT bins supplied for Workshop 4. The local CheckM results were verified as identical to the prepared results using `cmp`. Earlier own-assembly observations and failed runs are exploratory history and are not the source of the final prepared-data interpretations. The taxonomy and pathway values below are transcribed from the supplied output screenshots.
+
+## Source
+
+[Marine Genomics Workshop 4](https://mb5370.bioinformatics.guide/workshop4.html). Commands follow the workshop workflow, with checks and explanatory comments added. Bash chunks are documentation only (`eval=FALSE`); knitting does not run jobs.

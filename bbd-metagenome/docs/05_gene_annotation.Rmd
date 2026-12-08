@@ -1,0 +1,93 @@
+---
+title: 'BBD Metagenome: Gene Annotation'
+author: Nur Imannina Binti Adam
+date: '2026-11-04'
+output:
+  html_document:
+    toc: true
+    toc_depth: 3
+    theme: readable
+    self_contained: true
+  github_document:
+    html_preview: true
+---
+
+## Purpose
+
+Prokka predicts genomic features and attaches putative functions using sequence-based comparisons. Its annotations connect assembled DNA with possible biological functions. A predicted gene or enzyme does not show that it is expressed or that the organism performs the corresponding process under the sampled conditions.
+
+## Test one bin
+
+The screenshots show use of `metabat.5`. This identifier is appropriate only if it occurs in the selected list and its FASTA belongs to the same workflow.
+
+```{bash 05_gene_annotation-1, eval=FALSE}
+cd ~/bbd-metagenome/prokka
+bin=metabat.5
+prokka --cpus 2 --outdir "$bin" --prefix "$bin" \
+  "../metabat/bins_bbd/${bin}.fa"
+ls metabat.5/
+head metabat.5/metabat.5.tsv
+```
+
+This direct command requires Prokka to be available in the current shell. If a new shell lacks the workshop aliases, use the container configuration supplied in the job script rather than assuming the program is installed globally.
+
+## Annotate selected bins through Slurm
+
+Save as `prokka/run_prokka.sh`. This version skips only an annotation with an existing non-empty TSV. An existing incomplete output folder requires inspection before rerunning; it is not automatically overwritten.
+
+```{bash 05_gene_annotation-2, eval=FALSE}
+#!/bin/bash
+#SBATCH --time=90
+#SBATCH --cpus-per-task=2 --mem=2gb
+set -euo pipefail
+cd "$HOME/bbd-metagenome/prokka"
+while IFS= read -r bin; do
+  if [ -s "${bin}/${bin}.tsv" ]; then
+    echo "Existing TSV; inspect and retain: $bin"
+    continue
+  fi
+  apptainer run -B /pvol/:/pvol /pvol/data/sif/prokka.sif \
+    prokka --cpus 2 --outdir "$bin" --prefix "$bin" \
+    "../metabat/bins_bbd/${bin}.fa"
+done < ../checkm/bbd_topbins.txt
+```
+
+```{bash 05_gene_annotation-3, eval=FALSE}
+sbatch run_prokka.sh
+squeue -u "$USER"
+```
+
+## Output and interpretation
+
+The TSV records locus identifiers and available annotations, including feature type, length, gene name, EC number, COG and product. A hypothetical protein is a prediction without a specific assigned function; it is not proof that the sequence is non-functional.
+
+The supplied screenshot displayed EC annotations including **2.7.2.4** and **3.4.21.92** in the single-bin output. Full gene counts and annotation percentages were not provided, so no totals are claimed.
+
+## Completion checks and confirmed result
+
+After the earlier missing-output errors, I checked every bin listed in `bbd_topbins.txt` for a non-empty annotation TSV and the success message in its Prokka log.
+
+```{bash 05_gene_annotation-4, eval=FALSE}
+cd ~/bbd-metagenome/prokka
+while IFS= read -r bin; do
+  if [ ! -s "$bin/$bin.tsv" ]; then
+    echo "MISSING OR EMPTY TSV: $bin"
+  elif grep -q "Annotation finished successfully" "$bin/$bin.log"; then
+    echo "SUCCESS: $bin"
+  else
+    echo "CHECK LOG: $bin"
+  fi
+done < ../checkm/bbd_topbins.txt
+```
+
+The check returned **SUCCESS for all 14 selected bins**: `contig_328`, `metabat.26`, `metabat.5`, `metabat.35`, `metabat.38`, `metabat.47`, `metabat.29`, `metabat.40`, `metabat.28`, `metabat.16`, `metabat.51`, `metabat.3`, `metabat.62` and `metabat.10`.
+
+Each selected bin therefore had a non-empty TSV and a Prokka log recording successful annotation. No missing or empty TSVs were reported. This verifies annotation completion for the selected set; it does not prove that every gene was correctly identified or establish biological activity.
+
+## Data source
+
+The final analysis used the prepared assembly and bins supplied for Workshop 4. The annotations were assessed against that selected prepared-bin list. Earlier missing-file messages arose before all required annotation outputs were available; the subsequent all-bin check confirms that the required outputs were present at verification.
+
+## Source
+
+[Marine Genomics Workshop 4](https://mb5370.bioinformatics.guide/workshop4.html). Commands follow the workshop workflow, with checks and explanatory comments added. Bash chunks are documentation only (`eval=FALSE`); knitting does not run jobs.

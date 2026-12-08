@@ -1,0 +1,98 @@
+---
+title: 'BBD Metagenome: Bin Quality'
+author: Nur Imannina Binti Adam
+date: '2026-11-04'
+output:
+  html_document:
+    toc: true
+    toc_depth: 3
+    theme: readable
+    self_contained: true
+  github_document:
+    html_preview: true
+---
+
+## Purpose
+
+CheckM assesses genome bins using lineage-specific marker genes. Completeness estimates the extent of expected marker recovery; contamination reflects excess marker copies. Strain heterogeneity describes similarity among duplicated markers and is not the proportion of all reads belonging to different strains. These are estimates whose reliability depends on marker lineage, genome biology and assembly quality.
+
+## Confirmed results source
+
+I used the **prepared CheckM results supplied for Workshop 4**, corresponding to the prepared assembly and bins used for downstream analysis. I verified that my local `checkm_results_bbd.txt` was identical to the supplied file using `cmp`. My initial CheckM attempt failed because an input FASTA contained a header without sequence; the quality estimates reported here therefore come from the supplied results, rather than that failed run.
+
+```{bash 03_bin_quality-1, eval=FALSE}
+cd ~/bbd-metagenome/checkm
+cmp -s checkm_results_bbd.txt \
+  /pvol/data/mg/bbd/checkm/checkm_results_bbd.txt \
+  && echo "MATCH: using prepared CheckM results" \
+  || echo "Different file or a file is missing"
+```
+
+The Terminal returned **`MATCH: using prepared CheckM results`**, confirming that the two results files were byte-for-byte identical. A successful personal rerun was not required for the prepared-data workflow.
+
+## Earlier input preparation and troubleshooting
+
+The following input checks document the earlier own-analysis attempt, not the generation of the supplied results.
+
+```{bash 03_bin_quality-2, eval=FALSE}
+cd ~/bbd-metagenome/checkm
+cp ../metabat/bins_bbd/*.fa bins_bbd/
+for file in bins_bbd/*.fa; do
+  bioawk -c fastx -v file="$file" \
+    'length($seq)==0 {print "EMPTY SEQUENCE:",file,$name}' "$file"
+done
+```
+
+A valid FASTA needs sequence as well as a header. A placeholder called `contig_XX.fa` contained only `>contig_XX`. This must be excluded from the inputs; do not treat it as a biological bin.
+
+## Corrected job script (reference only)
+
+The following corrected script was proposed during troubleshooting. It is retained as a workflow reference, not as the source of the reported results or a claim of a successful personal rerun. Its separate output names preserve the original attempt. It does not need to be submitted to use the prepared results.
+
+```{bash 03_bin_quality-3, eval=FALSE}
+#!/bin/bash
+#SBATCH --time=60
+#SBATCH --cpus-per-task=6 --mem=40gb
+set -euo pipefail
+cd "$HOME/bbd-metagenome/checkm"
+apptainer run -B /pvol/:/pvol /pvol/data/sif/checkm.sif \
+  checkm lineage_wf bins_bbd out_own_assembly \
+  -t 6 -x fa -f checkm_results_own.txt
+echo "CheckM completed successfully at $(date)"
+```
+
+```{bash 03_bin_quality-4, eval=FALSE}
+sbatch run_checkm_bbd.sh
+squeue -u "$USER"
+```
+
+## Troubleshooting result
+
+Job **772** was accepted and allocated to the high-memory partition. Its later `COMPLETED 0:0` status did not establish application success: the log showed CheckM terminating with `ZeroDivisionError` while validating nucleotide sequences. The header-only placeholder provided an explanation for this error. The original script continued to its final echo, masking the failure in the shell exit status.
+
+No completeness or contamination result is attributed to that failed job.
+
+## Selection for downstream analysis
+
+I selected bins from the verified prepared `checkm_results_bbd.txt`, using the matching prepared bin set for downstream analysis.
+
+```{bash 03_bin_quality-5, eval=FALSE}
+head -n 20 checkm_results_bbd.txt
+awk '($13 ~ /^[0-9]+([.][0-9]+)?$/) && $13>15 {print $1}' \
+  checkm_results_bbd.txt > bbd_topbins.txt
+cat bbd_topbins.txt
+```
+
+The filter follows the guide's completeness threshold, assuming completeness is column 13 in this human-readable output. Inspect the header before using it. A threshold above 15% is a permissive teaching filter, not a high-quality genome standard. Contamination and other metrics still matter.
+
+The visible selected list contained **14 bins**: `contig_328`, `metabat.26`, `metabat.5`, `metabat.35`, `metabat.38`, `metabat.47`, `metabat.29`, `metabat.40`, `metabat.28`, `metabat.16`, `metabat.51`, `metabat.3`, `metabat.62` and `metabat.10`.
+
+A visible row for `contig_328` reported **97.62% completeness**, **1.64% contamination** and **14.29% strain heterogeneity**. These estimates belong to `contig_328` in the prepared dataset. They do not describe the early own-assembly contig `contig_119`.
+
+## Provenance distinction
+
+The final workflow uses the prepared assembly, prepared MetaBAT bins and verified prepared CheckM results. Earlier exploratory observations of `contig_119` and the failed CheckM job are documented separately. Contig identifiers are specific to an assembly, so the early own-assembly identifiers must not be substituted into the prepared-data analysis.
+
+## Source
+
+[Marine Genomics Workshop 4](https://mb5370.bioinformatics.guide/workshop4.html). Commands follow the workshop workflow, with checks and explanatory comments added. Bash chunks are documentation only (`eval=FALSE`); knitting does not run jobs.

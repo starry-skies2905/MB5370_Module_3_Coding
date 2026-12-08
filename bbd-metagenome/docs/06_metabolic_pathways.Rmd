@@ -1,0 +1,179 @@
+---
+title: 'BBD Metagenome: Metabolic Pathways'
+author: Nur Imannina Binti Adam
+date: '2026-11-04'
+output:
+  html_document:
+    toc: true
+    toc_depth: 3
+    theme: readable
+    self_contained: true
+  github_document:
+    html_preview: true
+---
+
+## Purpose
+
+MinPath uses annotated enzyme evidence to infer a parsimonious set of metabolic pathways. Its output describes inferred genetic potential. It does not measure pathway expression, reaction rates, photosynthesis or sulfide production.
+
+## Prepare enzyme inputs
+
+Commands are run inside `minpath/`. EC numbers are taken from column 5 of the Prokka TSV and paired with locus identifiers. The header and rows without an EC annotation are excluded.
+
+```{bash 06_metabolic_pathways-1, eval=FALSE}
+cd ~/bbd-metagenome/minpath
+awk -F '\t' 'BEGIN {OFS="\t"} NR>1 && $5!="" {print $1,$5}' \
+  ../prokka/metabat.5/metabat.5.tsv > metabat.5.ec
+head metabat.5.ec
+wc -l metabat.5.ec
+```
+
+## Single-bin inference
+
+```{bash 06_metabolic_pathways-2, eval=FALSE}
+minpath -ec metabat.5.ec -report metabat.5.ec.report \
+  -details metabat.5.ec.details
+head metabat.5.ec.report
+```
+
+`minpath` must be available in the shell. A screenshot showed `command not found`; that attempt did not run. Another showed `KeyboardInterrupt` after Ctrl+C; that attempt was incomplete. The final pathway-search screenshots demonstrate that report files were subsequently available, but not a complete verified rerun history.
+
+## All-bin preparation and inference
+
+Run only after all required Prokka outputs have been validated. These loops stop with a message if a required TSV is missing or an EC input is empty, instead of silently treating absent input as absence of a pathway.
+
+```{bash 06_metabolic_pathways-3, eval=FALSE}
+while IFS= read -r bin; do
+  if [ ! -s "../prokka/${bin}/${bin}.tsv" ]; then
+    echo "Missing TSV: $bin"
+    break
+  fi
+  awk -F '\t' 'BEGIN {OFS="\t"} NR>1 && $5!="" {print $1,$5}' \
+    "../prokka/${bin}/${bin}.tsv" > "${bin}.ec"
+done < ../checkm/bbd_topbins.txt
+
+while IFS= read -r bin; do
+  if [ ! -s "${bin}.ec" ]; then
+    echo "Empty or missing EC input; inspect: $bin"
+    break
+  fi
+  minpath -ec "${bin}.ec" -report "${bin}.ec.report" \
+    -details "${bin}.ec.details" || break
+done < ../checkm/bbd_topbins.txt
+```
+
+## Verification of output availability
+
+I checked every selected bin for a non-empty MinPath report and details file:
+
+```{bash 06_metabolic_pathways-4, eval=FALSE}
+cd ~/bbd-metagenome/minpath
+while IFS= read -r bin; do
+  if [ -s "$bin.ec.report" ] && [ -s "$bin.ec.details" ]; then
+    echo "FILES PRESENT: $bin"
+  else
+    echo "MISSING OR EMPTY: $bin"
+  fi
+done < ../checkm/bbd_topbins.txt
+```
+
+The Terminal returned **FILES PRESENT for all 14 selected bins**: `contig_328`, `metabat.26`, `metabat.5`, `metabat.35`, `metabat.38`, `metabat.47`, `metabat.29`, `metabat.40`, `metabat.28`, `metabat.16`, `metabat.51`, `metabat.3`, `metabat.62` and `metabat.10`. No missing or empty report/details files were detected.
+
+This confirms output availability for the full selected set. It does not independently verify clean completion of every MinPath process: a previously interrupted run would still require confirmation that its replacement finished normally. The pathway answers below use the actual report rows displayed in the screenshots.
+
+## Interpret report fields
+
+- `naive 1`: at least one associated gene family was detected.
+- `minpath 1`: retained in MinPath's parsimonious pathway set.
+- `minpath 0`: not retained; the evidence can be explained without retaining this pathway.
+- `fam0`: number of pathway families represented in this database.
+- `fam-found`: number of those families detected in the input annotations.
+
+Families are not necessarily individual unique genes. Equal `fam-found` and `fam0` supports apparent completeness of the represented families, not definitive biochemical completeness or activity.
+
+## Question 4.1: Photosynthesis light reactions (PWY-101)
+
+```{bash 06_metabolic_pathways-5, eval=FALSE}
+grep -H -E '^path[[:space:]]+PWY-101[[:space:]]' *.ec.report
+```
+
+### How many bins contain at least one associated gene?
+
+**Four report files** showed associated family evidence: `contig_328`, `metabat.26`, `metabat.28` and `metabat.3`.
+
+| Bin | Families found / listed | MinPath retained? |
+|---|---:|---|
+| contig_328 | 1 / 4 | No |
+| metabat.26 | 4 / 4 | Yes |
+| metabat.28 | 1 / 4 | No |
+| metabat.3 | 1 / 4 | Yes |
+
+These counts describe the displayed search results. Non-empty report and details files were subsequently verified for all 14 selected bins. An unreported pathway is not proof of biological absence, especially where genome recovery, annotations or run completion are uncertain.
+
+### Which bin has the complete pathway?
+
+**metabat.26** had all four listed pathway families detected. It provides the strongest evidence for an apparently complete represented pathway. This is not experimental evidence that photosynthesis was occurring.
+
+### Which bins have minpath 1?
+
+**metabat.26 and metabat.3** retained the pathway. Retention does not require every family to be detected: `metabat.3` had only one of four.
+
+### What is their taxonomy?
+
+The supplied GTDB-Tk row classifies **metabat.26** as *Roseofilum reptotaenium_A*, in order **Cyanobacteriales** and family **Desertifilaceae**. This is consistent with photosynthetic potential.
+
+The additional taxonomy output identifies the other three bins as follows:
+
+| Bin | Phylum | Order | Family | Genus | Species |
+|---|---|---|---|---|---|
+| contig_328 | Bacteroidota | Cytophagales | Bernardetiaceae | UBA2561 | UBA2561 sp002340355 |
+| metabat.28 | Desulfobacterota | Desulfobacterales | Desulforegulaceae | Not assigned | Not assigned |
+| metabat.3 | Firmicutes_A | Lachnospirales | Vallitaleaceae | Not assigned | Not assigned |
+
+Labels and suffixes are retained as reported by GTDB-Tk. Empty genus or species ranks are left unassigned. The single detected family in each of these three bins does not demonstrate photosynthesis: shared enzymes, incomplete annotation, bin contamination or other explanations would need investigation. In particular, `minpath 1` in `metabat.3` with only one of four families does not establish a complete photosynthetic system.
+
+The supporting rows were retrieved with:
+
+```{bash 06_metabolic_pathways-6, eval=FALSE}
+cd ~/bbd-metagenome/gtdbtk
+awk -F '\t' '$1=="contig_328" || $1=="metabat.28" || $1=="metabat.3" \
+  {print $1 "\t" $2}' gtdbtk.bac120.summary.tsv
+```
+
+## Question 4.2: Tetrathionate reduction (PWY-5360)
+
+```{bash 06_metabolic_pathways-7, eval=FALSE}
+cd ~/bbd-metagenome/minpath
+grep -H -E '^path[[:space:]]+PWY-5360[[:space:]]' *.ec.report
+```
+
+### How many bins contain the pathway?
+
+**Two bins had partial associated evidence:** `metabat.40` and `metabat.62`. Both had `naive 1`, but neither had `minpath 1`. Thus the answer is **two with detected families and zero retained by MinPath**, rather than two confirmed complete pathways.
+
+| Bin | Families found / listed | MinPath | Order | Family | Genus |
+|---|---:|---:|---|---|---|
+| metabat.40 | 1 / 3 | 0 | Campylobacterales | Arcobacteraceae | Halarcobacter |
+| metabat.62 | 1 / 3 | 0 | Campylobacterales | Sulfurospirillaceae | Sulfurospirillum_A |
+
+### Are the orders and families the same?
+
+Both bins belong to **Campylobacterales**, but they belong to **different families**. Neither screenshot provides a species-level assignment for these bins.
+
+### How strong is the pathway evidence?
+
+Evidence for a complete pathway is **weak**: each bin has only one of three listed families and MinPath did not retain the pathway. These findings do not establish active sulfur reduction or sulfide production. Missing genes could reflect incomplete recovery or annotation, so limited detection is also insufficient to prove biological absence.
+
+The pathway label's reference to *Salmonella typhimurium* is a pathway database name, not the taxonomic identity of either bin.
+
+## Ecological interpretation
+
+The clearest supplied functional evidence is for photosynthetic potential in `metabat.26`. The sulfur-pathway results are tentative and should not be presented as confirmation of a complete sulfide-producing pathway. These DNA-based predictions need independent evidence of expression or activity to establish processes occurring within the disease mat.
+
+## Data provenance
+
+The final analysis used the prepared assembly and prepared MetaBAT bins supplied for Workshop 4. The local CheckM results were verified as identical to the prepared results using `cmp`. Earlier own-assembly observations and failed runs are exploratory history and are not the source of the final prepared-data interpretations. The taxonomy and pathway values above are transcribed from the supplied output screenshots.
+
+## Source
+
+[Marine Genomics Workshop 4](https://mb5370.bioinformatics.guide/workshop4.html). Commands follow the workshop workflow, with checks and explanatory comments added. Bash chunks are documentation only (`eval=FALSE`); knitting does not run jobs.
